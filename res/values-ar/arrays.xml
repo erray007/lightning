@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string-array name="html_input_to_desc_values">
-        <item>الزر</item>
+        <item>زر</item>
         <item>مربع التحديد</item>
         <item>منتقي الألوان</item>
         <item>التحكم بالتاريخ والوقت</item>
@@ -10,15 +10,15 @@
         <item>الحقل النصي لعنوان البريد الإلكتروني</item>
         <item>تحديد ملف</item>
         <item></item>
-        <item>الزر</item>
+        <item>زر</item>
         <item>التحكم بالشهر</item>
         <item>حقل نص رقمي</item>
         <item>الحقل النصي لكلمة المرور</item>
-        <item>زر الراديو</item>
+        <item>زر اختيار</item>
         <item>شريط التمرير</item>
         <item>إرجاع</item>
         <item>حقل النص للبحث</item>
-        <item>الزر</item>
+        <item>زر</item>
         <item>حقل النص لرقم الهاتف</item>
         <item>تعديل النص</item>
         <item>حقل نص عنوان الويب</item>
@@ -27,7 +27,7 @@
     <string-array name="html_role_to_desc_values">
         <item>تنبيه</item>
         <item>إطار المعلومات المنبثق</item>
-        <item>الزر</item>
+        <item>زر</item>
         <item>مربع التحديد</item>
         <item>قائمة منسدلة</item>
         <item>إطار التأكيد المنبثق</item>
@@ -40,15 +40,15 @@
         <item>زر تبادلي ضمن عناصر القائمة</item>
         <item>الخيار</item>
         <item>شريط التقدم</item>
-        <item>زر الراديو</item>
-        <item>قائمة أزرار الراديو</item>
+        <item>زر اختيار</item>
+        <item>قائمة أزرار الاختيار</item>
         <item>شريط التمرير</item>
         <item>شريط التمرير</item>
         <item>زر زيادة ونقصان</item>
         <item>الحالة</item>
         <item>علامة تبويب</item>
         <item>لوحة علامات التبويب</item>
-        <item>مربع نص</item>
+        <item>مربع تحرير</item>
         <item>المؤقت</item>
         <item>شريط الأدوات</item>
         <item>تلميح الأداة</item>
@@ -62,7 +62,7 @@
         <item>العنوان الرابع</item>
         <item>العنوان الخامس</item>
         <item>العنوان السادس</item>
-        <item>الزر</item>
+        <item>زر</item>
         <item>قائمة منسدلة</item>
         <item>جدول</item>
         <item>الحقل النصي</item>
