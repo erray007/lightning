@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="template_containers">
+        <item quantity="other">إظهار %1$s لـ %2$d من العناصر</item>
+        <item quantity="one">إظهار %1$s لـ %2$d من العناصر</item>
+    </plurals>
+    <plurals name="timer_unit_hours">
+        <item quantity="zero">%d ساعة</item>
+        <item quantity="one">ساعة واحدة</item>
+        <item quantity="two">ساعتان</item>
+        <item quantity="few">%d ساعات</item>
+        <item quantity="many">%d ساعة</item>
+        <item quantity="other">%d ساعة</item>
+    </plurals>
+    <plurals name="timer_unit_minutes">
+        <item quantity="zero">%d دقيقة</item>
+        <item quantity="one">دقيقة واحدة</item>
+        <item quantity="two">دقيقتان</item>
+        <item quantity="few">%d دقائق</item>
+        <item quantity="many">%d دقيقة</item>
+        <item quantity="other">%d دقيقة</item>
+    </plurals>
+    <plurals name="timer_unit_seconds">
+        <item quantity="zero">%d ثانية</item>
+        <item quantity="one">ثانية واحدة</item>
+        <item quantity="two">ثانيتان</item>
+        <item quantity="few">%d ثوانٍ</item>
+        <item quantity="many">%d ثانية</item>
+        <item quantity="other">%d ثانية</item>
+    </plurals>
+    <plurals name="template_list_item_count">
+    <item quantity="zero">يتوفّر %1$d عنصر، وتم تجاهل %2$d</item>
+    <item quantity="one">يتوفّر عنصر واحد (%1$d)، وتم تجاهل %2$d</item>
+    <item quantity="two">يتوفَّر عنصران (%1$d)، وتم تجاهل %2$d</item>
+    <item quantity="few">يتوفّر %1$d عناصر، وتم تجاهل %2$d</item>
+    <item quantity="many">يتوفّر %1$d عنصرًا، وتم تجاهل %2$d</item>
+    <item quantity="other">يتوفّر %1$d عنصر، وتم تجاهل %2$d</item>
+  </plurals>
+    <plurals name="template_list_row_count">
+    <item quantity="zero">%1$d صف</item>
+    <item quantity="one">%1$d صف</item>
+    <item quantity="two">صفان (%1$d)</item>
+    <item quantity="few">%1$d صفوف</item>
+    <item quantity="many">%1$d صفًا</item>
+    <item quantity="other">%1$d صف</item>
+  </plurals>
+    <plurals name="template_list_column_count">
+    <item quantity="zero">%1$d عمود</item>
+    <item quantity="one">%1$d عمود</item>
+    <item quantity="two">عمودان (%1$d)</item>
+    <item quantity="few">%1$d أعمدة</item>
+    <item quantity="many">%1$d عمودًا</item>
+    <item quantity="other">%1$d عمود</item>
+  </plurals>
+    <plurals name="template_list_total_count">
+    <item quantity="zero">%1$d عنصر</item>
+    <item quantity="one">%1$d عنصر</item>
+    <item quantity="two">عنصران (%1$d)</item>
+    <item quantity="few">%1$d عناصر</item>
+    <item quantity="many">%1$d عنصرًا</item>
+    <item quantity="other">%1$d عنصر</item>
+  </plurals>
+<plurals name="bildirim_sayisi">
+<item quantity="zero">لا إشعارات</item>
+<item quantity="one">إشعار واحد</item>
+<item quantity="two">إشعاران</item>
+<item quantity="few">%d إشعارات</item>
+<item quantity="many">%d إشعارًا</item>
+<item quantity="other">%d إشعار</item>
+</plurals>
+<plurals name="store_results">
+<item quantity="zero">لا مكونات إضافية</item>
+<item quantity="one">مكوّن إضافي واحد</item>
+<item quantity="two">مكوّنان إضافيان</item>
+<item quantity="few">%1$d مكونات إضافية</item>
+<item quantity="many">%1$d مكوّنًا إضافيًا</item>
+<item quantity="other">%1$d مكوّن إضافي</item>
+</plurals>
+<plurals name="store_updating">
+<item quantity="zero">جارٍ التحديث</item>
+<item quantity="one">جارٍ تحديث مكوّن إضافي واحد</item>
+<item quantity="two">جارٍ تحديث مكوّنين إضافيين</item>
+<item quantity="few">جارٍ تحديث %1$d مكونات إضافية</item>
+<item quantity="many">جارٍ تحديث %1$d مكوّنًا إضافيًا</item>
+<item quantity="other">جارٍ تحديث %1$d مكوّن إضافي</item>
+</plurals>
+<plurals name="store_updates_available">
+<item quantity="zero">لا تحديثات للمكونات الإضافية</item>
+<item quantity="one">يتوفر تحديث واحد للمكونات الإضافية</item>
+<item quantity="two">يتوفر تحديثان للمكونات الإضافية</item>
+<item quantity="few">تتوفر %d تحديثات للمكونات الإضافية</item>
+<item quantity="many">يتوفر %d تحديثًا للمكونات الإضافية</item>
+<item quantity="other">يتوفر %d تحديث للمكونات الإضافية</item>
+</plurals>
+<plurals name="store_updates_installed">
+<item quantity="zero">لم يتم تحديث أي مكوّن إضافي</item>
+<item quantity="one">تم تحديث مكوّن إضافي واحد</item>
+<item quantity="two">تم تحديث مكوّنين إضافيين</item>
+<item quantity="few">تم تحديث %d مكونات إضافية</item>
+<item quantity="many">تم تحديث %d مكوّنًا إضافيًا</item>
+<item quantity="other">تم تحديث %d مكوّن إضافي</item>
+</plurals>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="title_pref_rotor_grouping">Grouper la navigation du rotor</string>
+<string name="summary_pref_rotor_grouping">Balayez vers la gauche ou la droite avec trois doigts pour passer entre les groupes du rotor activés. Le balayage à trois doigts vers le haut ou le bas et le rotor parcourent les éléments du groupe sélectionné</string>
+<string name="rotor_group_quick_menu">Éléments du menu rapide</string>
+<string name="rotor_group_reading_controls">Contrôles de lecture</string>
+<string name="rotor_group_all">Tous les éléments</string>
+<string name="whats_new_channel">Nouveautés</string>
+<string name="title_pref_rotor_groups">Groupes du rotor</string>
+<string name="summary_pref_rotor_groups">Créez vos propres groupes et choisissez leurs éléments, activez ou désactivez des groupes et modifiez leur ordre</string>
+<string name="summary_reorder_rotor_groups">Le balayage à trois doigts vers la gauche ou la droite passe d\'un groupe activé ici à l\'autre, dans cet ordre. Utilisez \"Monter\" / \"Descendre\" sur une ligne pour modifier l\'ordre et \"Modifier les éléments\" pour choisir le contenu d\'un groupe. Un appui long sur une ligne propose les mêmes options.</string>
+<string name="summary_reorder_rotor_group_items">Cochez les éléments qui font partie de ce groupe et utilisez \"Monter\" / \"Descendre\" sur une ligne pour modifier leur ordre. Cocher un élément ici ne modifie pas les autres menus ni les autres groupes.</string>
+<string name="rotor_group_create">Créer un nouveau groupe</string>
+<string name="rotor_group_name_hint">Nom du groupe</string>
+<string name="rotor_group_default_name">Groupe %1$d</string>
+<string name="rotor_group_edit_items">Modifier les éléments</string>
+<string name="rotor_group_rename">Renommer le groupe</string>
+<string name="rotor_group_delete">Supprimer le groupe</string>
+<string name="rotor_group_delete_confirm">Supprimer le groupe « %1$s » ? Ses éléments restent dans les autres menus et groupes.</string>
+<string name="rotor_group_deleted">%1$s supprimé</string>
+<string name="rotor_group_last_enabled">Au moins un groupe doit rester activé</string>
+</resources>

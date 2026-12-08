@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="title_pref_rotor_grouping">Rotor gezinmesini gruplandır</string>
+<string name="summary_pref_rotor_grouping">Üç parmakla sola ya da sağa kaydırınca açık rotor grupları arasında geçilir. Üç parmakla yukarı ya da aşağı kaydırma ve rotor seçili grubun öğeleri arasında gezinir</string>
+<string name="rotor_group_quick_menu">Hızlı menü öğeleri</string>
+<string name="rotor_group_reading_controls">Okuma kontrolleri</string>
+<string name="rotor_group_all">Tüm öğeler</string>
+<string name="whats_new_channel">Yenilikler</string>
+<string name="title_pref_rotor_groups">Rotor grupları</string>
+<string name="summary_pref_rotor_groups">Kendi gruplarınızı oluşturup içine öğe ekleyin, grupları açıp kapatın ve sıralayın</string>
+<string name="summary_reorder_rotor_groups">Üç parmakla sola ya da sağa kaydırınca burada açık olan gruplar arasında bu sırayla geçilir. Sırayı değiştirmek için satırda \"Yukarı taşı\" / \"Aşağı taşı\", grubun içeriğini seçmek için \"Öğeleri düzenle\" eylemini kullanın. Aynı seçenekler satıra uzun basınca da çıkar.</string>
+<string name="summary_reorder_rotor_group_items">Bu grupta olacak öğeleri işaretleyin; sıralarını değiştirmek için satırda \"Yukarı taşı\" / \"Aşağı taşı\" eylemini kullanın. Burada bir öğeyi işaretlemek diğer menüleri ve grupları değiştirmez.</string>
+<string name="rotor_group_create">Yeni grup oluştur</string>
+<string name="rotor_group_name_hint">Grup adı</string>
+<string name="rotor_group_default_name">Grup %1$d</string>
+<string name="rotor_group_edit_items">Öğeleri düzenle</string>
+<string name="rotor_group_rename">Grubu yeniden adlandır</string>
+<string name="rotor_group_delete">Grubu sil</string>
+<string name="rotor_group_delete_confirm">“%1$s” grubu silinsin mi? Öğeleri diğer menülerde ve gruplarda kalır.</string>
+<string name="rotor_group_deleted">%1$s silindi</string>
+<string name="rotor_group_last_enabled">En az bir grup açık kalmalı</string>
+</resources>

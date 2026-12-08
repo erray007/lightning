@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_pref_native_role_announce">Qeyri-veb elementlərinin rollarını elan edin</string>
+    <string name="summary_pref_native_role_announce">Veb səhifələrdən kənarda fokuslandıqda hansı element rollarının elan olunacağını seçin</string>
+    <string name="role_name_checkbox">Yoxlama qutusu</string>
+    <string name="role_name_dropdown">Açılan siyahı</string>
+    <string name="role_name_edit_field">Mətn sahəsi</string>
+    <string name="role_name_switch">Keçid</string>
+    <string name="role_name_slider">Sürgü</string>
+    <string name="role_name_table_row_column">Cədvəl satırı və sütunu</string>
+</resources>

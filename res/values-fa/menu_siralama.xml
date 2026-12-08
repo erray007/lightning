@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_action_move_up">حرکت به بالا</string>
+    <string name="menu_action_move_down">به پایین حرکت کنید</string>
+    <string name="menu_item_moved_up">%1$s به بالا منتقل شد، موقعیت %2$d از %3$d</string>
+    <string name="menu_item_moved_down">%1$s به پایین منتقل شد، موقعیت %2$d از %3$d</string>
+    <string name="menu_item_position">%1$s، موقعیت %2$d از %3$d</string>
+    <string name="title_pref_rotor_items">همه موارد</string>
+    <string name="summary_pref_rotor_items">اقلامی را که روتور از آن ها عبور می کند، انتخاب کرده و سفارش دهید. شامل همه چیز از کنترل های خواندن و منوی سریع است. وقتی «گروه‌بندی پیمایش روتور» روشن است، این فهرست گروه «همه موارد» است؛ وقتی خاموش است، روتور همیشه از این فهرست استفاده می‌کند.</string>
+    <string name="summary_reorder_reading_controls">موارد را روشن یا خاموش کنید و از Move up / Move down در یک ردیف برای تغییر ترتیب آن استفاده کنید.</string>
+    <string name="summary_reorder_rotor">موارد را روشن یا خاموش کنید و از Move up / Move down در یک ردیف برای تغییر ترتیب آن استفاده کنید. هر چیزی که به کنترل‌های خواندن یا منوی سریع اضافه می‌شود، به تنهایی در اینجا نشان داده می‌شود.</string>
+    <string name="shortcut_rotor_next">مورد بعدی روتور</string>
+    <string name="shortcut_rotor_previous">مورد روتور قبلی</string>
+    <string name="menu_action_toggle">نمایش یا پنهان کردن</string>
+    <string name="menu_item_shown">%1$s نشان داده شده است</string>
+    <string name="menu_item_hidden">%1$s پنهان شد</string>
+</resources>

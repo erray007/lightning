@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="title_pref_rotor_grouping">Agrupar la navegación con el rotor</string>
+<string name="summary_pref_rotor_grouping">Desliza tres dedos hacia la izquierda o la derecha para cambiar entre los grupos del rotor que estén activados. Deslizar tres dedos hacia arriba o abajo y el rotor recorren los elementos del grupo seleccionado</string>
+<string name="rotor_group_quick_menu">Elementos del menú rápido</string>
+<string name="rotor_group_reading_controls">Controles de lectura</string>
+<string name="rotor_group_all">Todos los elementos</string>
+<string name="whats_new_channel">Novedades</string>
+<string name="title_pref_rotor_groups">Grupos del rotor</string>
+<string name="summary_pref_rotor_groups">Crea tus propios grupos y elige sus elementos, activa o desactiva grupos y cambia su orden</string>
+<string name="summary_reorder_rotor_groups">Al deslizar tres dedos hacia la izquierda o la derecha te mueves, en este orden, entre los grupos activados aquí. Usa \"Subir\" / \"Bajar\" en una fila para cambiar el orden y \"Editar elementos\" para elegir qué contiene un grupo. Mantén presionada una fila para ver las mismas opciones.</string>
+<string name="summary_reorder_rotor_group_items">Marca los elementos que pertenecen a este grupo y usa \"Subir\" / \"Bajar\" en una fila para cambiar su orden. Marcar un elemento aquí no cambia los otros menús ni grupos.</string>
+<string name="rotor_group_create">Crear grupo nuevo</string>
+<string name="rotor_group_name_hint">Nombre del grupo</string>
+<string name="rotor_group_default_name">Grupo %1$d</string>
+<string name="rotor_group_edit_items">Editar elementos</string>
+<string name="rotor_group_rename">Cambiar nombre del grupo</string>
+<string name="rotor_group_delete">Eliminar grupo</string>
+<string name="rotor_group_delete_confirm">¿Eliminar el grupo “%1$s”? Sus elementos se mantienen en los otros menús y grupos.</string>
+<string name="rotor_group_deleted">%1$s eliminado</string>
+<string name="rotor_group_last_enabled">Al menos un grupo debe seguir activado</string>
+</resources>

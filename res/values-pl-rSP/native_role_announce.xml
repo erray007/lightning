@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_pref_native_role_announce">Ogłaszaj role elementów innych niż internetowe</string>
+    <string name="summary_pref_native_role_announce">Wybierz, które role elementów są ogłaszane, gdy skupiasz się na stronach zewnętrznych</string>
+    <string name="role_name_checkbox">Pole wyboru</string>
+    <string name="role_name_dropdown">Lista rozwijana</string>
+    <string name="role_name_edit_field">Pole tekstowe</string>
+    <string name="role_name_switch">Przełącznik</string>
+    <string name="role_name_slider">Suwak</string>
+    <string name="role_name_table_row_column">Wiersz i kolumna tabeli</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_pref_native_role_announce">宣布非網頁元素的角色</string>
+    <string name="summary_pref_native_role_announce">選擇當聚焦在網頁之外時宣布哪些元素角色</string>
+    <string name="role_name_checkbox">複選框</string>
+    <string name="role_name_dropdown">下拉清單</string>
+    <string name="role_name_edit_field">文字欄位</string>
+    <string name="role_name_switch">轉變</string>
+    <string name="role_name_slider">滑桿</string>
+    <string name="role_name_table_row_column">表格行和列</string>
+</resources>

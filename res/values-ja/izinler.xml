@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- General -> Set up permissions screen (IzinlerFragment). -->
+<resources>
+<string name="izinler_baslik">権限の設定</string>
+<string name="izinler_ozet">アプリが使用する権限と各権限の用途を確認し、許可します</string>
+<string name="izin_verildi">許可済み</string>
+<string name="izin_verilmedi">未許可</string>
+<string name="izin_bildirim_erisimi">通知へのアクセス</string>
+<string name="izin_bildirim_erisimi_amac">画面がオンになったときに待機中の通知数を読み上げるため、およびクイックメニューの「メディアシーク」で再生中のメディアを移動するため。</string>
+<string name="izin_mikrofon">マイク</string>
+<string name="izin_mikrofon_amac">音声入力とアシスタントとの会話のため。</string>
+<string name="izin_telefon">電話</string>
+<string name="izin_telefon_amac">ジェスチャーで通話に応答・終了するため、通話中に正しく動作するため、およびステータスバー情報でモバイルネットワークの種類（4G、5G）を読み上げるため。</string>
+<string name="izin_bildirim_gosterme">通知の表示</string>
+<string name="izin_bildirim_gosterme_amac">一時停止後にスクリーンリーダーを再開する通知を表示するため。</string>
+<string name="izin_rahatsiz_etmeyin">サイレントモードへのアクセス</string>
+<string name="izin_rahatsiz_etmeyin_amac">クイックメニューから着信音モード（マナー、バイブ）を変更するため。</string>
+<string name="izin_kesin_alarm">アラームとリマインダー</string>
+<string name="izin_kesin_alarm_amac">時報が正確な時刻に時間を知らせるため（正確なスケジュール設定）。</string>
+<string name="izin_sistem_ayarlari">システム設定の変更</string>
+<string name="izin_sistem_ayarlari_amac">スクリーンカーテンがオンのときに画面の明るさも下げるため。カーテンはこれがなくても動作します。</string>
+<string name="izin_pil">電池の最適化から除外</string>
+<string name="izin_pil_amac">スマートフォンがバックグラウンドでスクリーンリーダーを終了しないようにするため。推奨。</string>
+<string name="izin_guvenli_ayarlar">安全な設定（パソコンからのみ）</string>
+<string name="izin_guvenli_ayarlar_amac">システムのユーザー補助設定の一部を直接変更するため。パソコンから adb コマンドでのみ許可できます。ダブルタップでコマンドをコピーします。アプリはこれがなくても動作します。</string>
+<string name="izin_guvenli_ayarlar_kopyalandi">adb コマンドをクリップボードにコピーしました</string>
+<string name="izin_uygulama_bilgisinden">この権限は以前に拒否されています。アプリ情報画面の「権限」で許可できます。</string>
+<string name="izin_bildirim_erisimi_kisitli">スイッチがグレーでオンにならない場合: アプリ情報を開き、右上のメニューをタップして「制限付き設定を許可」を選び、もう一度お試しください。</string>
+</resources>

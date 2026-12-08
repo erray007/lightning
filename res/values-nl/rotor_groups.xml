@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="title_pref_rotor_grouping">Rotornavigatie groeperen</string>
+<string name="summary_pref_rotor_grouping">Veeg met drie vingers naar links of rechts om te wisselen tussen de rotorgroepen die aan staan. Vegen met drie vingers omhoog of omlaag en de rotor doorlopen de items van de geselecteerde groep</string>
+<string name="rotor_group_quick_menu">Snelmenu-items</string>
+<string name="rotor_group_reading_controls">Leesbediening</string>
+<string name="rotor_group_all">Alle items</string>
+<string name="whats_new_channel">Nieuw</string>
+<string name="title_pref_rotor_groups">Rotorgroepen</string>
+<string name="summary_pref_rotor_groups">Maak eigen groepen en kies hun items, zet groepen aan of uit en wijzig hun volgorde</string>
+<string name="summary_reorder_rotor_groups">Met drie vingers naar links of rechts vegen wisselt in deze volgorde tussen de groepen die hier aan staan. Gebruik \"Ga omhoog\" / \"Ga naar beneden\" op een rij om de volgorde te wijzigen en \"Items bewerken\" om te kiezen wat een groep bevat. Lang drukken op een rij geeft dezelfde opties.</string>
+<string name="summary_reorder_rotor_group_items">Vink de items aan die in deze groep horen en gebruik \"Ga omhoog\" / \"Ga naar beneden\" op een rij om hun volgorde te wijzigen. Een item hier aanvinken wijzigt de andere menu\'s en groepen niet.</string>
+<string name="rotor_group_create">Nieuwe groep maken</string>
+<string name="rotor_group_name_hint">Groepsnaam</string>
+<string name="rotor_group_default_name">Groep %1$d</string>
+<string name="rotor_group_edit_items">Items bewerken</string>
+<string name="rotor_group_rename">Groep hernoemen</string>
+<string name="rotor_group_delete">Groep verwijderen</string>
+<string name="rotor_group_delete_confirm">Groep “%1$s” verwijderen? De items blijven in de andere menu\'s en groepen staan.</string>
+<string name="rotor_group_deleted">%1$s verwijderd</string>
+<string name="rotor_group_last_enabled">Er moet minstens één groep aan blijven staan</string>
+</resources>

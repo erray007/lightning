@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="title_pref_rotor_grouping">Группировать навигацию ротором</string>
+<string name="summary_pref_rotor_grouping">Проведите тремя пальцами влево или вправо, чтобы переключаться между включенными группами ротора. Свайпы тремя пальцами вверх или вниз и ротор перемещают по элементам выбранной группы</string>
+<string name="rotor_group_quick_menu">Элементы меню быстрого доступа</string>
+<string name="rotor_group_reading_controls">Управление чтением</string>
+<string name="rotor_group_all">Все элементы</string>
+<string name="whats_new_channel">Что нового</string>
+<string name="title_pref_rotor_groups">Группы ротора</string>
+<string name="summary_pref_rotor_groups">Создавайте свои группы и выбирайте их элементы, включайте и выключайте группы и меняйте их порядок</string>
+<string name="summary_reorder_rotor_groups">Свайп тремя пальцами влево или вправо переключает между включенными здесь группами в этом порядке. Используйте \"Вверх\" / \"Двигаться вниз\" в строке, чтобы изменить порядок, и \"Изменить элементы\", чтобы выбрать, что входит в группу. Те же параметры доступны при долгом нажатии на строку.</string>
+<string name="summary_reorder_rotor_group_items">Отметьте элементы, которые должны входить в эту группу, и используйте \"Вверх\" / \"Двигаться вниз\" в строке, чтобы изменить их порядок. Отметка элемента здесь не меняет другие меню и группы.</string>
+<string name="rotor_group_create">Создать новую группу</string>
+<string name="rotor_group_name_hint">Название группы</string>
+<string name="rotor_group_default_name">Группа %1$d</string>
+<string name="rotor_group_edit_items">Изменить элементы</string>
+<string name="rotor_group_rename">Переименовать группу</string>
+<string name="rotor_group_delete">Удалить группу</string>
+<string name="rotor_group_delete_confirm">Удалить группу «%1$s»? Ее элементы останутся в других меню и группах.</string>
+<string name="rotor_group_deleted">Удалено: %1$s</string>
+<string name="rotor_group_last_enabled">Хотя бы одна группа должна оставаться включенной</string>
+</resources>

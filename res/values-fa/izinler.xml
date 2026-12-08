@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- General -> Set up permissions screen (IzinlerFragment). -->
+<resources>
+<string name="izinler_baslik">تنظیم مجوزها</string>
+<string name="izinler_ozet">مجوزهایی را که برنامه استفاده می‌کند و کاربرد هر کدام را ببینید و آن‌ها را اعطا کنید</string>
+<string name="izin_verildi">اعطا شده</string>
+<string name="izin_verilmedi">اعطا نشده</string>
+<string name="izin_bildirim_erisimi">دسترسی به اعلان‌ها</string>
+<string name="izin_bildirim_erisimi_amac">برای گفتن تعداد اعلان‌های در انتظار هنگام روشن شدن صفحه، و برای جابه‌جایی در رسانهٔ در حال پخش با «جابه‌جایی در رسانه» در منوی سریع.</string>
+<string name="izin_mikrofon">میکروفون</string>
+<string name="izin_mikrofon_amac">برای دیکته و صحبت با دستیار.</string>
+<string name="izin_telefon">تلفن</string>
+<string name="izin_telefon_amac">برای پاسخ دادن و پایان دادن تماس‌ها با اشاره، رفتار درست هنگام تماس، و گفتن نوع شبکهٔ تلفن همراه (4G، 5G) در اطلاعات نوار وضعیت.</string>
+<string name="izin_bildirim_gosterme">نمایش اعلان‌ها</string>
+<string name="izin_bildirim_gosterme_amac">برای نمایش اعلانی که صفحه‌خوان را پس از توقف موقت از سر می‌گیرد.</string>
+<string name="izin_rahatsiz_etmeyin">دسترسی به «مزاحم نشوید»</string>
+<string name="izin_rahatsiz_etmeyin_amac">برای تغییر حالت زنگ (بی‌صدا، لرزش) از منوی سریع.</string>
+<string name="izin_kesin_alarm">زنگ‌های هشدار و یادآوری‌ها</string>
+<string name="izin_kesin_alarm_amac">تا ساعت گویا ساعت را دقیقاً سر وقت اعلام کند (زمان‌بندی دقیق).</string>
+<string name="izin_sistem_ayarlari">تغییر تنظیمات سیستم</string>
+<string name="izin_sistem_ayarlari_amac">برای کم کردن روشنایی صفحه نیز هنگامی که پردهٔ صفحه روشن است. پرده بدون آن هم کار می‌کند.</string>
+<string name="izin_pil">مستثنی کردن از بهینه‌سازی باتری</string>
+<string name="izin_pil_amac">تا تلفن صفحه‌خوان را در پس‌زمینه نبندد. توصیه می‌شود.</string>
+<string name="izin_guvenli_ayarlar">تنظیمات امن (فقط از رایانه)</string>
+<string name="izin_guvenli_ayarlar_amac">برای تغییر مستقیم برخی تنظیمات دسترس‌پذیری سیستم. فقط از رایانه با دستور adb اعطا می‌شود؛ برای کپی دستور دو بار ضربه بزنید. برنامه بدون آن هم کار می‌کند.</string>
+<string name="izin_guvenli_ayarlar_kopyalandi">دستور adb در بریده‌دان کپی شد</string>
+<string name="izin_uygulama_bilgisinden">این مجوز قبلاً رد شده است. می‌توانید آن را در بخش مجوزهای صفحهٔ اطلاعات برنامه اعطا کنید.</string>
+<string name="izin_bildirim_erisimi_kisitli">اگر کلید خاکستری است و روشن نمی‌شود: اطلاعات برنامه را باز کنید، روی منوی بالا سمت راست ضربه بزنید و «اجازه دادن به تنظیمات محدودشده» را انتخاب کنید، سپس دوباره امتحان کنید.</string>
+</resources>

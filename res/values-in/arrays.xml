@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="html_input_to_desc_values">
+        <item>Tombol</item>
+        <item>Kotak centang</item>
+        <item>Pemilih warna</item>
+        <item>Kontrol tanggal dan waktu</item>
+        <item>Kontrol tanggal dan waktu</item>
+        <item>Kontrol tanggal</item>
+        <item>Bidang teks alamat email</item>
+        <item>Pemilih file</item>
+        <item></item>
+        <item>Tombol</item>
+        <item>Kontrol bulan</item>
+        <item>Bidang teks angka</item>
+        <item>Bidang teks kata sandi</item>
+        <item>Tombol radio</item>
+        <item>Slider</item>
+        <item>Reset</item>
+        <item>Bidang teks pencarian</item>
+        <item>Tombol</item>
+        <item>Bidang teks nomor telepon</item>
+        <item>Edit teks</item>
+        <item>Bidang teks alamat web</item>
+        <item>Kontrol minggu dalam tahun</item>
+    </string-array>
+    <string-array name="html_role_to_desc_values">
+        <item>Peringatan</item>
+        <item>Pop-up informasi</item>
+        <item>Tombol</item>
+        <item>Kotak centang</item>
+        <item>Menu tarik turun</item>
+        <item>Pop-up konfirmasi</item>
+        <item>Sel kisi</item>
+        <item>Tautan</item>
+        <item>log</item>
+        <item>Teks marquee</item>
+        <item>Item menu</item>
+        <item>Kotak centang</item>
+        <item>Tombol radio item menu</item>
+        <item>Opsi</item>
+        <item>Bilah kemajuan</item>
+        <item>Tombol radio</item>
+        <item>Daftar tombol radio</item>
+        <item>Bilah gulir</item>
+        <item>Slider</item>
+        <item>Tombol putar</item>
+        <item>Status</item>
+        <item>Tab</item>
+        <item>Panel tab</item>
+        <item>Kotak teks</item>
+        <item>Pewaktu</item>
+        <item>Bilah alat</item>
+        <item>Tip alat</item>
+        <item>Item pohon</item>
+    </string-array>
+    <string-array name="html_tag_to_desc_values">
+        <item>Tautan</item>
+        <item>Judul satu</item>
+        <item>Judul dua</item>
+        <item>Judul tiga</item>
+        <item>Judul empat</item>
+        <item>Judul lima</item>
+        <item>Judul enam</item>
+        <item>Tombol</item>
+        <item>Menu tarik turun</item>
+        <item>Tabel</item>
+        <item>Bidang teks</item>
+    </string-array>
+    <string-array name="pref_night_mode_entries">
+        <item>Ikuti sistem</item>
+        <item>Terang</item>
+        <item>Gelap</item>
+    </string-array>
+    <string-array name="assistant_alarm_keywords">
+        <item>alarm</item>
+    </string-array>
+    <string-array name="assistant_battery_phrases">
+        <item>baterai</item>
+        <item>level daya</item>
+    </string-array>
+    <string-array name="assistant_call_keywords">
+        <item>telepon</item>
+        <item>hubungi</item>
+    </string-array>
+    <string-array name="assistant_no_keywords">
+        <item>tidak</item>
+        <item>batal</item>
+    </string-array>
+    <string-array name="assistant_open_keywords">
+        <item>buka</item>
+        <item>jalankan</item>
+        <item>mulai</item>
+    </string-array>
+    <string-array name="assistant_time_phrases">
+        <item>jam berapa</item>
+        <item>pukul berapa</item>
+    </string-array>
+    <string-array name="assistant_yes_keywords">
+        <item>ya</item>
+        <item>konfirmasi</item>
+        <item>oke</item>
+    </string-array>
+
+    <!-- VoIP cagri dugmesi arama anahtarlari (2026-10-18). Bunlar GORUNEN
+         metin degil, uygulamanin dugme etiketinde aranan parcalardir.
+         Ingilizce ogeler bilerek birlikte tasinir: bazi uygulamalar etiketi
+         cevirmiyor. Kisa/genel parca YAZILMAZ : Turkcede "ac" yazilsa
+         "Hoparloru ac" dugmesine takilirdi. -->
+    <string-array name="voip_metin_yanitla">
+        <item>jawab</item>
+        <item>terima</item>
+        <item>answer</item>
+        <item>accept</item>
+        <item>pick up</item>
+    </string-array>
+    <string-array name="voip_metin_bitir">
+        <item>akhiri panggilan</item>
+        <item>tutup telepon</item>
+        <item>tinggalkan panggilan</item>
+        <item>end call</item>
+        <item>hang up</item>
+        <item>leave call</item>
+        <item>disconnect</item>
+    </string-array>
+    <string-array name="voip_metin_reddet">
+        <item>tolak</item>
+        <item>abaikan</item>
+        <item>decline</item>
+        <item>reject</item>
+        <item>dismiss</item>
+        <item>ignore</item>
+    </string-array>
+<string-array name="pref_settings_layout_entries">
+<item>Bertab</item>
+<item>Daftar datar</item>
+</string-array>
+</resources>

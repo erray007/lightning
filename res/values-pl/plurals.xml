@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="template_containers">
+        <item quantity="other">%1$s wyświetla %2$d elementów</item>
+        <item quantity="one">%1$s wyświetla %2$d elementów</item>
+    </plurals>
+    <plurals name="timer_unit_hours">
+        <item quantity="one">%d godzina</item>
+        <item quantity="few">%d godziny</item>
+        <item quantity="many">%d godzin</item>
+        <item quantity="other">%d godziny</item>
+    </plurals>
+    <plurals name="timer_unit_minutes">
+        <item quantity="one">%d minuta</item>
+        <item quantity="few">%d minuty</item>
+        <item quantity="many">%d minut</item>
+        <item quantity="other">%d minuty</item>
+    </plurals>
+    <plurals name="timer_unit_seconds">
+        <item quantity="one">%d sekunda</item>
+        <item quantity="few">%d sekundy</item>
+        <item quantity="many">%d sekund</item>
+        <item quantity="other">%d sekundy</item>
+    </plurals>
+    <plurals name="template_list_item_count">
+    <item quantity="one">%1$d element, zignorowano %2$d</item>
+    <item quantity="few">%1$d elementy, zignorowano %2$d</item>
+    <item quantity="many">%1$d elementów, zignorowano %2$d</item>
+    <item quantity="other">%1$d elementu, zignorowano %2$d</item>
+  </plurals>
+    <plurals name="template_list_row_count">
+    <item quantity="one">%1$d wiersz</item>
+    <item quantity="few">%1$d wiersze</item>
+    <item quantity="many">%1$d wierszy</item>
+    <item quantity="other">%1$d wiersza</item>
+  </plurals>
+    <plurals name="template_list_column_count">
+    <item quantity="one">%1$d kolumna</item>
+    <item quantity="few">%1$d kolumny</item>
+    <item quantity="many">%1$d kolumn</item>
+    <item quantity="other">%1$d kolumny</item>
+  </plurals>
+    <plurals name="template_list_total_count">
+    <item quantity="one">%1$d element</item>
+    <item quantity="few">%1$d elementy</item>
+    <item quantity="many">%1$d elementów</item>
+    <item quantity="other">%1$d elementu</item>
+  </plurals>
+<plurals name="bildirim_sayisi">
+<item quantity="one">%d powiadomienie</item>
+<item quantity="few">%d powiadomienia</item>
+<item quantity="many">%d powiadomień</item>
+<item quantity="other">%d powiadomienia</item>
+</plurals>
+<plurals name="store_results">
+<item quantity="one">%1$d wtyczka</item>
+<item quantity="few">%1$d wtyczki</item>
+<item quantity="many">%1$d wtyczek</item>
+<item quantity="other">%1$d wtyczki</item>
+</plurals>
+<plurals name="store_updating">
+<item quantity="one">Aktualizowanie %1$d wtyczki</item>
+<item quantity="few">Aktualizowanie %1$d wtyczek</item>
+<item quantity="many">Aktualizowanie %1$d wtyczek</item>
+<item quantity="other">Aktualizowanie %1$d wtyczki</item>
+</plurals>
+<plurals name="store_updates_available">
+<item quantity="one">Dostępna %d aktualizacja wtyczki</item>
+<item quantity="few">Dostępne %d aktualizacje wtyczek</item>
+<item quantity="many">Dostępnych %d aktualizacji wtyczek</item>
+<item quantity="other">Dostępne %d aktualizacji wtyczek</item>
+</plurals>
+<plurals name="store_updates_installed">
+<item quantity="one">Zaktualizowano %d wtyczkę</item>
+<item quantity="few">Zaktualizowano %d wtyczki</item>
+<item quantity="many">Zaktualizowano %d wtyczek</item>
+<item quantity="other">Zaktualizowano %d wtyczki</item>
+</plurals>
+</resources>

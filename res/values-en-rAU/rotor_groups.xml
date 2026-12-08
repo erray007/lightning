@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="title_pref_rotor_grouping">Group rotor navigation</string>
+<string name="summary_pref_rotor_grouping">Swipe left or right with three fingers to switch between the rotor groups that are turned on. Swiping up or down with three fingers and the rotor move through the items of the selected group</string>
+<string name="rotor_group_quick_menu">Quick menu items</string>
+<string name="rotor_group_reading_controls">Reading controls</string>
+<string name="rotor_group_all">All items</string>
+<string name="whats_new_channel">What\'s new</string>
+<string name="title_pref_rotor_groups">Rotor groups</string>
+<string name="summary_pref_rotor_groups">Create your own groups and choose their items, turn groups on or off and change their order</string>
+<string name="summary_reorder_rotor_groups">Swiping left or right with three fingers moves between the groups turned on here, in this order. Use \"Move up\" / \"Move down\" on a row to change the order and \"Edit items\" to choose what a group contains. Long press a row for the same options.</string>
+<string name="summary_reorder_rotor_group_items">Tick the items that belong in this group, and use \"Move up\" / \"Move down\" on a row to change their order. Ticking an item here does not change the other menus or groups.</string>
+<string name="rotor_group_create">Create new group</string>
+<string name="rotor_group_name_hint">Group name</string>
+<string name="rotor_group_default_name">Group %1$d</string>
+<string name="rotor_group_edit_items">Edit items</string>
+<string name="rotor_group_rename">Rename group</string>
+<string name="rotor_group_delete">Delete group</string>
+<string name="rotor_group_delete_confirm">Delete the group “%1$s”? Its items stay in the other menus and groups.</string>
+<string name="rotor_group_deleted">%1$s deleted</string>
+<string name="rotor_group_last_enabled">At least one group must stay on</string>
+</resources>

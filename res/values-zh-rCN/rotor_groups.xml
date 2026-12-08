@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="title_pref_rotor_grouping">分组转子导航</string>
+<string name="summary_pref_rotor_grouping">用三指向左或向右滑动，可在已开启的转子组之间切换。用三指向上或向下滑动以及转子会在所选组的项目之间移动</string>
+<string name="rotor_group_quick_menu">快捷菜单项目</string>
+<string name="rotor_group_reading_controls">朗读控制</string>
+<string name="rotor_group_all">全部项目</string>
+<string name="whats_new_channel">新功能</string>
+<string name="title_pref_rotor_groups">转子组</string>
+<string name="summary_pref_rotor_groups">创建自己的组并选择其中的项目，开启或关闭组，并调整它们的顺序</string>
+<string name="summary_reorder_rotor_groups">用三指向左或向右滑动时，会按此顺序在此处已开启的组之间切换。在某一行上使用“向上移动”/“下移”可更改顺序，使用“编辑项目”可选择组中包含的内容。长按某一行也会显示相同的选项。</string>
+<string name="summary_reorder_rotor_group_items">勾选属于此组的项目，并在某一行上使用“向上移动”/“下移”更改它们的顺序。在此勾选项目不会更改其他菜单或组。</string>
+<string name="rotor_group_create">新建组</string>
+<string name="rotor_group_name_hint">组名称</string>
+<string name="rotor_group_default_name">组 %1$d</string>
+<string name="rotor_group_edit_items">编辑项目</string>
+<string name="rotor_group_rename">重命名组</string>
+<string name="rotor_group_delete">删除组</string>
+<string name="rotor_group_delete_confirm">要删除组“%1$s”吗？其中的项目仍会保留在其他菜单和组中。</string>
+<string name="rotor_group_deleted">已删除%1$s</string>
+<string name="rotor_group_last_enabled">至少要开启一个组</string>
+</resources>

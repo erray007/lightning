@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="title_pref_rotor_grouping">Agrupar a navegação do rotor</string>
+<string name="summary_pref_rotor_grouping">Deslize três dedos para a esquerda ou para a direita para alternar entre os grupos do rotor que estão ativados. Deslizar três dedos para cima ou para baixo e o rotor percorrem os itens do grupo selecionado</string>
+<string name="rotor_group_quick_menu">Itens do menu rápido</string>
+<string name="rotor_group_reading_controls">Controles de leitura</string>
+<string name="rotor_group_all">Todos os itens</string>
+<string name="whats_new_channel">Novidades</string>
+<string name="title_pref_rotor_groups">Grupos do rotor</string>
+<string name="summary_pref_rotor_groups">Crie seus próprios grupos e escolha os itens deles, ative ou desative grupos e mude a ordem</string>
+<string name="summary_reorder_rotor_groups">Deslizar três dedos para a esquerda ou para a direita alterna, nesta ordem, entre os grupos ativados aqui. Use \"Subir\" / \"Mover para baixo\" em uma linha para mudar a ordem e \"Editar itens\" para escolher o que um grupo contém. Toque e mantenha pressionada uma linha para ver as mesmas opções.</string>
+<string name="summary_reorder_rotor_group_items">Marque os itens que fazem parte deste grupo e use \"Subir\" / \"Mover para baixo\" em uma linha para mudar a ordem deles. Marcar um item aqui não altera os outros menus nem grupos.</string>
+<string name="rotor_group_create">Criar novo grupo</string>
+<string name="rotor_group_name_hint">Nome do grupo</string>
+<string name="rotor_group_default_name">Grupo %1$d</string>
+<string name="rotor_group_edit_items">Editar itens</string>
+<string name="rotor_group_rename">Renomear grupo</string>
+<string name="rotor_group_delete">Excluir grupo</string>
+<string name="rotor_group_delete_confirm">Excluir o grupo “%1$s”? Os itens dele continuam nos outros menus e grupos.</string>
+<string name="rotor_group_deleted">%1$s excluído</string>
+<string name="rotor_group_last_enabled">Pelo menos um grupo precisa ficar ativado</string>
+</resources>

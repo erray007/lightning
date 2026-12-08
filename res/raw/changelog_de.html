@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Neu in Version 2.8</title>
+<style>
+body { font-family: sans-serif; line-height: 1.5; margin: 16px; }
+@media (prefers-color-scheme: dark) { body { background: #121212; color: #e8e8e8; } }
+</style>
+</head>
+<body>
+<h1>Neu in Version 2.8</h1>
+<ul>
+<li>Töne der Braille-Tastatur: sechs mitgelieferte Designs, eigene Designs erstellen und bearbeiten, ein Ton für jedes Ereignis (Zeichen tippen, Leerzeichen, Löschen, neue Zeile, Großbuchstabe, Cursor und mehr) aus jeder Tondatei auf deinem Telefon, Export und Import. Getrennt von den Tönen des Screenreaders. Halte die Punkte 3 und 6, um zum nächsten Design zu wechseln.</li>
+<li>Türkische Kurzschrift: verkettete Endungen folgen jetzt der Vokalharmonie (çevireceksin, gelmişsin), Wörter, die mit den Buchstaben einer Zwei-Buchstaben-Kürzung beginnen, werden mit Punkt 4 davor geschrieben (klavye), und erweichte Wörter und Ausnahmen werden richtig gelesen (kitabı, harfleri, gerek).</li>
+<li>Menüs als Tabelle: Unter Menüs bearbeiten die Menüdarstellung auf Tabelle stellen (Tabellenspalten 2, 3 oder 4), dann erscheinen das globale und das lokale Menü in Zeilen und Spalten. Nach rechts oder links wischen für die nächste oder vorherige Zeile, nach oben oder unten durch die Einträge der Zeile; der Screenreader sagt Zeile und Spalte an.</li>
+<li>Anrufe von Apps wie WhatsApp, Telegram und Signal von jedem Bildschirm aus: Magic Tap nimmt einen klingelnden Anruf über seine Anrufbenachrichtigung an, ein zweites Magic Tap beendet den laufenden Anruf, auch wenn der Anrufbildschirm verlassen wurde (mit Benachrichtigungszugriff). Die neuen Aktionen Anruf annehmen und Anruf beenden lassen sich Gesten zuweisen; Anruf beenden lehnt einen klingelnden Anruf ab oder beendet den laufenden und lehnt während eines Telefonats zuerst den klingelnden App-Anruf ab.</li>
+<li>Eigene Menüs: Unter Menüs bearbeiten > Eigene Menüs eigene Menüs erstellen, benennen und alles hineinlegen, was eine Geste kann (Funktionen, Apps, Makros, Plugins, andere Menüs), auch in Ordnern. Ein Menü mit „Ein Menü“ einer beliebigen Geste oder Lautstärketaste zuweisen; es öffnet sich je nach Menüdarstellung als Liste oder Tabelle.</li>
+<li>Anrufe per Wischen annehmen und ablehnen: Während ein Anruf klingelt, auch von WhatsApp, Telegram oder Signal, wird die Lesesteuerung zu „Anruf“; nach unten wischen nimmt an, nach oben lehnt ab. Mit drei Fingern nach oben oder unten geht es zurück zu den Lesesteuerungen, und die vorige kommt zurück, wenn der Anruf nicht mehr klingelt. Abschaltbar in den Fokuseinstellungen mit „Anrufe per Wischen annehmen und ablehnen“.</li>
+<li>Menüs und Anrufe: In der Listendarstellung bringt Zurück oder Abbrechen aus einem Untermenü das Menü darüber auf der Zeile zurück, von der es geöffnet wurde; ein Menü, das geöffnet wurde, während ein anderes sich schloss, reagierte nicht auf Tippen, jetzt schon. Während eines Telefonats nehmen Anruf annehmen und Magic Tap zuerst den klingelnden App-Anruf an, und Anruf beenden lehnt ihn ab, während das Telefonat weiterläuft.</li>
+<li>Spielmodus: Wähle die Spiele für blinde Menschen, die du mit Gesten spielst. Ist eines davon im Vordergrund, stoppt „Tippen und Entdecken“ und der ganze Bildschirm gehört dem Spiel; das Fenster des Spiels wird nicht vorgelesen, Anrufe und Benachrichtigungen schon. Drücke beide Lautstärketasten zusammen, um „Tippen und Entdecken“ zurückzuholen.</li>
+<li>Die Töne für Gestenbeginn und Gestenende wurden entfernt; die Vibration zu Beginn einer Geste bleibt.</li>
+<li>WhatsApp, während das Gegenüber tippt: Der Screenreader hängt nach einer Wischgeste nicht mehr bis zu einer halben Sekunde. Der Ton für das erste oder letzte Listenelement wird jetzt ohne Durchsuchen des ganzen Bildschirms bestimmt, und eine Berührung während der Sprachausgabe fragt die App nicht mehr ab.</li>
+<li>Neue Einstellung Tippen-Erkunden nach einer Wischgeste pausieren (Berührungseinstellungen, standardmäßig aus, 100 bis 1000 ms): Direkt nach einer Wischgeste wird eine neue Berührung kurz nicht vorgelesen, sodass eine schnelle nächste Wischgeste den Fokus nicht auf das Element unter dem Finger setzt.</li>
+<li>Tastatur: Nach dem Tippen eines Buchstabens geht Wischen nach rechts oder links von dieser Taste zur nächsten weiter, statt die Tastatur zu verlassen. Gboard zeichnet seine Tasten nach jedem Buchstaben neu, und der Fokus fiel auf das Textfeld.</li>
+<li>Plugin-Store: Installierte Plugins werden im Tab Installiert des Stores verwaltet, der jetzt auch Skript ausführen, Berechtigungen, Globales Menü und Neu laden bietet; die eigene Liste auf dem Plugin-Bildschirm entfällt (sie erscheint nur, wenn der Store abgeschaltet ist). Store-Zeilen und Details zeigen, wie oft jedes Plugin heruntergeladen wurde.</li>
+<li>Die App läuft jetzt nur noch auf 64-Bit-Telefonen; Telefone, die nur 32-Bit-Apps ausführen können, bleiben auf der aktuellen Version und erhalten keine weiteren Updates.</li>
+<li>Kontrollzentrum auf Xiaomi (MIUI): Wischen geht jetzt durch seine Elemente (WLAN, Bluetooth, Helligkeit und die übrigen); vorher blieb der Fokus zwischen den ersten Elementen hängen und nur Tippen &amp; Entdecken funktionierte. Auch in anderen Fenstern, deren Elemente ihr übergeordnetes Element nicht melden, bleibt das Wischen nicht mehr hängen.</li>
+<li>Unterstützung für Braillezeilen (Bluetooth): Freedom Scientific Focus, HumanWare Brailliant, HIMS, Baum, Handy Tech, Alva, Papenmeier, Seika, BrailleMemo, Voyager und ähnliche Zeilen lassen sich verbinden. Einschalten unter Einstellungen > Werkzeuge > Use a braille display (standardmäßig aus). Das fokussierte Element erscheint auf der Zeile mit der gewählten Brailletabelle, Kurzschrift eingeschlossen; mit den Tasten der Zeile scrollen Sie, mit den Cursorrouting-Tasten aktivieren Sie ein Element, wechseln zwischen Elementen und nutzen die Befehle Startbildschirm und Zurück. Sie können auch mit den Tasten der Zeile schreiben: ab Android 13 geht der Text direkt in das fokussierte Feld, darunter wird die NVMA-Brailletastatur verwendet; die Methode wählen Sie unter Typing from the braille display. USB-Verbindungen folgen in späteren Versionen.</li>
+<li>Die Sprechgeschwindigkeit reicht jetzt bis zur höchsten Geschwindigkeit von TalkBack: Im Schnellmenü und in Profilen geht es über 100 % hinaus in 25-%-Schritten bis 600 %. Ihre aktuelle Geschwindigkeit bleibt gleich; wie schnell es tatsächlich wird, hängt von Ihrer Sprachausgabe ab.</li>
+<li>Seitenwechsel werden angesagt: Auf Bildschirmen, die seitenweise blättern, wie dem Fotobetrachter von WhatsApp, wird beim Seitenwechsel wie bei TalkBack „Seite 2 von 5“ gesagt. Außerdem wird bei ausgeschaltetem Am Ende des Inhalts zur Seite blättern am Listenende auf diesen Bildschirmen nicht mehr zur nächsten Seite (etwa zum nächsten Foto) gewechselt.</li>
+<li>Magisches Tippen in einem Textfeld: Beim Bearbeiten eines Textfelds startet oder stoppt das magische Tippen das Diktieren, auch wenn die erweiterte Textbearbeitung aus ist.</li>
+<li>Beim Öffnen einer App oder eines Fensters ertönen der Fenster-Sound und der Titel nur einmal; wiederholte Fensterereignisse, während sich der Bildschirm aufbaut, bleiben wie bei TalkBack stumm.</li>
+<li>Neue Einstellung Animationen ausschalten (Fokuseinstellungen, ab Android 13, standardmäßig aus): schaltet Fenster- und Übergangsanimationen auf dem ganzen Telefon aus, sodass neue Fenster schneller öffnen und vorgelesen werden. Die Animationen kommen zurück, wenn Sie die Einstellung oder den Screenreader ausschalten.</li>
+<li>Doppeltippen ist zuverlässiger: Nach einem kurzen Tippen wartet der Screenreader ab dem Anheben des Fingers auf das zweite Tippen, sodass Doppeltipper bei schneller Erkundung nicht mehr verloren gehen. Berühren Sie die Erkundungsgeschwindigkeit und Geschwindigkeit der Tastaturerkundung zeigen jetzt die echte Wartezeit in Millisekunden (Berührung 70 bis 350, Tastatur 0 bis 350). Verwirft das Telefon ein Tippen, weil es beschäftigt ist, wird das Element unter dem Finger trotzdem vorgelesen.</li>
+<li>WhatsApp: Im Fenster zum Speichern eines Kontakts springt der Fokus nicht mehr ständig zum Ziehgriff und zur Schaltfläche Schließen, kleine Fenster bekommen kurze Titel, und das Wischen durch WhatsApp-Listen reagiert schneller.</li>
+<li>Neue Einstellung Zeit zwischen Tippvorgängen (Berührungseinstellungen, 150 bis 500 ms, Standard 250): kürzer liest einfaches Tippen schneller vor, länger hilft bei langsamem Tippen; langsames Doppeltippen geht nicht mehr verloren.</li>
+<li>Einstellungen wirken wieder sofort: Lautstärke der Tonausgabe, Tonausgabe und Vibration ein oder aus, Vibrationsstärke, Sprachausgabe, Bildschirm abdunkeln und Emojis wurden bisher erst nach dem Aus- und Einschalten des Screenreaders übernommen.</li>
+<li>Spanische Brailleschrift: Die Punkte 2-6 und 2-3-5 am Wortanfang schreiben jetzt wie in TalkBack die öffnenden Zeichen ¿ und ¡; am Wortende bleiben sie ? und !.</li>
+</ul>
+<h1>Neu in Version 2.7</h1>
+<ul>
+<li>In den Einstellungen mit Seitenmenü scrollt ein Wischen nach unten in einer langen Liste jetzt zuerst nach oben; das Seitenmenü öffnet sich erst, wenn die Liste am Anfang ist.</li>
+<li>Neue Rotoren mit vier und fünf Fingern: die ganze Hand wie einen Drehregler drehen. Standardmäßig wechseln vier Finger zum nächsten oder vorherigen Titel, fünf Finger spulen Medien vor oder zurück. Vor- und Zurückspulen lässt sich auch jeder Geste zuweisen.</li>
+<li>Die Gesteneinstellungen sind jetzt in Kategorien gegliedert: Öffne eine Kategorie, um nur ihre Gesten zu sehen. Zwei-Finger-Hin-und-zurück, Zwei- und Drei-Finger-Rotor sowie 3-, 4- und 5-Finger-Gesten haben jeweils einen Ein/Aus-Schalter, auch pro App. Neuer Drei-Finger-Rotor: Einen Finger in der Mitte ruhig halten und die anderen zwei um ihn drehen. Beide Rotoren funktionieren wie ein Drehregler: drehen, zurück und wieder drehen, ohne die Finger anzuheben, während ein schneller Schwung ein Schritt bleibt; der Zwei-Finger-Rotor wechselt standardmäßig zwischen Rotorgruppen. Zurücksetzen steht unten auf jedem Gestenbildschirm.</li>
+<li>Neue Zwei-Finger-Gesten: in einer Bewegung nach oben und unten, nach unten und oben, nach links und rechts, nach rechts und links. Mit zwei Fingern nach oben und unten geht es zurück, die übrigen lassen sich in den Grundgesten und Textbearbeitungsgesten zuweisen. Die erweiterte Gestenerkennung ist unter Android 13 und neuer jetzt standardmäßig an.</li>
+<li>Neues Element „KI-Aktionen“ im Schnellmenü und Rotor: Wische nach oben oder unten, um die Aktionen zu hören (Bildschirm beschreiben, fokussiertes Element beschreiben, Assistent, Text erkennen), und tippe doppelt, um die gehörte auszuführen.</li>
+<li>Das Beschriften unbeschrifteter Schaltflächen wurde korrigiert: Die neue Beschriftung wird sofort verwendet, ohne den Screenreader neu zu starten, und dieselbe Schaltfläche erhält keine doppelten Beschriftungen mehr.</li>
+<li>Das Pausieren der Sprachausgabe mit zwei Fingern wurde korrigiert: Tippe erneut mit zwei Fingern, und die Sprachausgabe geht bei dem Wort weiter, an dem sie angehalten hat, auch beim fortlaufenden Lesen.</li>
+<li>Plugins können ein schreibgeschütztes Textfeld anzeigen: Geben Sie einem Text- oder Zahlenfeld in einem Fensterformular oder auf einem Plugin-Bildschirm <code>readOnly = true</code> (türkisch <code>saltOkunur</code>). Sie können es zeichen-, wort- oder zeilenweise lesen, markieren und kopieren, aber es öffnet sich keine Tastatur und es lässt sich nicht ändern. Der Screenreader kündigt es als „Schreibgeschützt“ an.</li>
+<li>Neues Plugin-Ereignis <code>contentChanged</code> (türkisch <code>icerikDegisti</code>): Ein Plugin erfährt, wenn sich der Bildschirminhalt ändert. Änderungen werden zusammengefasst und höchstens viermal pro Sekunde übermittelt, zusammen mit der Anzahl seit dem letzten Aufruf, sodass ein Plugin messen kann, wie unruhig ein Bildschirm ist, ohne den Screenreader zu verlangsamen.</li>
+<li>Sucht ein Plugin auf dem Bildschirm nach einem Element (nach Text, Beschreibung oder ID), hält das den Screenreader nicht mehr auf. In WhatsApp konnte eine solche Suche, während die andere Person tippte, den Screenreader für mehr als eine halbe Sekunde blockieren.</li>
+</ul>
+<h1>Neu in Version 2.6</h1>
+<ul>
+<li>Die Ansicht der Einstellungen ist jetzt wählbar: Allgemein &gt; Einstellungsansicht. „Mit Reitern“ zeigt die Bereiche wie bisher in Reitern. „Flache Liste“ zeigt alle Bereiche, auch Allgemein, untereinander in einer einzigen Liste; tippen Sie auf einen Bereich, um seine Einstellungen zu öffnen.</li>
+<li>Doppeltippen öffnet jetzt einige Elemente, die sich vorher nicht aktivieren ließen, zum Beispiel Beiträge, die in Instagram-Direktnachrichten gesendet wurden. Nimmt ein Element die Aktivierung nicht an, wird nicht mehr stattdessen die umgebende Nachricht aktiviert, sondern das Element echt angetippt.</li>
+<li>Behoben: Nach dem Pausieren und Fortsetzen des Screenreaders passierte beim Doppeltippen auf die meisten Elemente nichts.</li>
+<li>Die Intervallansagen der Stoppuhr kommen jetzt pünktlich. Bei einem Intervall von 5 Minuten wurden „10 Minuten“ schon nach siebeneinhalb Minuten angesagt.</li>
+<li>„Zeit beim Entsperren ansagen“ spricht jetzt auch, wenn der Bildschirm eingeschaltet wird, nicht erst nach dem Entsperren.</li>
+<li>Neues Schnellmenü-Element „Vorheriger / nächster Titel“: Wischen Sie nach oben für den nächsten und nach unten für den vorherigen Titel. Auf dem Element hören Sie, was gerade läuft.</li>
+<li>Neues Schnellmenü-Element „Mediengeschwindigkeit“: Wischen Sie nach oben oder unten, um die Wiedergabegeschwindigkeit in Schritten von 0,25 zwischen 0,5 und 3 zu ändern. Das funktioniert in Playern, die es erlauben, etwa Podcast- und Hörbuch-Apps; in anderen Apps sagt das Element das an.</li>
+<li>Die Einstellung „Phonetisches Alphabet“ hat jetzt drei Optionen: „Nur Buchstabenname“, „Nur Buchstabierwort“ und neu „Buchstabe und Buchstabierwort“, bei der zuerst der Buchstabe und dann sein Buchstabierwort gelesen wird. Ihre bisherige Einstellung bleibt erhalten.</li>
+<li>Wenn Sie den Finger über die Tastatur bewegen, werden Satz- und Sonderzeichen jetzt in der Sprache des Screenreaders gelesen. Vorher wurden die meisten mit dem englischen Namen der Tastatur gelesen, etwa „period“.</li>
+</ul>
+<h1>Neu in Version 2.5</h1>
+<ul>
+<li>Neue Einstellung „Rotor-Navigation gruppieren“ (Fokus und Steuerung &gt; Menüs bearbeiten). Wenn sie aktiviert ist, wischen Sie mit drei Fingern nach links oder rechts, um zwischen den Gruppen Schnellmenü-Elemente, Leseeinstellungen und Alle Elemente zu wechseln, und mit drei Fingern nach oben oder unten, um durch die Elemente der ausgewählten Gruppe zu gehen. Auch der Rotor zeigt die Elemente der ausgewählten Gruppe. Ist die Einstellung aus, funktionieren die Gesten wie bisher.</li>
+<li>Hat sich das Änderungsprotokoll nach einem Update geändert, werden die Neuerungen jetzt als Benachrichtigung angezeigt; tippen Sie auf die Benachrichtigung, um das Änderungsprotokoll zu öffnen.</li>
+<li>Sie können eigene Rotor-Gruppen erstellen (Fokus und Steuerung &gt; Menüs bearbeiten &gt; Rotor-Gruppen). Geben Sie einer Gruppe mit „Neue Gruppe erstellen“ einen Namen, fügen Sie dann die gewünschten Leseeinstellungen und Schnellmenü-Elemente hinzu und bringen Sie sie in die gewünschte Reihenfolge. Jede Gruppe, auch Schnellmenü-Elemente, Leseeinstellungen und Alle Elemente, lässt sich ausschalten oder verschieben; Wischen mit drei Fingern nach links oder rechts wechselt nur zwischen den eingeschalteten Gruppen. Eigene Gruppen können umbenannt und gelöscht werden. Die Einstellung „Rotorartikel“ heißt jetzt „Alle Elemente“.</li>
+<li>Die App heißt jetzt Non Visual Mobile Access (NVMA). In den Bedienungshilfen, in der Verknüpfung und in den Meldungen beim Ein- und Ausschalten erscheint sie als NVMA.</li>
+<li>Plugins können jetzt eigene Bildschirme mit Schaltflächen, Kontrollkästchen, Textfeldern und Listen öffnen. Ein Plugin kann die Berechtigungen angeben, die es braucht, und sie werden bei der Installation erteilt. Neu ist außerdem das Beispiel-Plugin Dialer.</li>
+<li>Das globale Kontextmenü hat einen neuen Eintrag „Plugins“. Er listet Ihre aktivierten Plugins auf: Wählen Sie eines aus, um es zu öffnen, und hat es mehrere Skripte, wählen Sie das gewünschte aus.</li>
+<li>Der detaillierte Fokusmodus lässt sich jetzt per Geste ein- und ausschalten: Weisen Sie „Detaillierter Fokusmodus ein oder aus“ einer Geste oder einer Lautstärketasten-Verknüpfung zu.</li>
+</ul>
+<h1>Neu in Version 2.3</h1>
+<ul>
+<li>Plugins können jetzt Timer setzen und Benachrichtigungen senden. Ein Plugin kann sein Skript zu einer bestimmten Zeit, täglich oder in regelmäßigen Abständen ausführen, eine Benachrichtigung sprechen und anzeigen. Ein Tippen auf die Benachrichtigung oder eine ihrer Schaltflächen führt das Skript des Plugins aus. Timer, die verpasst wurden, während das Telefon oder der Screenreader aus war, werden danach gemeldet. Wird ein Plugin entfernt, deaktiviert oder aktualisiert, folgen ihm seine Timer. Details und ein Beispiel-Plugin „Erinnerung“ finden Sie in der Anleitung zum Schreiben von Plugins.</li>
+<li>Plugins können jetzt direkt Objekte aus Java-Klassen erzeugen, wie in AndroLua, z. B. <code>File(folder, "name")</code>. Diese Schreibweise, die in KI-geschriebenen Plugins üblich ist, scheiterte bisher mit der Fehlermeldung „attempt to call userdata“. Die Anleitung zum Schreiben von Plugins enthält jetzt Beispiele für die Verwendung von Java-Klassen.</li>
+<li>Behoben: Elemente wurden in Telegram und einigen anderen Apps nicht geöffnet, wenn in den Aktionen „Aktivieren“ gewählt und doppelt getippt wurde. Das Fenster mit dem Aktionsnamen und die Gestenanimation schlucken keine Berührungen mehr, und der Klick geht auf manchen Samsung-Telefonen nicht mehr unbemerkt verloren.</li>
+<li>Ist „Wechseln Sie automatisch zu Aktionen“ aktiviert, wechselt jetzt auch die Touch-Erkundung: Berühren Sie ein Element mit Aktionen, und das Lesesteuerelement springt zu dessen Aktionen. Die Navigation nach Überschriften, Links und Steuerelementen wechselt weiterhin nie.</li>
+<li>Die Aktionsliste wird jetzt bei jedem Wischen nach oben oder unten aktualisiert. Ändert die App ihre Aktionen, während der Fokus auf demselben Element bleibt, hören Sie also die aktuelle Liste. Ist die gewählte Aktion inzwischen verschwunden, wird keine andere Aktion an ihrer Stelle ausgeführt; Sie hören „Diese Aktion ist nicht mehr verfügbar“.</li>
+<li>Wenn Sie mit „Zurück“ zum vorherigen Bildschirm zurückkehren, kehrt der Fokus jetzt dorthin zurück, wo Sie waren; zuvor landete er manchmal auf der Zurück-Schaltfläche in der Navigationsleiste.</li>
+</ul>
+<h1>Neu in Version 2.2</h1>
+<ul>
+<li>Der Plugin-Store ist da: Werkzeuge &gt; Plugins &gt; Plugin-Store. Wie der Store von NVDA hat er die Tabs Installiert, Aktualisierbar, Verfügbar und Inkompatibel sowie eine Suche. Bei jedem Plugin werden Name, Version, Autor und Status vorgelesen; Aktionen wie Installieren, Aktualisieren, Entfernen, Deaktivieren, Details und Quellcode erreichen Sie durch Wischen nach oben oder unten.</li>
+<li>Beim ersten Öffnen des Stores werden die Risiken von Plugins erklärt; der Store öffnet sich erst, wenn Sie die Verantwortung übernehmen.</li>
+<li>NVMA prüft einmal täglich auf Plugin-Updates und informiert Sie mit einer stillen Benachrichtigung. Auf Wunsch können sich im Store installierte Plugins auch automatisch aktualisieren (standardmäßig aus).</li>
+<li>Der Fingerabdruck jedes heruntergeladenen Plugins wird geprüft; eine Datei, die nicht passt, wird nicht installiert. Wird ein Update unterbrochen, bleibt die alte Version unverändert erhalten.</li>
+<li>Plugin-Autoren können ihre Plugins auf GitHub veröffentlichen und per Formular zum Store hinzufügen; Autoren, die zum ersten Mal veröffentlichen, werden freigegeben, spätere Versionen erscheinen automatisch im Store. Details stehen im Abschnitt „Plugin im Store veröffentlichen“ der Anleitung zum Plugin-Schreiben.</li>
+</ul>
+<h1>Neu in Version 2.1</h1>
+<ul>
+<li>Plugins lassen sich jetzt in jede Sprache übersetzen. Ein Plugin-Paket enthält einen Ordner „languages“ mit einer Übersetzungsdatei pro Sprache (zum Beispiel de.json): links der Originalsatz, rechts die Übersetzung. Sie können ein Plugin übersetzen und teilen, ohne programmieren zu können. Ein Plugin verwendet standardmäßig die Sprache des Screenreaders; mit „Plugin-Sprache“ in den Einstellungen des Plugins können Sie für jedes Plugin eine eigene Sprache wählen. Name, Beschreibung, Skripte und Einstellungen des Plugins erscheinen in dieser Sprache auch auf dem Plugins-Bildschirm, bei der Gestenzuweisung und im globalen Kontextmenü. (Werkzeuge &gt; Plugins)</li>
+<li>Die Beispiel-Plugins (Wetter, Be My Eyes, Lesehilfe, Automatisierung, Gestenbeispiel) werden mit türkischen und englischen Übersetzungen geliefert und lassen sich als Vorlage für eine neue Sprache verwenden. Ihre zugewiesenen Gesten und gespeicherten Einstellungen funktionieren nach dem Update weiter.</li>
+<li>Wenn Sie in einem Dateimanager, in den Downloads oder in Telegram auf eine .dgp-Plugin-Datei tippen, öffnet sich jetzt NVMA und bietet an, das Plugin zu installieren. Bei Updates zeigt das Installationsfenster außerdem die alte und die neue Version an und listet die im Plugin enthaltenen Sprachen auf.</li>
+<li>Auf dem Plugins-Bildschirm gibt es jetzt „Aus Ordner packen“: Wählen Sie einen Ordner mit manifest.json und main.lua, NVMA prüft ihn, erstellt ein .dgp-Paket und installiert es auf Wunsch sofort. So können Sie auf dem Telefon ein Plugin vorbereiten oder eine Übersetzung hinzufügen, ohne sich mit ZIP-Dateien zu befassen.</li>
+<li>Auf einigen Telefonen (Xiaomi, Oppo, OnePlus, Vivo, Huawei, Honor und anderen) funktionierten die Tasten Zurück, Startseite und Letzte Apps bei „Gleiten zum Auswählen“ und bei direkter Berührung nicht; das wurde behoben. Auch Wischgesten vom Rand, die auf manchen Telefonen an der falschen Stelle begannen, wurden korrigiert.</li>
+<li>In der Anleitung zum Schreiben von Plugins gibt es jetzt den Abschnitt „Ein Plugin übersetzen“.</li>
+</ul>
+<h1>Neu in Version 2.0</h1>
+<ul>
+<li>Plugin-Unterstützung wurde hinzugefügt. Plugins sind kleine Lua-Programme, die dem Screenreader neue Funktionen hinzufügen, beispielsweise das Senden des Bildschirms an Be My Eyes, das Vorlesen des Wetters oder das vollständige Vorlesen von Abkürzungen. Installieren Sie ein Plugin (.dgp-Datei) und weisen Sie seine Skripte einer Geste, einer Lautstärketaste oder dem globalen Kontextmenü zu. Mit „Plugin-Schreibanleitung speichern“ können Sie die Anleitung speichern und an einen KI-Assistenten weitergeben, um Ihr eigenes Plugin zu schreiben. (Werkzeuge &gt; Plugins)</li>
+<li>Das Lesen von Emojis wurde behoben. Das Ändern der Emoji-Einstellung wird jetzt sofort wirksam, ohne dass der Screenreader neu gestartet werden muss. Emojis werden mittlerweile auch von Sprachmaschinen gelesen, die ihre Sprache in einer anderen Form melden, etwa Multi 0, 1 und RHVoice. (Emojis vorlesen)</li>
+<li>Nach dem Neustart des Telefons startet nun der Bildschirmleser auf dem Sperrbildschirm, bevor Sie Ihr Passwort eingeben. Früher startete es bei einigen Telefonen erst, nachdem das Telefon entsperrt wurde.</li>
+</ul>
+<h1>Neu in Version 1.9</h1>
+<ul>
+<li>Es wurden Makros (automatisches Klicken) hinzugefügt: Zeichnen Sie die Tasten auf, die Sie einmal antippen oder lange drücken, und wiederholen Sie sie dann mit einer Geste. Gehen Sie zu Fokus und Steuerung &gt; Gesten verwalten &gt; Makros und wählen Sie „Neues Makro aufzeichnen“. Sie können die Aufnahme standardmäßig starten (das Makro wird in der geöffneten App ausgeführt) oder eine App öffnen und starten; Der Leser folgt dann Ihren Fingertipps. Zum Abschluss nutzen Sie die Benachrichtigung, das globale Kontextmenü oder die Aktion „Starten oder beenden Sie die Makroaufzeichnung“. Weisen Sie einer Geste in einfachen oder App-spezifischen Gesten ein Makro zu, indem Sie „Ein Makro“ wählen. Sie können auch ein Makro erstellen, indem Sie die Schaltflächentexte eingeben.</li>
+<li>Der Rotor funktioniert jetzt auch im Textbearbeitungsmodus. Wenn Sie in den Bearbeitungsmodus wechseln, wird das Lesesteuerelement zum Zeichenzeichen. Mit einem Finger nach oben und unten folgen Sie dem ausgewählten Lesesteuerelement, und durch Drehen des Rotors wird auf ein anderes Steuerelement umgeschaltet. Um das neue Auf- und Ab-Verhalten zu erhalten, müssen Sie möglicherweise einmal „Gesten auf Werkseinstellungen zurücksetzen“ auf dem Bildschirm „Fokus und Steuerung &gt; Gesten verwalten &gt; Gesten zur Textbearbeitung“ verwenden.</li>
+<li>Der detaillierte Fokusmodus wurde hinzugefügt: Aktivieren Sie ihn unter Fokus und Steuerung &gt; Fokuseinstellungen &gt; Detaillierter Fokusmodus. Wenn es aktiviert ist, erhält jeder Textabschnitt innerhalb einer Zeile seinen eigenen Fokus (z. B. der Name, die Nummer und das Datum im Anrufprotokoll) und Text, den die App vor Bildschirmleseprogrammen verbirgt, wird ebenfalls erreicht. Durch Doppeltippen wird die Zeile weiterhin geöffnet.</li>
+<li>„Verlauf der Zwischenablage“ wurde zu den Rotor- und Lesesteuerungen hinzugefügt. Wischen Sie nach oben und unten, um durch den Verlauf der Zwischenablage zu navigieren. In einem Textfeld fügt ein Doppeltipp den Eintrag am Cursor ein, ohne den vorhandenen Text zu löschen; An anderer Stelle wird der Eintrag kopiert. Im Verlaufsfenster der Zwischenablage wird nun auch angezeigt, wie viele Einträge darin enthalten sind.</li>
+<li>Die Lesesteuerung der Zwischenablage heißt jetzt „Kopieren und anhängen“. „Kopieren Sie das zuletzt gesprochene Wort“ und „Zuletzt gesprochenes Wort in die Zwischenablage einfügen“ wurden zum Globales Kontextmenü hinzugefügt; Diese und „Paste“ können auch Gesten und Lautstärketasten zugewiesen werden.</li>
+<li>Einstellungen für die Zwischenablage wurden unter Werkzeuge hinzugefügt: Wählen Sie aus, wie viele Einträge der Zwischenablageverlauf behält (50 bis 1000) und ob „Kopieren“ und „Anhängen“ auch Benachrichtigungen und Popups enthalten. Standardmäßig wird nur der vom Fokus gelesene Text kopiert, sodass eine Benachrichtigung, die eintrifft, während Sie sich in einem Text befinden, nicht kopiert wird.</li>
+<li>„Gesten auf Werkseinstellungen zurücksetzen“ wurde oben auf den Bildschirmen Fokus und Steuerung &gt; Gesten verwalten &gt; Einfache Gesten bearbeiten, Gesten zur Textbearbeitung und App-spezifische Gesten hinzugefügt. Nach der Bestätigung kehrt jede Geste zu ihrer ursprünglichen Aktion zurück; Auf den App-spezifischen Gestenbildschirmen werden die Zuweisungen entfernt.</li>
+<li>„Erste Schaltfläche in Dialogen fokussieren“ wurde zu Fokus und Steuerung &gt; Fokuseinstellungen hinzugefügt. Wenn es aktiviert ist und eine Warnung oder ein Dialogfeld geöffnet wird, wird der Fokus direkt auf die erste Schaltfläche (OK, Zulassen, Löschen ...) und nicht auf den Titel oder die Nachricht verschoben. Wischen Sie zurück, um die Nachricht anzuhören.</li>
+<li>Die Übersetzung der App wurde abgeschlossen: Texte, die in einigen Sprachen fehlten, wurden allen Sprachen hinzugefügt.</li>
+</ul>
+<h1>Neu in Version 1.7</h1>
+<ul>
+<li>„Set up permissions“ wurde zu den allgemeinen Einstellungen hinzugefügt: Es zeigt die Berechtigungen der App, wofür sie dienen und ob sie erteilt sind; doppeltippen öffnet den Bildschirm zum Erteilen. Lässt sich der Benachrichtigungszugriff nicht einschalten, wird auch erklärt, was zu tun ist.</li>
+</ul>
+<h1>Neu in Version 1.6</h1>
+<ul>
+<li>Doppelt- und Dreifachdruck-Zuweisungen bei Lautstärketasten-Kurzbefehlen funktionierten nicht; behoben. Auch dass ein schneller Dreifachdruck als Doppeldruck gezählt wurde, ist behoben, und die Einstellung für den Abstand zwischen den Drücken wird jetzt angewendet.</li>
+<li>Wischen nach links, rechts, oben und unten funktionierte nicht, wenn die Telefonsprache auf Aserbaidschanisch eingestellt war; behoben.</li>
+<li>Fehler im Rotor behoben: Nach einem Schritt zurück von „Standard“ und der Rückkehr zu „Standard“ wurde weiterhin das vorherige Element eingestellt.</li>
+<li>„Media seek“ wurde zum Schnellmenü (nach „Medienlautstärke“) und zum Rotor hinzugefügt: Nach oben wischen spult das laufende Medium 10 Sekunden vor, nach unten 10 Sekunden zurück. Der Titel wechselt nicht. Benachrichtigungszugriff ist erforderlich.</li>
+<li>Neue Ansicht „Detailed text“. Sie teilt den fokussierten Text in Absätze, Sätze, Wörter oder Zeichen und zeigt die Teile untereinander an. Doppeltippen auf einen Teil buchstabiert ihn; beim Wechsel des Modus bleibt Ihre Position erhalten, und ausgewählte Teile können kopiert werden. Sie befindet sich im „Globales Kontextmenü“ unter „Zwischenablage-Verlauf“ und im „Lokales Kontextmenü“ und kann in den Gesteneinstellungen auch einer Geste zugewiesen werden.</li>
+<li>Die Navigation auf Webseiten nach Überschriften, Links und ähnlichen Elementen ist schneller. Auf Seiten, die beim Scrollen Inhalte nachladen, geht ein Wischen nicht mehr verloren: Die Seite scrollt automatisch und die Suche nach dem nächsten Element geht weiter.</li>
+<li>Bei hoher Sprechgeschwindigkeit beginnt das Vorlesen langer Texte früher.</li>
+<li>Im Rotor stehen jetzt die in „Webelemente im Navigationszyklus“ ausgewählten Webelemente wie Schaltflächen und Textfelder zur Verfügung.</li>
+<li>Die Lesesteuerung „Steuerelemente“ heißt jetzt „Formularfelder“: Sie springt zwischen Textfeldern, Kontrollkästchen, Auswahllisten und Schaltflächen. Verwenden Sie auf Webseiten nur für Schaltflächen „Schaltfläche“.</li>
+<li>Schaltflächen, die in manchen Apps wie Zoom nicht auf Doppeltippen reagierten (z. B. die Stummschalten-Schaltfläche in Zoom), funktionieren jetzt.</li>
+<li>Die Statusleisten-Informationen nennen jetzt den Ladezustand, den Netztyp 2G/3G/4G/5G und das verbundene Bluetooth-Audiogerät.</li>
+</ul>
+<h1>Neu in Version 1.5</h1>
+<ul>
+<li>Appspezifische Gesten können jetzt bearbeitet werden.</li>
+<li>Appspezifische Sprachprofile hinzugefügt. Sie werden später auf weitere Einstellungen erweitert.</li>
+<li>Der automatische Bearbeitungsmodus ist jetzt standardmäßig aus.</li>
+<li>Die Textbearbeitungsoptionen in den Lesesteuerungen erscheinen jetzt nur in Textfeldern.</li>
+<li>Text übersetzen, Live-Übersetzung, Übersetzungssprachen tauschen und Tastatur schließen können jetzt Textbearbeitungsgesten zugewiesen werden.</li>
+<li>Ein Fehler wurde behoben, durch den die Lesesteuerung beim Navigieren mit Lesesteuerungen wie Überschriften, Links und Schaltflächen von selbst zu den benutzerdefinierten Aktionen wechselte. Der automatische Wechsel zu den Aktionen erfolgt jetzt nur noch beim Wischen nach links oder rechts zwischen Elementen.</li>
+<li>Option „Standard“ zu den Lesesteuerungen und zum Rotor hinzugefügt: nach oben wischen für das vorherige, nach unten für das nächste Element.</li>
+<li>Beim Einschalten des Bildschirms kann nach der Uhrzeit jetzt auch die Anzahl wartender Benachrichtigungen angesagt werden. Einschalten in den Benachrichtigungseinstellungen.</li>
+<li>Beim Markieren von Text wird jetzt nur noch der neu markierte oder abgewählte Teil vorgelesen.</li>
+<li>Die Aktion „Kopieren“ im Bildbeschreibungs-Chat wurde behoben.</li>
+<li>Verspätete stündliche Ansagen wurden behoben. In den Einstellungen der sprechenden Uhr gibt es die neue Option „Exakte Zeitplanung“.</li>
+<li>Leistungsverbesserungen.</li>
+</ul>
+<h1>Neu in Version 1.4</h1>
+<ul>
+<li>Das Wechseln zwischen Elementen ist schneller, besonders in Listen.</li>
+<li>Die Zwei-Finger-Gesten zur Textbearbeitung (Kopieren, Ausschneiden, Einfügen, Alles auswählen) funktionieren wieder.</li>
+<li>Zwei neue Optionen in den Fokuseinstellungen: „Schnelle Erkennung des Listenendes“ und „Schnelle Fokusprüfung“. Sie machen das Bewegen durch Listen noch schneller. Ausschalten, wenn Listen im falschen Moment scrollen oder Elemente übersprungen werden.</li>
+<li>Mit Sprachwörterbüchern wird flüssiger vorgelesen.</li>
+</ul>
+<h1>Neu in Version 1.3</h1>
+<ul>
+<li>Abstürze, die auf einigen Telefonen auftraten, wurden behoben.</li>
+<li>Mehrfinger-Gesten für drei-, vier- und fünfmaliges Tippen sowie für Tippen und Halten wurden hinzugefügt.</li>
+<li>Die Outlook-App wird jetzt korrekt vorgelesen.</li>
+<li>Aktionen lassen sich jetzt mehr Gesten zuweisen.</li>
+</ul>
+<h1>Neu in Version 1.2</h1>
+<ul>
+<li>Das Diktat lässt sich jetzt auch mit dem Spracherkennungsdienst von Google beenden.</li>
+<li>Die Aktionen zum Springen an den Anfang und das Ende des Bildschirms wurden korrigiert. Auf Schiebereglern setzen sie diese jetzt auf den niedrigsten und höchsten Wert.</li>
+<li>Ein Problem, bei dem einige Elemente im Rotor fehlten, wurde behoben.</li>
+<li>Ein Problem, das das Öffnen des Einstellungsmenüs der Braille-Tastatur verhinderte, wurde behoben.</li>
+<li>Die Braille-Tastatur kann jetzt automatisch aktiviert werden.</li>
+<li>Dem Schnellmenü wurde das Ein- und Ausschalten der Live-Übersetzung hinzugefügt.</li>
+<li>Dem Schnellmenü wurde die Lautstärke der Tonausgabe hinzugefügt; sie lässt sich jetzt in 5-%-Schritten einstellen.</li>
+</ul>
+<h1>Neuigkeiten in Version 1.1</h1>
+<ul>
+<li>Das TalkBack-Framework und sein SDK wurden in dieser Version vollständig entfernt.</li>
+<li>Leistung und Stabilität wurden verbessert.</li>
+<li>Mit den Modellen von Gemma 4 wurden auf unterstützten Geräten Offline-Bildbeschreibung und KI-Chat hinzugefügt. Beides funktioniert ohne Internetverbindung.</li>
+<li>Das Beschreibungssystem wurde verbessert.</li>
+<li>Eine TTS-Equalizer-Einstellung ist jetzt verfügbar.</li>
+<li>Neue Kurzbefehle zur Textbearbeitung wurden hinzugefügt. Weitere Informationen unter Fokus und Steuerung &gt; Gesten verwalten &gt; Gesten zur Textbearbeitung.</li>
+<li>Für Apps wie TikTok, YouTube und QQ Chat wurde eine Livestream-Funktion hinzugefügt.</li>
+<li>Diktat und OCR wurden in mehreren Punkten verbessert.</li>
+</ul>
+<h2>Entfernte oder deaktivierte Funktionen</h2>
+<ul>
+<li>Das OCR-basierte Vorlesen von Untertiteln wurde vorübergehend deaktiviert, da es instabil war.</li>
+<li>Das Annehmen von Anrufen per Geste wurde wegen einiger Konflikte deaktiviert. Vorerst können Anrufe durch Doppeltippen mit zwei Fingern angenommen werden.</li>
+</ul>
+</body>
+</html>

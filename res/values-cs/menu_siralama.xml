@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_action_move_up">Posuňte se nahoru</string>
+    <string name="menu_action_move_down">Posuňte se dolů</string>
+    <string name="menu_item_moved_up">%1$s posunuto nahoru, pozice %2$d z %3$d</string>
+    <string name="menu_item_moved_down">%1$s posunuto dolů, pozice %2$d z %3$d</string>
+    <string name="menu_item_position">%1$s, pozice %2$d z %3$d</string>
+    <string name="title_pref_rotor_items">Všechny položky</string>
+    <string name="summary_pref_rotor_items">Vyberte a objednejte položky, kterými rotor projíždí. Obsahuje vše od ovládacích prvků čtení a rychlého menu. Když je „Seskupit navigaci rotorem“ zapnuto, tento seznam tvoří skupinu Všechny položky; když je vypnuto, rotor vždy používá tento seznam.</string>
+    <string name="summary_reorder_reading_controls">Zapněte nebo vypněte položky a pomocí Posunout nahoru / Posunout dolů na řádku změňte jeho pořadí.</string>
+    <string name="summary_reorder_rotor">Zapněte nebo vypněte položky a pomocí Posunout nahoru / Posunout dolů na řádku změňte jeho pořadí. Cokoli přidané do ovládacích prvků čtení nebo rychlé nabídky se zde zobrazí samo o sobě.</string>
+    <string name="shortcut_rotor_next">Další položka rotoru</string>
+    <string name="shortcut_rotor_previous">Předchozí položka rotoru</string>
+    <string name="menu_action_toggle">Zobrazit nebo skrýt</string>
+    <string name="menu_item_shown">Zobrazeno %1$s</string>
+    <string name="menu_item_hidden">%1$s skryto</string>
+</resources>

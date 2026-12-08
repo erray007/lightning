@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="title_pref_rotor_grouping">จัดกลุ่มการนำทางด้วยโรเตอร์</string>
+<string name="summary_pref_rotor_grouping">ปัดไปทางซ้ายหรือขวาด้วยสามนิ้วเพื่อสลับระหว่างกลุ่มโรเตอร์ที่เปิดอยู่ การปัดขึ้นหรือลงด้วยสามนิ้วและโรเตอร์จะเลื่อนไปตามรายการของกลุ่มที่เลือก</string>
+<string name="rotor_group_quick_menu">รายการเมนูด่วน</string>
+<string name="rotor_group_reading_controls">การควบคุมการอ่าน</string>
+<string name="rotor_group_all">รายการทั้งหมด</string>
+<string name="whats_new_channel">มีอะไรใหม่</string>
+<string name="title_pref_rotor_groups">กลุ่มโรเตอร์</string>
+<string name="summary_pref_rotor_groups">สร้างกลุ่มของคุณเองและเลือกรายการในกลุ่ม เปิดหรือปิดกลุ่ม และเปลี่ยนลำดับ</string>
+<string name="summary_reorder_rotor_groups">การปัดไปทางซ้ายหรือขวาด้วยสามนิ้วจะสลับระหว่างกลุ่มที่เปิดอยู่ที่นี่ตามลำดับนี้ ใช้ \"เลื่อนขึ้น\" / \"เลื่อนลง\" ในแถวเพื่อเปลี่ยนลำดับ และ \"แก้ไขรายการ\" เพื่อเลือกสิ่งที่อยู่ในกลุ่ม กดแถวค้างไว้เพื่อดูตัวเลือกเดียวกัน</string>
+<string name="summary_reorder_rotor_group_items">เลือกรายการที่จะอยู่ในกลุ่มนี้ และใช้ \"เลื่อนขึ้น\" / \"เลื่อนลง\" ในแถวเพื่อเปลี่ยนลำดับ การเลือกรายการที่นี่จะไม่เปลี่ยนเมนูหรือกลุ่มอื่น</string>
+<string name="rotor_group_create">สร้างกลุ่มใหม่</string>
+<string name="rotor_group_name_hint">ชื่อกลุ่ม</string>
+<string name="rotor_group_default_name">กลุ่ม %1$d</string>
+<string name="rotor_group_edit_items">แก้ไขรายการ</string>
+<string name="rotor_group_rename">เปลี่ยนชื่อกลุ่ม</string>
+<string name="rotor_group_delete">ลบกลุ่ม</string>
+<string name="rotor_group_delete_confirm">ลบกลุ่ม “%1$s” ไหม รายการในกลุ่มจะยังอยู่ในเมนูและกลุ่มอื่น</string>
+<string name="rotor_group_deleted">ลบ %1$s แล้ว</string>
+<string name="rotor_group_last_enabled">ต้องเปิดไว้อย่างน้อยหนึ่งกลุ่ม</string>
+</resources>

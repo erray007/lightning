@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Nouveautés de la version 2.8</title>
+<style>
+body { font-family: sans-serif; line-height: 1.5; margin: 16px; }
+@media (prefers-color-scheme: dark) { body { background: #121212; color: #e8e8e8; } }
+</style>
+</head>
+<body>
+<h1>Nouveautés de la version 2.8</h1>
+<ul>
+<li>Sons du clavier braille : six thèmes intégrés, et vos propres thèmes à créer et modifier, avec un son pour chaque événement (frappe d&#39;un caractère, espace, effacement, nouvelle ligne, majuscule, déplacement du curseur et plus) à partir de n&#39;importe quel fichier audio du téléphone, ainsi que l&#39;export et l&#39;import. Distincts des sons du lecteur d&#39;écran. Maintenez les points 3 et 6 pour passer au thème suivant.</li>
+<li>Braille turc abrégé : les suffixes enchaînés suivent désormais l&#39;harmonie vocalique (çevireceksin, gelmişsin), les mots qui commencent seulement par les lettres d&#39;une abréviation de deux lettres s&#39;écrivent avec le point 4 devant (klavye), et les mots adoucis et les exceptions sont lus correctement (kitabı, harfleri, gerek).</li>
+<li>Menus en tableau : dans Modifier les menus, réglez Style du menu sur Tableau (et Colonnes du tableau sur 2, 3 ou 4) pour afficher les menus global et local en lignes et en colonnes. Balayez vers la droite ou la gauche pour la ligne suivante ou précédente, vers le haut ou le bas pour parcourir les éléments de la ligne ; le lecteur annonce la ligne et la colonne.</li>
+<li>Appels d’applications comme WhatsApp, Telegram et Signal depuis n’importe quel écran : le toucher magique répond à un appel entrant via sa notification, et un second toucher magique met fin à l’appel en cours, même après avoir quitté l’écran d’appel (avec l’accès aux notifications). Les nouvelles actions Répondre à l’appel et Mettre fin à l’appel peuvent être attribuées à des gestes ; Mettre fin à l’appel refuse un appel entrant ou termine l’appel en cours et, pendant un appel téléphonique, refuse d’abord l’appel entrant de l’application.</li>
+<li>Menus personnalisés : dans Modifier les menus > Menus personnalisés, créez vos propres menus, nommez-les et mettez-y tout ce qu’un geste peut faire (fonctions, applications, macros, plug-ins, autres menus), aussi dans des dossiers. Attribuez un menu à n’importe quel geste ou bouton de volume avec Un menu ; il s’ouvre en liste ou en tableau selon le style du menu.</li>
+<li>Répondre aux appels et les refuser par balayage : pendant qu’un appel sonne, même de WhatsApp, Telegram ou Signal, le contrôle de lecture devient Appel ; balayez vers le bas pour répondre et vers le haut pour refuser. Un balayage à trois doigts vers le haut ou le bas ramène aux contrôles de lecture, et le précédent revient quand l’appel cesse de sonner. Désactivable dans Paramètres de focus avec Répondre aux appels et les refuser par balayage.</li>
+<li>Menus et appels : en style liste, Retour ou Annuler depuis un sous-menu ramène le menu au-dessus sur la ligne d’où il a été ouvert ; un menu ouvert pendant qu’un autre se fermait ne répondait pas aux touchers, c’est corrigé. Pendant un appel téléphonique, Répondre à l’appel et le toucher magique répondent d’abord à l’appel entrant de l’application, et Mettre fin à l’appel le refuse tandis que l’appel téléphonique continue.</li>
+<li>Mode jeu: Choisissez les jeux conçus pour les personnes aveugles auxquels vous jouez avec des gestes. Quand l'un d'eux est au premier plan, l'exploration tactile s'arrête et tout l'écran va au jeu ; la fenêtre du jeu n'est pas lue, les appels et les notifications le sont. Appuyez sur les deux touches de volume ensemble pour rétablir l'exploration tactile.</li>
+<li>Les sons de début et de fin de geste ont été supprimés ; la vibration au début d'un geste reste.</li>
+<li>WhatsApp pendant que l'autre personne écrit : le lecteur ne se fige plus jusqu'à une demi-seconde après chaque balayage. Le son qui marque le premier ou le dernier élément d'une liste est maintenant décidé sans parcourir tout l'écran, et toucher l'écran pendant que le lecteur parle n'interroge plus l'application.</li>
+<li>Nouveau réglage Suspendre l'exploration tactile après un balayage (Paramètres tactiles, désactivé par défaut, de 100 à 1000 ms) : juste après un balayage, un nouveau toucher n'est pas lu pendant un instant, pour qu'un balayage rapide suivant ne déplace pas le focus sur l'élément sous le doigt.</li>
+<li>Clavier : après avoir tapé une lettre, balayer à droite ou à gauche continue de cette touche à la suivante au lieu de quitter le clavier. Gboard redessine ses touches après chaque lettre et le focus tombait dans le champ de texte.</li>
+<li>Boutique de plugins : les plugins installés se gèrent dans l'onglet Installés de la boutique, qui propose aussi Exécuter le script, Autorisations, Menu global et Recharger ; la liste séparée de l'écran Plugins disparaît (elle ne revient que si la boutique est désactivée). Les lignes et les détails de la boutique indiquent combien de fois chaque plugin a été téléchargé.</li>
+<li>L'application ne fonctionne plus que sur les téléphones 64 bits ; les téléphones qui ne peuvent exécuter que des applications 32 bits restent sur la version actuelle et ne reçoivent plus de mises à jour.</li>
+<li>Centre de contrôle sur Xiaomi (MIUI) : le balayage parcourt désormais ses éléments (Wi-Fi, Bluetooth, luminosité et les autres) ; avant, le focus restait bloqué entre les premiers éléments et seule l'exploration tactile fonctionnait. Le balayage ne se bloque plus non plus dans d'autres fenêtres dont les éléments n'indiquent pas leur parent.</li>
+<li>Prise en charge des plages braille (Bluetooth) : Freedom Scientific Focus, HumanWare Brailliant, HIMS, Baum, Handy Tech, Alva, Papenmeier, Seika, BrailleMemo, Voyager et plages similaires peuvent être connectées. Activez-la dans Paramètres > Outils > Use a braille display (désactivée par défaut). L'élément ciblé s'affiche sur la plage avec la table braille choisie, braille abrégé compris ; utilisez les touches de la plage pour faire défiler la ligne, les touches de routage du curseur pour activer un élément, passer d'un élément à l'autre et utiliser les commandes Accueil et Retour. Vous pouvez aussi écrire avec les touches de la plage : à partir d'Android 13 le texte va directement dans le champ actif, avant Android 13 le clavier braille de NVMA est utilisé ; choisissez la méthode dans Typing from the braille display. La connexion USB arrivera dans de prochaines versions.</li>
+<li>Le débit de parole monte désormais jusqu'au débit maximal de TalkBack : dans le menu rapide et les profils, vous pouvez dépasser 100 % par paliers de 25 % jusqu'à 600 %. Votre débit actuel ne change pas ; la vitesse maximale réelle dépend de votre moteur de synthèse.</li>
+<li>Les changements de page sont annoncés : sur les écrans qui défilent page par page, comme la visionneuse de photos de WhatsApp, changer de page annonce « Page 2 sur 5 », comme TalkBack. De plus, avec Changer de page à la fin du contenu désactivé, arriver en fin de liste sur ces écrans ne fait plus passer à la page suivante (par exemple à la photo suivante).</li>
+<li>Appui magique dans un champ de texte : pendant que vous modifiez un champ de texte, l'appui magique démarre ou arrête la dictée vocale, même avec l'édition de texte avancée désactivée.</li>
+<li>À l'ouverture d'une application ou d'une fenêtre, le son de fenêtre et son titre ne sont entendus qu'une fois ; les événements de fenêtre répétés pendant que l'écran se stabilise restent silencieux, comme dans TalkBack.</li>
+<li>Nouveau paramètre Désactiver les animations (Paramètres de focus, Android 13 et versions ultérieures, désactivé par défaut) : désactive les animations des fenêtres et des transitions sur tout le téléphone, pour que les nouvelles fenêtres s'ouvrent et soient lues plus vite. Les animations reviennent quand vous désactivez le paramètre ou le lecteur d'écran.</li>
+<li>L'appui double est plus fiable : après un appui rapide, le lecteur attend le second appui à partir du moment où vous levez le doigt, et les appuis doubles ne sont plus perdus avec une exploration rapide. Vitesse d'exploration tactile et Vitesse d'exploration du clavier affichent maintenant l'attente réelle en millisecondes (toucher de 70 à 350, clavier de 0 à 350). Si le téléphone, occupé, perd un appui, l'élément sous votre doigt est quand même lu.</li>
+<li>WhatsApp : dans la fenêtre d'enregistrement d'un contact, le focus ne saute plus sans cesse vers la poignée et le bouton Fermer, les petites fenêtres ont des titres courts et le balayage dans les listes WhatsApp répond plus vite.</li>
+<li>Nouveau paramètre Délai entre les appuis (Paramètres tactiles, de 150 à 500 ms, 250 par défaut) : plus court lit plus vite un appui simple, plus long aide si vous appuyez lentement ; les appuis doubles lents ne sont plus perdus.</li>
+<li>Les réglages s'appliquent de nouveau immédiatement : le volume des sons, l'activation des sons et des vibrations, l'intensité des vibrations, la parole, Assombrir l'écran et les emojis ne s'appliquaient qu'après avoir éteint puis rallumé le lecteur d'écran.</li>
+<li>Braille espagnol : les points 2-6 et 2-3-5 en début de mot écrivent maintenant les signes d'ouverture ¿ et ¡, comme dans TalkBack ; en fin de mot ils restent ? et !.</li>
+</ul>
+<h1>Nouveautés de la version 2.7</h1>
+<ul>
+<li>Dans les réglages avec menu latéral, glisser vers le bas dans une longue liste la fait maintenant d&#39;abord défiler vers le haut ; le menu latéral ne s&#39;ouvre que lorsque la liste est en haut.</li>
+<li>Nouveaux rotors à quatre et cinq doigts : tournez toute la main comme une molette. Par défaut, quatre doigts passent au titre suivant ou précédent et cinq doigts font avancer ou reculer le média. Avancer et reculer peuvent aussi être attribués à n&#39;importe quel geste.</li>
+<li>Les réglages des gestes sont maintenant regroupés en catégories : ouvrez une catégorie pour ne voir que ses gestes. Les allers-retours à deux doigts, les rotors à deux et trois doigts et les gestes à 3, 4 et 5 doigts ont chacun un interrupteur, aussi par application. Nouveau rotor à trois doigts : gardez un doigt immobile au centre et tournez les deux autres autour. Les deux rotors tournent comme une molette : tournez, revenez et tournez encore sans lever les doigts, un geste rapide restant un seul pas ; le rotor à deux doigts passe par défaut d&#39;un groupe du rotor à l&#39;autre. La réinitialisation est en bas de chaque écran de gestes.</li>
+<li>Nouveaux gestes à deux doigts : haut puis bas, bas puis haut, gauche puis droite et droite puis gauche en un seul mouvement. Deux doigts haut puis bas revient en arrière ; les autres s&#39;attribuent dans les gestes de base et les gestes d&#39;édition de texte. La détection avancée des gestes est désormais activée par défaut sur Android 13 et versions ultérieures.</li>
+<li>Nouvel élément « Actions IA » dans le menu rapide et le rotor : balayez vers le haut ou le bas pour entendre les actions (décrire l&#39;écran, décrire l&#39;élément sélectionné, assistant, reconnaître le texte) et appuyez deux fois pour lancer celle entendue.</li>
+<li>L&#39;étiquetage des boutons sans libellé est corrigé : la nouvelle étiquette est utilisée tout de suite sans redémarrer le lecteur d&#39;écran, et un même bouton ne reçoit plus d&#39;étiquettes en double.</li>
+<li>La mise en pause de la parole par un appui à deux doigts est corrigée : appuyez de nouveau avec deux doigts et la parole reprend au mot où elle s&#39;était arrêtée, y compris pendant la lecture continue.</li>
+<li>Les plugins peuvent afficher une zone de texte en lecture seule : donnez <code>readOnly = true</code> (en turc <code>saltOkunur</code>) à un champ de texte ou de nombre dans un formulaire de fenêtre ou sur un écran de plugin. Vous pouvez le lire par caractère, mot ou ligne, le sélectionner et le copier, mais aucun clavier ne s'ouvre et il ne peut pas être modifié. Le lecteur d'écran l'annonce comme « Lecture seule ».</li>
+<li>Nouvel événement de plugin <code>contentChanged</code> (en turc <code>icerikDegisti</code>) : un plugin est averti quand le contenu de l'écran change. Les changements sont regroupés et transmis au plus quatre fois par seconde, avec le nombre de changements survenus depuis le dernier appel, ce qui permet à un plugin de mesurer l'activité d'un écran sans ralentir le lecteur d'écran.</li>
+<li>Un plugin qui cherche un élément à l'écran (par son texte, sa description ou son identifiant) ne bloque plus le lecteur d'écran. Dans WhatsApp, pendant que l'autre personne écrivait, une telle recherche pouvait figer le lecteur d'écran pendant plus d'une demi-seconde.</li>
+</ul>
+<h1>Nouveautés de la version 2.6</h1>
+<ul>
+<li>Vous pouvez maintenant choisir l'affichage des paramètres : Général &gt; Affichage des paramètres. « Onglets » présente les sections dans des onglets comme avant. « Liste continue » place toutes les sections, y compris Général, les unes sous les autres dans une seule liste ; appuyez sur une section pour ouvrir ses paramètres.</li>
+<li>Le double appui ouvre maintenant certains éléments qui ne pouvaient pas être activés, comme les publications envoyées en message privé sur Instagram. Quand un élément refuse l'activation, ce n'est plus le message qui l'entoure qui est activé à sa place : un vrai appui est fait sur l'élément.</li>
+<li>Correction : après la mise en pause et la reprise du lecteur d'écran, le double appui ne faisait plus rien sur la plupart des éléments.</li>
+<li>Les annonces périodiques du chronomètre arrivent à l'heure. Avec un intervalle de 5 minutes, « 10 minutes » était annoncé au bout de sept minutes et demie.</li>
+<li>« Annoncer l'heure au déverrouillage » parle maintenant aussi à l'allumage de l'écran, et pas seulement après le déverrouillage.</li>
+<li>Nouvel élément du menu rapide « Piste précédente / suivante » : balayez vers le haut pour la piste suivante et vers le bas pour la précédente. Sur l'élément, vous entendez ce qui est en cours de lecture.</li>
+<li>Nouvel élément du menu rapide « Vitesse du média » : balayez vers le haut ou le bas pour changer la vitesse de lecture par pas de 0,25, de 0,5 à 3. Cela fonctionne dans les lecteurs qui le permettent, comme les applications de podcasts et de livres audio ; dans les autres, l'élément l'indique.</li>
+<li>Le paramètre « Alphabet phonétique » propose maintenant trois choix : « Nom de la lettre seulement », « Mot phonétique seulement » et le nouveau « Lettre et mot phonétique », qui lit d'abord la lettre puis son mot phonétique. Votre réglage précédent est conservé.</li>
+<li>Quand vous déplacez le doigt sur le clavier, la ponctuation et les symboles sont maintenant lus dans la langue du lecteur d'écran. Avant, la plupart étaient lus avec le nom anglais donné par le clavier, comme « period ».</li>
+</ul>
+<h1>Nouveautés de la version 2.5</h1>
+<ul>
+<li>Nouveau réglage « Grouper la navigation du rotor » (Focus et contrôles &gt; Modifier les menus). Lorsqu'il est activé, balayez vers la gauche ou la droite avec trois doigts pour passer d'un groupe à l'autre parmi Éléments du menu rapide, Contrôles de lecture et Tous les éléments, et balayez vers le haut ou le bas avec trois doigts pour parcourir les éléments du groupe sélectionné. Le rotor affiche aussi les éléments du groupe sélectionné. Quand le réglage est désactivé, les gestes fonctionnent comme avant.</li>
+<li>Après une mise à jour, si le journal des modifications a changé, les nouveautés s'affichent désormais dans une notification ; touchez-la pour ouvrir le journal des modifications.</li>
+<li>Vous pouvez créer vos propres groupes du rotor (Focus et contrôles &gt; Modifier les menus &gt; Groupes du rotor). Utilisez « Créer un nouveau groupe » pour nommer un groupe, puis ajoutez-y les contrôles de lecture et les éléments du menu rapide de votre choix et classez-les. Chaque groupe, y compris Éléments du menu rapide, Contrôles de lecture et Tous les éléments, peut être désactivé ou déplacé ; le balayage à trois doigts vers la gauche ou la droite ne passe qu'entre les groupes activés. Vos propres groupes peuvent être renommés et supprimés. Le réglage « Articles de rotors » s'appelle désormais « Tous les éléments ».</li>
+<li>L'application s'appelle désormais Non Visual Mobile Access (NVMA). Elle apparaît sous le nom NVMA dans les paramètres d'accessibilité, dans le raccourci et dans les messages d'activation et de désactivation.</li>
+<li>Les plugins peuvent désormais ouvrir leurs propres écrans avec des boutons, des cases à cocher, des champs de texte et des listes. Un plugin peut déclarer les autorisations dont il a besoin, et elles sont accordées lors de son installation. Un nouveau plugin d'exemple, Dialer, est également disponible.</li>
+<li>Le menu contextuel global comporte un nouvel élément Extensions. Il liste vos extensions activées : choisissez-en une pour l’ouvrir et, si elle a plusieurs scripts, choisissez celui à exécuter.</li>
+<li>Le mode de focus détaillé peut maintenant être activé ou désactivé par un geste : attribuez « Activer ou désactiver le mode de focus détaillé » à un geste ou à un raccourci des touches de volume.</li>
+</ul>
+<h1>Nouveautés de la version 2.3</h1>
+<ul>
+<li>Les extensions peuvent désormais programmer des minuteurs et envoyer des notifications. Une extension peut exécuter son script à une heure précise, tous les jours ou à intervalles réguliers, énoncer et afficher une notification. Toucher la notification ou l'un de ses boutons exécute le script de l'extension. Les minuteurs manqués pendant que le téléphone ou le lecteur d'écran était éteint sont annoncés ensuite. Quand une extension est supprimée, désactivée ou mise à jour, ses minuteurs suivent. Les détails et un exemple d'extension Rappel se trouvent dans le guide d'écriture des extensions.</li>
+<li>Les extensions peuvent désormais créer des objets directement à partir de classes Java, comme dans AndroLua, par exemple <code>File(folder, "name")</code>. Cette écriture, courante dans les extensions rédigées par une IA, échouait auparavant avec l'erreur « attempt to call userdata ». Le guide d'écriture des extensions contient maintenant des exemples d'utilisation des classes Java.</li>
+<li>Correction des éléments qui ne s'ouvraient pas dans Telegram et dans d'autres applications lorsque « Activer » était choisi dans les actions puis touché deux fois. La fenêtre qui affiche le nom de l'action et l'animation du geste n'absorbent plus les touchers, et le clic ne se perd plus silencieusement sur certains téléphones Samsung.</li>
+<li>Lorsque « Passer automatiquement aux actions » est activé, l'exploration tactile bascule désormais aussi : touchez un élément qui a des actions et le contrôle de lecture passe à ses actions. La navigation par titres, liens et contrôles ne bascule toujours jamais.</li>
+<li>La liste des actions est maintenant actualisée à chaque balayage vers le haut ou vers le bas ; si l'application modifie ses actions alors que le focus reste sur le même élément, vous entendez la liste à jour. Si l'action sélectionnée a disparu entre-temps, aucune autre action n'est exécutée à sa place ; vous entendez « Cette action n'est plus disponible ».</li>
+<li>Quand vous revenez à l'écran précédent avec Retour, le focus revient maintenant là où vous étiez ; auparavant, il atterrissait parfois sur le bouton Retour de la barre de navigation.</li>
+</ul>
+<h1>Nouveautés de la version 2.2</h1>
+<ul>
+<li>La boutique d'extensions est arrivée : Outils &gt; Extensions &gt; Boutique d'extensions. Comme la boutique de NVDA, elle propose les onglets Installées, Mises à jour disponibles, Disponibles et Incompatibles, ainsi qu'une recherche. Pour chaque extension, le nom, la version, l'auteur et l'état sont lus ; vous accédez à des actions comme Installer, Mettre à jour, Supprimer, Désactiver, Détails et Code source en balayant vers le haut ou vers le bas.</li>
+<li>Lors de la première ouverture de la boutique, les risques liés aux extensions sont expliqués ; la boutique ne s'ouvre pas tant que vous n'avez pas accepté la responsabilité.</li>
+<li>NVMA vérifie les mises à jour des extensions une fois par jour et vous prévient par une notification silencieuse. Si vous le souhaitez, les extensions installées depuis la boutique peuvent aussi se mettre à jour automatiquement (désactivé par défaut).</li>
+<li>L'empreinte de chaque extension téléchargée est vérifiée ; un fichier qui ne correspond pas n'est pas installé. Si une mise à jour est interrompue, l'ancienne version est conservée telle quelle.</li>
+<li>Les auteurs d'extensions peuvent publier leurs extensions sur GitHub et les ajouter à la boutique via un formulaire ; les auteurs qui publient pour la première fois sont validés, et les versions suivantes arrivent automatiquement dans la boutique. Les détails se trouvent dans la section « Publier votre extension dans la boutique » du guide d'écriture d'extensions.</li>
+</ul>
+<h1>Nouveautés de la version 2.1</h1>
+<ul>
+<li>Les plugins peuvent désormais être traduits dans n'importe quelle langue. Un paquet de plugin contient un dossier « languages » avec un fichier de traduction par langue (par exemple de.json) : la phrase d'origine à gauche, sa traduction à droite. Vous pouvez traduire et partager un plugin sans savoir programmer. Par défaut, un plugin utilise la langue du lecteur d'écran ; avec « Langue du plugin » dans les Paramètres du plugin, vous pouvez choisir une langue pour chaque plugin. Le nom, la description, les scripts et les paramètres du plugin apparaissent aussi dans cette langue sur l'écran Extensions, dans l'affectation des gestes et dans le menu contextuel global. (Outils &gt; Extensions)</li>
+<li>Les plugins d'exemple (Météo, Be My Eyes, Aide à la lecture, Automatisation, Exemple de geste) sont fournis avec des traductions en turc et en anglais et peuvent servir de modèle pour ajouter une nouvelle langue. Vos gestes affectés et vos paramètres enregistrés continuent de fonctionner après la mise à jour.</li>
+<li>Lorsque vous touchez un fichier de plugin .dgp dans un gestionnaire de fichiers, dans Téléchargements ou dans Telegram, NVMA s'ouvre désormais et propose d'installer le plugin. Lors des mises à jour, la fenêtre d'installation affiche aussi l'ancienne et la nouvelle version, et liste les langues contenues dans le plugin.</li>
+<li>« Empaqueter depuis un dossier » a été ajouté à l'écran Extensions : choisissez un dossier contenant manifest.json et main.lua, NVMA le vérifie, crée un paquet .dgp et l'installe immédiatement si vous le souhaitez. Vous pouvez ainsi préparer un plugin ou ajouter une traduction sur le téléphone sans manipuler de fichiers zip.</li>
+<li>Sur certains téléphones (Xiaomi, Oppo, OnePlus, Vivo, Huawei, Honor et d'autres), les touches Retour, Accueil et Applications récentes ne fonctionnaient pas avec le glisser pour sélectionner et le toucher direct ; ce problème est corrigé. Les balayages depuis le bord qui démarraient au mauvais endroit sur certains téléphones ont également été corrigés.</li>
+<li>Une section « Traduire un plugin » a été ajoutée au guide de rédaction de plugins.</li>
+</ul>
+<h1>Nouveautés de la version 2.0</h1>
+<ul>
+<li>La prise en charge des plugins a été ajoutée. Les plugins sont de petits programmes Lua qui ajoutent de nouvelles fonctionnalités au lecteur d'écran, par exemple envoyer l'écran à Be My Eyes, lire la météo ou lire les abréviations en entier. Installez un plugin (fichier .dgp) et affectez ses scripts à un geste, une touche de volume ou le menu contextuel global. Avec « Enregistrer le guide de rédaction du plugin », vous pouvez enregistrer le guide et le confier à un assistant IA pour qu'il écrive votre propre plugin. (Outils &gt; Extensions)</li>
+<li>La lecture des Emoji a été corrigée. La modification du paramètre emoji prend désormais effet immédiatement, sans redémarrer le lecteur d'écran. Les émojis sont désormais également lus par des moteurs vocaux qui rapportent leur langue sous une forme différente, comme Multi 0 , 1 et RHVoice. (Lire les émojis)</li>
+<li>Après le redémarrage du téléphone, le lecteur d'écran démarre désormais sur l'écran de verrouillage, avant que vous ne saisissiez votre mot de passe. Avant, sur certains téléphones, cela ne démarrait qu'après le déverrouillage du téléphone.</li>
+</ul>
+<h1>Nouveautés de la version 1.9</h1>
+<ul>
+<li>Des macros (clic automatique) ont été ajoutées : enregistrez les boutons sur lesquels vous appuyez ou appuyez longuement une fois, puis répétez-les d'un geste. Allez dans Focus et contrôles &gt; Gérer les gestes &gt; Macro et choisissez « Enregistrer une nouvelle macro ». Vous pouvez démarrer l'enregistrement par défaut (la macro s'exécute dans n'importe quelle application ouverte) ou ouvrir une application et démarrer ; le lecteur suit ensuite vos clics. Pour terminer, utilisez la notification, le menu contextuel global ou l'action « Démarrer ou terminer l’enregistrement d’une macro ». Attribuez une macro à un geste dans les gestes de base ou spécifiques à une application en choisissant « Une macro ». Vous pouvez également créer une macro en tapant les textes des boutons.</li>
+<li>Le rotor fonctionne désormais également en mode édition de texte. Lorsque vous entrez en mode édition, la commande de lecture devient Caractère, un seul doigt de haut en bas suit la commande de lecture sélectionnée et la rotation du rotor passe à une autre commande. Pour obtenir le nouveau comportement de haut en bas, vous devrez peut-être utiliser « Rétablir les gestes par défaut » une fois sur l'écran Focus et contrôles &gt; Gérer les gestes &gt; Gestes de modification du texte.</li>
+<li>Un mode de mise au point détaillé a été ajouté : activez-le dans Focus et contrôles &gt; Paramètres de focus &gt; Mode de focus détaillé. Lorsqu'il est activé, chaque morceau de texte à l'intérieur d'une ligne obtient son propre focus (par exemple le nom, le numéro et la date dans le journal des appels) et le texte que l'application cache aux lecteurs d'écran est également atteint. Appuyez deux fois pour ouvrir la ligne.</li>
+<li>« Historique du presse-papiers » a été ajouté aux commandes du rotor et de lecture. Faites glisser votre doigt de haut en bas pour vous déplacer dans l'historique du presse-papiers. Dans un champ de texte, un double appui colle l'entrée au niveau du curseur sans supprimer le texte existant ; ailleurs, il copie l'entrée. La fenêtre d'historique du presse-papiers indique désormais également le nombre d'entrées qu'elle contient.</li>
+<li>Le contrôle de lecture du presse-papiers s'appelle désormais « Copier et ajouter ». « Copier la dernière parole » et « Ajouter la dernière parole au presse-papiers » ont été ajoutés au Menu contextuel général ; ceux-ci et « Coller » peuvent également être attribués aux gestes et aux touches de volume.</li>
+<li>Paramètres du presse-papiers a été ajouté sous Outils : choisissez le nombre d'entrées conservées par l'historique du presse-papiers (50 à 1 000) et si Copier et Ajouter incluent également des notifications et des fenêtres contextuelles. Par défaut, seul le texte lu à partir du focus est copié, donc une notification qui arrive alors que vous êtes sur un texte n'est pas copiée.</li>
+<li>« Rétablir les gestes par défaut » a été ajouté en haut des écrans Focus et contrôles &gt; Gérer les gestes &gt; Modifier les gestes de base, Gestes de modification du texte et Gestes propres aux applications. Après confirmation, chaque geste revient à son action d'origine ; sur les écrans de gestes spécifiques à l'application, les affectations sont supprimées.</li>
+<li>« Placer le focus sur le premier bouton des boîtes de dialogue » a été ajouté à Focus et contrôles &gt; Paramètres de focus. Lorsqu'il est activé et qu'une alerte ou une boîte de dialogue s'ouvre, le focus se porte directement sur son premier bouton (OK, Autoriser, Supprimer...) au lieu de son titre ou de son message. Faites glisser votre doigt vers l'arrière pour entendre le message.</li>
+<li>La traduction de l'application est terminée : les textes manquants dans certaines langues ont été ajoutés dans toutes les langues.</li>
+</ul>
+<h1>Nouveautés de la version 1.7</h1>
+<ul>
+<li>Ajout de « Set up permissions » aux paramètres généraux : il affiche les autorisations utilisées par l'application, leur utilité et si elles sont accordées ; touchez deux fois pour ouvrir l'écran qui les accorde. Si l'accès aux notifications ne s'active pas, il explique aussi quoi faire.</li>
+</ul>
+<h1>Nouveautés de la version 1.6</h1>
+<ul>
+<li>Les attributions de double et triple pression des raccourcis des touches de volume ne fonctionnaient pas ; c'est corrigé. Une triple pression rapide comptée comme une double est également corrigée, et le réglage du délai entre les pressions est désormais appliqué.</li>
+<li>Correction des balayages vers la gauche, la droite, le haut et le bas qui ne fonctionnaient pas lorsque la langue du téléphone était l'azerbaïdjanais.</li>
+<li>Correction d'un problème du rotor : après un retour d'un élément depuis « Par défaut » puis un retour à « Par défaut », l'élément précédent continuait d'être réglé.</li>
+<li>« Media seek » a été ajouté au menu rapide (après « Volume multimédia ») et au rotor : balayez vers le haut pour avancer de 10 secondes dans le média en cours, vers le bas pour reculer de 10 secondes. La piste ne change pas. L'accès aux notifications est nécessaire.</li>
+<li>Ajout de la vue « Detailed text ». Elle découpe le texte ciblé en paragraphes, phrases, mots ou caractères et les affiche les uns sous les autres. Touchez deux fois un morceau pour l'entendre épelé ; votre position est conservée quand vous changez de mode, et les morceaux choisis peuvent être copiés. Elle se trouve dans le « Menu contextuel général » sous « Historique du presse-papiers » et dans le « Menu contextuel local », et peut aussi être attribuée à un geste dans les paramètres des gestes.</li>
+<li>La navigation sur les pages Web par titres, liens et éléments similaires est plus rapide. Sur les pages qui chargent du contenu au défilement, un balayage n'est plus perdu : la page défile automatiquement et la recherche de l'élément suivant continue.</li>
+<li>À débit de parole élevé, la lecture des textes longs commence plus tôt.</li>
+<li>Les éléments Web sélectionnés dans « Éléments Web du cycle de navigation », comme les boutons et les champs de texte, ont été ajoutés au rotor.</li>
+<li>La commande de lecture « Commandes » s'appelle désormais « Champs de formulaire » : elle passe d'un champ de texte, case à cocher, liste déroulante ou bouton à l'autre. Sur les pages Web, utilisez « Bouton » pour les boutons uniquement.</li>
+<li>Correction des boutons qui ne réagissaient pas à la double pression dans certaines applications comme Zoom (par exemple le bouton de coupure du micro dans Zoom).</li>
+<li>Les informations de la barre d'état indiquent désormais l'état de charge, le type de réseau 2G/3G/4G/5G et l'appareil audio Bluetooth connecté.</li>
+</ul>
+<h1>Nouveautés de la version 1.5</h1>
+<ul>
+<li>Vous pouvez maintenant modifier les gestes propres à chaque application.</li>
+<li>Ajout de profils de paramètres vocaux propres à chaque application. Ils seront étendus à d'autres paramètres plus tard.</li>
+<li>Le mode d'édition automatique est désormais désactivé par défaut.</li>
+<li>Les options d'édition de texte des commandes de lecture n'apparaissent plus que dans les champs de texte.</li>
+<li>Traduire le texte, la traduction en direct, l'inversion des langues de traduction et la fermeture du clavier peuvent maintenant être attribués aux gestes d'édition de texte.</li>
+<li>Correction d'un bug qui faisait passer la commande de lecture aux actions personnalisées toute seule lors de la navigation par titres, liens, boutons et autres commandes de lecture. Le passage automatique aux actions personnalisées ne se fait plus qu'en balayant vers la gauche ou la droite entre les éléments.</li>
+<li>Ajout d'une option « Par défaut » aux commandes de lecture et au rotor : balayez vers le haut pour l'élément précédent, vers le bas pour le suivant.</li>
+<li>À l'allumage de l'écran, le nombre de notifications en attente peut maintenant être annoncé après l'heure. À activer dans les paramètres de notification.</li>
+<li>Lors de la sélection de texte, seule la partie nouvellement sélectionnée ou désélectionnée est maintenant lue.</li>
+<li>Correction de l'action « Copier » dans la discussion de description d'image.</li>
+<li>Correction du retard des annonces horaires. Ajout de l'option « Programmation exacte » dans les paramètres de l'horloge parlante.</li>
+<li>Améliorations des performances.</li>
+</ul>
+<h1>Nouveautés de la version 1.4</h1>
+<ul>
+<li>Le passage d'un élément à l'autre est plus rapide, surtout dans les listes.</li>
+<li>Les gestes d'édition de texte à deux doigts (copier, couper, coller, tout sélectionner) fonctionnent à nouveau.</li>
+<li>Deux nouvelles options dans Paramètres de focus : « Détection rapide de fin de liste » et « Vérification rapide du focus ». Elles accélèrent encore le déplacement dans les listes. Désactivez-les si les listes défilent au mauvais moment ou si des éléments sont sautés.</li>
+<li>La lecture est plus fluide avec les dictionnaires de prononciation.</li>
+</ul>
+<h1>Nouveautés de la version 1.3</h1>
+<ul>
+<li>Des plantages qui se produisaient sur certains téléphones ont été corrigés.</li>
+<li>Des gestes à plusieurs doigts pour appuyer 3, 4 et 5 fois, et pour appuyer et maintenir, ont été ajoutés.</li>
+<li>L'application Outlook est désormais lue correctement.</li>
+<li>Des actions peuvent désormais être attribuées à davantage de gestes.</li>
+</ul>
+<h1>Nouveautés de la version 1.2</h1>
+<ul>
+<li>La dictée peut désormais aussi être arrêtée avec le service de reconnaissance vocale de Google.</li>
+<li>Les actions pour aller au début et à la fin de l'écran ont été corrigées. Sur les curseurs, elles les placent désormais à leur valeur minimale et maximale.</li>
+<li>Un problème qui empêchait certains éléments d'apparaître dans le rotor a été corrigé.</li>
+<li>Un problème qui empêchait l'ouverture du menu des paramètres du clavier braille a été corrigé.</li>
+<li>Le clavier braille peut désormais être activé automatiquement.</li>
+<li>L'activation et la désactivation de la traduction en direct ont été ajoutées au menu rapide.</li>
+<li>Le volume des retours sonores a été ajouté au menu rapide et se règle désormais par pas de 5 %.</li>
+</ul>
+<h1>Nouveautés de la version 1.1</h1>
+<ul>
+<li>Le framework TalkBack et son SDK ont été entièrement abandonnés dans cette version.</li>
+<li>Les performances et la stabilité ont été améliorées.</li>
+<li>Grâce aux modèles Gemma 4, la description d'images hors connexion et le chat avec l'IA ont été ajoutés sur les appareils compatibles. Aucune connexion Internet n'est nécessaire.</li>
+<li>Le système de description a été amélioré.</li>
+<li>Un réglage d'égaliseur TTS est désormais disponible.</li>
+<li>De nouveaux raccourcis de modification du texte ont été ajoutés. Pour plus de détails, voir Focus et contrôles &gt; Gérer les gestes &gt; Gestes de modification du texte.</li>
+<li>Une fonctionnalité de diffusion en direct a été ajoutée pour des applications comme TikTok, YouTube et QQ Chat.</li>
+<li>La dictée et l'OCR ont bénéficié de plusieurs améliorations.</li>
+</ul>
+<h2>Fonctionnalités supprimées ou désactivées</h2>
+<ul>
+<li>La lecture des sous-titres par OCR a été temporairement désactivée, car elle était instable.</li>
+<li>La réponse aux appels par geste a été désactivée en raison de certains conflits. Pour l'instant, il est possible de répondre aux appels en appuyant deux fois avec deux doigts.</li>
+</ul>
+</body>
+</html>

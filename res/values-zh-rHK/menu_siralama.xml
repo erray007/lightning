@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_action_move_up">向上移動</string>
+    <string name="menu_action_move_down">下移</string>
+    <string name="menu_item_moved_up">%1$s 上移，位於 %3$d 的第 %2$d 位置</string>
+    <string name="menu_item_moved_down">%1$s 向下移動，位於 %3$d 的位置 %2$d</string>
+    <string name="menu_item_position">%1$s，%3$d 的位置 %2$d</string>
+    <string name="title_pref_rotor_items">全部項目</string>
+    <string name="summary_pref_rotor_items">選擇並訂購轉子循環經過的項目。包含閱讀控制項和快速選單的所有內容。開啟「分組轉子導覽」時，此清單即為「全部項目」群組；關閉時，轉子一律使用此清單。</string>
+    <string name="summary_reorder_reading_controls">開啟或關閉項目，並使用行上移/下移來變更其順序。</string>
+    <string name="summary_reorder_rotor">開啟或關閉項目，並使用行上移/下移來變更其順序。新增至閱讀控製或快速選單的任何內容都會單獨顯示在此處。</string>
+    <string name="shortcut_rotor_next">下一個轉子項目</string>
+    <string name="shortcut_rotor_previous">上一個轉子項目</string>
+    <string name="menu_action_toggle">顯示或隱藏</string>
+    <string name="menu_item_shown">顯示%1$s</string>
+    <string name="menu_item_hidden">%1$s 已隱藏</string>
+</resources>

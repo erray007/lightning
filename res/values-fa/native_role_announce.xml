@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_pref_native_role_announce">نقش عناصر غیر وب را اعلام کنید</string>
+    <string name="summary_pref_native_role_announce">انتخاب کنید که نقش عنصرها هنگام تمرکز در خارج از صفحات وب اعلام شود</string>
+    <string name="role_name_checkbox">چک باکس</string>
+    <string name="role_name_dropdown">لیست کشویی</string>
+    <string name="role_name_edit_field">فیلد متنی</string>
+    <string name="role_name_switch">سوئیچ</string>
+    <string name="role_name_slider">لغزنده</string>
+    <string name="role_name_table_row_column">ردیف و ستون جدول</string>
+</resources>

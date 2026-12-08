@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_action_move_up">Vai su</string>
+    <string name="menu_action_move_down">Spostati giù</string>
+    <string name="menu_item_moved_up">%1$s è salito, posizione %2$d di %3$d</string>
+    <string name="menu_item_moved_down">%1$s è sceso, posizione %2$d di %3$d</string>
+    <string name="menu_item_position">%1$s, posizione %2$d di %3$d</string>
+    <string name="title_pref_rotor_items">Tutti gli elementi</string>
+    <string name="summary_pref_rotor_items">Scegli e ordina gli elementi attraverso i quali scorre il rotore. Contiene tutto, dai controlli di lettura al menu rapido. Con «Raggruppa la navigazione del rotore» attivo, questo elenco è il gruppo Tutti gli elementi; se è disattivato, il rotore usa sempre questo elenco.</string>
+    <string name="summary_reorder_reading_controls">Attiva o disattiva gli elementi e utilizza Sposta su/Sposta giù su una riga per modificarne l\'ordine.</string>
+    <string name="summary_reorder_rotor">Attiva o disattiva gli elementi e utilizza Sposta su/Sposta giù su una riga per modificarne l\'ordine. Tutto ciò che viene aggiunto ai controlli di lettura o al menu rapido viene visualizzato qui da solo.</string>
+    <string name="shortcut_rotor_next">Elemento rotore successivo</string>
+    <string name="shortcut_rotor_previous">Elemento rotore precedente</string>
+    <string name="menu_action_toggle">Mostra o nascondi</string>
+    <string name="menu_item_shown">%1$s mostrato</string>
+    <string name="menu_item_hidden">%1$s nascosto</string>
+</resources>

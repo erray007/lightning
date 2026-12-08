@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_pref_native_role_announce">गैर-वेब तत्वों की भूमिकाओं की घोषणा करें</string>
+    <string name="summary_pref_native_role_announce">चुनें कि वेब पेजों के बाहर ध्यान केंद्रित करने पर कौन सी तत्व भूमिकाएँ घोषित की जाती हैं</string>
+    <string name="role_name_checkbox">चेक बॉक्स</string>
+    <string name="role_name_dropdown">ड्रॉप डाउन सूची</string>
+    <string name="role_name_edit_field">पाठ्य से भरा</string>
+    <string name="role_name_switch">बदलना</string>
+    <string name="role_name_slider">स्लाइडर</string>
+    <string name="role_name_table_row_column">तालिका पंक्ति और स्तंभ</string>
+</resources>

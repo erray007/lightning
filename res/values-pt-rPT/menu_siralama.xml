@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_action_move_up">Subir</string>
+    <string name="menu_action_move_down">Mover para baixo</string>
+    <string name="menu_item_moved_up">%1$s subiu, posição %2$d de %3$d</string>
+    <string name="menu_item_moved_down">%1$s desceu, posição %2$d de %3$d</string>
+    <string name="menu_item_position">%1$s, posição %2$d de %3$d</string>
+    <string name="title_pref_rotor_items">Todos os itens</string>
+    <string name="summary_pref_rotor_items">Escolha e ordene os itens pelos quais o rotor circula. Contém tudo, desde os controles de leitura e o menu rápido. Com «Agrupar a navegação do rotor» ativado, esta lista é o grupo Todos os itens; desativado, o rotor usa sempre esta lista.</string>
+    <string name="summary_reorder_reading_controls">Ative ou desative os itens e use Mover para cima/Mover para baixo em uma linha para alterar sua ordem.</string>
+    <string name="summary_reorder_rotor">Ative ou desative os itens e use Mover para cima/Mover para baixo em uma linha para alterar sua ordem. Qualquer coisa adicionada aos controles de leitura ou ao menu rápido aparece aqui por conta própria.</string>
+    <string name="shortcut_rotor_next">Próximo item do rotor</string>
+    <string name="shortcut_rotor_previous">Item anterior do rotor</string>
+    <string name="menu_action_toggle">Mostrar ou ocultar</string>
+    <string name="menu_item_shown">%1$s mostrado</string>
+    <string name="menu_item_hidden">%1$s oculto</string>
+</resources>

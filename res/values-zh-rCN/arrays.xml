@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="html_input_to_desc_values">
+        <item>按钮</item>
+        <item>勾选框</item>
+        <item>颜色选取工具</item>
+        <item>日期和时间控制</item>
+        <item>日期和时间控制</item>
+        <item>日期控制</item>
+        <item>电子邮件地址文本字段</item>
+        <item>文件选择器</item>
+        <item></item>
+        <item>按钮</item>
+        <item>月份控制</item>
+        <item>数字文本字段</item>
+        <item>密码文本字段</item>
+        <item>单选按钮</item>
+        <item>滑动条</item>
+        <item>重置</item>
+        <item>搜索文本字段</item>
+        <item>按钮</item>
+        <item>电话号码文本字段</item>
+        <item>编辑文本</item>
+        <item>网址文本字段</item>
+        <item>年份周数控制</item>
+    </string-array>
+    <string-array name="html_role_to_desc_values">
+        <item>提示</item>
+        <item>信息弹出窗口</item>
+        <item>按钮</item>
+        <item>勾选框</item>
+        <item>下拉菜单</item>
+        <item>确认弹出框</item>
+        <item>网格</item>
+        <item>链接</item>
+        <item>记录</item>
+        <item>滚动文字</item>
+        <item>菜单项</item>
+        <item>复选框</item>
+        <item>菜单项单选按钮</item>
+        <item>选项</item>
+        <item>进度栏</item>
+        <item>单选按钮</item>
+        <item>单选按钮列表</item>
+        <item>滚动条</item>
+        <item>滑动条</item>
+        <item>旋转按钮</item>
+        <item>状态</item>
+        <item>选项卡</item>
+        <item>页面面板</item>
+        <item>文本框</item>
+        <item>定时器</item>
+        <item>工具栏</item>
+        <item>工具提示</item>
+        <item>树项目</item>
+    </string-array>
+    <string-array name="html_tag_to_desc_values">
+        <item>链接</item>
+        <item>一级标题</item>
+        <item>二级标题</item>
+        <item>三级标题</item>
+        <item>四级标题</item>
+        <item>五级标题</item>
+        <item>六级标题</item>
+        <item>按钮</item>
+        <item>下拉菜单</item>
+        <item>表格</item>
+        <item>文本字段</item>
+    </string-array>
+    <string-array name="assistant_alarm_keywords">
+        <item>闹钟</item><item>闹铃</item><item>叫醒</item>
+    </string-array>
+    <string-array name="assistant_battery_phrases">
+        <item>电量</item><item>电池</item><item>充电</item>
+    </string-array>
+    <string-array name="assistant_call_keywords">
+        <item>打电话</item><item>打给</item><item>拨打</item><item>呼叫</item><item>给我打</item>
+    </string-array>
+    <string-array name="assistant_no_keywords">
+        <item>不</item><item>取消</item><item>算了</item><item>不要</item>
+    </string-array>
+    <string-array name="assistant_open_keywords">
+        <item>打开</item><item>开启</item><item>启动</item><item>进入</item>
+    </string-array>
+    <string-array name="assistant_time_phrases">
+        <item>几点</item><item>现在时间</item><item>时间是</item>
+    </string-array>
+    <string-array name="assistant_yes_keywords">
+        <item>是</item><item>好</item><item>确认</item><item>可以</item><item>对</item>
+    </string-array>
+    <string-array name="pref_night_mode_entries">
+        <item>跟随系统</item>
+        <item>浅色</item>
+        <item>深色</item>
+    </string-array>
+
+    <!-- VoIP cagri dugmesi arama anahtarlari (2026-10-18). Bunlar GORUNEN
+         metin degil, uygulamanin dugme etiketinde aranan parcalardir.
+         Ingilizce ogeler bilerek birlikte tasinir: bazi uygulamalar etiketi
+         cevirmiyor. Kisa/genel parca YAZILMAZ : Turkcede "ac" yazilsa
+         "Hoparloru ac" dugmesine takilirdi. -->
+    <string-array name="voip_metin_yanitla">
+        <item>接听</item>
+        <item>接受</item>
+        <item>answer</item>
+        <item>accept</item>
+        <item>pick up</item>
+    </string-array>
+    <string-array name="voip_metin_bitir">
+        <item>结束通话</item>
+        <item>挂断</item>
+        <item>离开通话</item>
+        <item>end call</item>
+        <item>hang up</item>
+        <item>leave call</item>
+        <item>disconnect</item>
+    </string-array>
+    <string-array name="voip_metin_reddet">
+        <item>拒接</item>
+        <item>拒绝</item>
+        <item>忽略</item>
+        <item>decline</item>
+        <item>reject</item>
+        <item>dismiss</item>
+        <item>ignore</item>
+    </string-array>
+<string-array name="pref_settings_layout_entries">
+<item>标签页</item>
+<item>单一列表</item>
+</string-array>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- General -> Set up permissions screen (IzinlerFragment). -->
+<resources>
+<string name="izinler_baslik">Atur izin</string>
+<string name="izinler_ozet">Lihat izin yang digunakan aplikasi, fungsi masing-masing, lalu berikan izinnya</string>
+<string name="izin_verildi">diberikan</string>
+<string name="izin_verilmedi">tidak diberikan</string>
+<string name="izin_bildirim_erisimi">Akses notifikasi</string>
+<string name="izin_bildirim_erisimi_amac">Untuk menyebutkan jumlah notifikasi yang menunggu saat layar menyala, dan untuk menggeser posisi media yang diputar dengan “Geser posisi media” di menu cepat.</string>
+<string name="izin_mikrofon">Mikrofon</string>
+<string name="izin_mikrofon_amac">Untuk dikte dan berbicara dengan asisten.</string>
+<string name="izin_telefon">Telepon</string>
+<string name="izin_telefon_amac">Untuk menjawab dan mengakhiri panggilan dengan gestur, bersikap benar selama panggilan, dan menyebutkan jenis jaringan seluler (4G, 5G) di informasi bilah status.</string>
+<string name="izin_bildirim_gosterme">Tampilkan notifikasi</string>
+<string name="izin_bildirim_gosterme_amac">Untuk menampilkan notifikasi yang melanjutkan pembaca layar setelah dijeda.</string>
+<string name="izin_rahatsiz_etmeyin">Akses Jangan Ganggu</string>
+<string name="izin_rahatsiz_etmeyin_amac">Untuk mengubah mode dering (senyap, getar) dari menu cepat.</string>
+<string name="izin_kesin_alarm">Alarm dan pengingat</string>
+<string name="izin_kesin_alarm_amac">Agar jam bicara mengumumkan jam tepat waktu (penjadwalan persis).</string>
+<string name="izin_sistem_ayarlari">Ubah setelan sistem</string>
+<string name="izin_sistem_ayarlari_amac">Untuk juga menurunkan kecerahan layar saat tirai layar aktif. Tirai tetap berfungsi tanpanya.</string>
+<string name="izin_pil">Kecualikan dari pengoptimalan baterai</string>
+<string name="izin_pil_amac">Agar ponsel tidak menutup pembaca layar di latar belakang. Disarankan.</string>
+<string name="izin_guvenli_ayarlar">Setelan aman (hanya dari komputer)</string>
+<string name="izin_guvenli_ayarlar_amac">Untuk mengubah beberapa setelan aksesibilitas sistem secara langsung. Hanya dapat diberikan dari komputer dengan perintah adb; ketuk dua kali untuk menyalin perintah. Aplikasi tetap berfungsi tanpanya.</string>
+<string name="izin_guvenli_ayarlar_kopyalandi">Perintah adb disalin ke papan klip</string>
+<string name="izin_uygulama_bilgisinden">Izin ini pernah ditolak. Anda dapat memberikannya di bagian Izin pada layar info aplikasi.</string>
+<string name="izin_bildirim_erisimi_kisitli">Jika tombol berwarna abu-abu dan tidak bisa diaktifkan: buka Info aplikasi, ketuk menu di kanan atas dan pilih “Izinkan setelan terbatas”, lalu coba lagi.</string>
+</resources>

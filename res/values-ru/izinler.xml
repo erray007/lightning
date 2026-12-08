@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- General -> Set up permissions screen (IzinlerFragment). -->
+<resources>
+<string name="izinler_baslik">Настройка разрешений</string>
+<string name="izinler_ozet">Посмотрите, какие разрешения использует приложение и для чего нужно каждое, и предоставьте их</string>
+<string name="izin_verildi">предоставлено</string>
+<string name="izin_verilmedi">не предоставлено</string>
+<string name="izin_bildirim_erisimi">Доступ к уведомлениям</string>
+<string name="izin_bildirim_erisimi_amac">Чтобы называть число ожидающих уведомлений при включении экрана и перематывать воспроизводимое медиа с помощью «Перемотка медиа» в быстром меню.</string>
+<string name="izin_mikrofon">Микрофон</string>
+<string name="izin_mikrofon_amac">Для диктовки и разговора с ассистентом.</string>
+<string name="izin_telefon">Телефон</string>
+<string name="izin_telefon_amac">Чтобы принимать и завершать звонки жестом, правильно работать во время звонков и называть тип мобильной сети (4G, 5G) в сведениях строки состояния.</string>
+<string name="izin_bildirim_gosterme">Показ уведомлений</string>
+<string name="izin_bildirim_gosterme_amac">Чтобы показывать уведомление, которое возобновляет программу чтения с экрана после паузы.</string>
+<string name="izin_rahatsiz_etmeyin">Доступ к режиму «Не беспокоить»</string>
+<string name="izin_rahatsiz_etmeyin_amac">Чтобы менять режим звонка (без звука, вибрация) из быстрого меню.</string>
+<string name="izin_kesin_alarm">Будильники и напоминания</string>
+<string name="izin_kesin_alarm_amac">Чтобы говорящие часы объявляли час точно вовремя (точное планирование).</string>
+<string name="izin_sistem_ayarlari">Изменение системных настроек</string>
+<string name="izin_sistem_ayarlari_amac">Чтобы при включённой шторке экрана также снижать яркость. Шторка работает и без этого.</string>
+<string name="izin_pil">Исключить из оптимизации батареи</string>
+<string name="izin_pil_amac">Чтобы телефон не закрывал программу чтения с экрана в фоне. Рекомендуется.</string>
+<string name="izin_guvenli_ayarlar">Защищённые настройки (только с компьютера)</string>
+<string name="izin_guvenli_ayarlar_amac">Чтобы напрямую менять некоторые системные настройки специальных возможностей. Можно предоставить только с компьютера командой adb; дважды нажмите, чтобы скопировать команду. Приложение работает и без этого.</string>
+<string name="izin_guvenli_ayarlar_kopyalandi">Команда adb скопирована в буфер обмена</string>
+<string name="izin_uygulama_bilgisinden">Это разрешение ранее было отклонено. Его можно предоставить в разделе «Разрешения» на экране сведений о приложении.</string>
+<string name="izin_bildirim_erisimi_kisitli">Если переключатель серый и не включается: откройте сведения о приложении, нажмите меню в правом верхнем углу, выберите «Разрешить доступ к настройкам» и повторите попытку.</string>
+</resources>

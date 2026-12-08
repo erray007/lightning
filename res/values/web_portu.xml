@@ -1,0 +1,139 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!-- F2b: web aktoru portu icin upstream'den cikarilan EN string'ler
+     (CursorGranularity + NavigationTarget + WebActor). Kaynak:
+     talkback-upstream/utils/src/main/res/values/strings.xml ve
+     talkback-upstream/talkback/src/main/res/values/strings.xml -->
+<resources>
+    <string name="granularity_native_heading">Headings</string>
+    <string name="granularity_native_control">Form fields</string>
+    <string name="granularity_native_link">Links</string>
+    <string name="granularity_web_landmark">Landmarks</string>
+    <string name="granularity_web_button">Buttons</string>
+    <string name="granularity_web_checkbox">Checkboxes</string>
+    <string name="granularity_web_editfield">Edit fields</string>
+    <string name="granularity_web_focusable">Focusable items</string>
+    <string name="granularity_web_h1">Heading 1</string>
+    <string name="granularity_web_h2">Heading 2</string>
+    <string name="granularity_web_h3">Heading 3</string>
+    <string name="granularity_web_h4">Heading 4</string>
+    <string name="granularity_web_h5">Heading 5</string>
+    <string name="granularity_web_h6">Heading 6</string>
+    <string name="granularity_web_graphic">Images and videos</string>
+    <string name="granularity_web_listitem">List items</string>
+    <string name="granularity_web_table">Tables</string>
+    <string name="granularity_web_combobox">Combo boxes</string>
+    <string name="granularity_web_visited_link">Visited links</string>
+    <string name="granularity_web_unvisited_link">Unvisited links</string>
+    <string name="granularity_web_radio">Radio buttons</string>
+    <string name="granularity_window">Windows</string>
+    <string name="granularity_container">Containers</string>
+    <string name="granularity_search">Screen search</string>
+    <string name="granularity_row_column">Rows and columns</string>
+    <string name="granularity_row">Row</string>
+    <string name="granularity_column">Column</string>
+    <string name="display_name_link">link</string>
+    <string name="display_name_list">list</string>
+    <string name="display_name_control">form field</string>
+    <string name="display_name_heading">heading</string>
+    <string name="display_name_button">button</string>
+    <string name="display_name_checkbox">checkbox</string>
+    <string name="display_name_radio">radio button</string>
+    <string name="display_name_aria_landmark">ARIA landmark</string>
+    <string name="display_name_edit_field">edit field</string>
+    <string name="display_name_focusable_item">focusable item</string>
+    <string name="display_name_heading_1">heading 1</string>
+    <string name="display_name_heading_2">heading 2</string>
+    <string name="display_name_heading_3">heading 3</string>
+    <string name="display_name_heading_4">heading 4</string>
+    <string name="display_name_heading_5">heading 5</string>
+    <string name="display_name_heading_6">heading 6</string>
+    <string name="display_name_graphic">image or video</string>
+    <string name="display_name_list_item">list item</string>
+    <string name="display_name_table">table</string>
+    <string name="display_name_combobox">combobox</string>
+    <string name="display_name_visited_link">visited link</string>
+    <string name="display_name_unvisited_link">unvisited link</string>
+    <string name="display_name_column">column</string>
+    <string name="display_name_row">row</string>
+    <string name="display_name_column_bounds">column boundary</string>
+    <string name="display_name_row_bounds">row boundary</string>
+    <string name="display_name_table_bounds">table boundary</string>
+    <!-- Adim 4 derleme dongusunde eklendi: NavigationTarget.java (verbatim) bu
+         3 adi da kullaniyor, brief'in Adim 1 listesinde eksikti. -->
+    <string name="display_name_container">container</string>
+    <string name="display_name_window">window</string>
+    <string name="display_name_search">search</string>
+    <!-- upstream'de xliff:g sarmali vardi (%1$s ile ayni anlam); proje
+         genelinde xliff namespace'i kullanilmadigindan sade %1$s birakildi. -->
+    <string name="end_of_page">No next %1$s</string>
+    <string name="start_of_page">No previous %1$s</string>
+    <string name="keycombo_announce_shortcut_not_supported">Shortcut not supported</string>
+
+    <!-- Görev 6 (F3b): CursorGranularityManager web döngüsü ayar anahtarı. -->
+    <string name="pref_web_ogeleri_key" translatable="false">pref_web_ogeleri</string>
+    <string-array name="pref_web_ogeleri_defaults" translatable="false">
+        <item>HEADING</item><item>LINK</item><item>BUTTON</item>
+        <item>TEXT_FIELD</item><item>CONTROL</item>
+    </string-array>
+
+    <!-- Görev 8 (F4): Web öğesi seçim ayarı (MultiSelectListPreference). -->
+    <string name="title_pref_web_ogeleri">Web elements in navigation cycle</string>
+    <string name="summary_pref_web_ogeleri">Choose which element types appear when moving through web pages</string>
+    <string-array name="pref_web_ogeleri_entries">
+        <item>@string/display_name_heading</item>
+        <item>@string/display_name_heading_1</item>
+        <item>@string/display_name_heading_2</item>
+        <item>@string/display_name_heading_3</item>
+        <item>@string/display_name_heading_4</item>
+        <item>@string/display_name_heading_5</item>
+        <item>@string/display_name_heading_6</item>
+        <item>@string/display_name_link</item>
+        <item>@string/display_name_visited_link</item>
+        <item>@string/display_name_unvisited_link</item>
+        <item>@string/display_name_button</item>
+        <item>@string/display_name_checkbox</item>
+        <item>@string/display_name_radio</item>
+        <item>@string/display_name_edit_field</item>
+        <item>@string/display_name_control</item>
+        <item>@string/display_name_focusable_item</item>
+        <item>@string/display_name_graphic</item>
+        <item>@string/display_name_list</item>
+        <item>@string/display_name_list_item</item>
+        <item>@string/display_name_table</item>
+        <item>@string/display_name_combobox</item>
+        <item>@string/display_name_aria_landmark</item>
+    </string-array>
+    <string-array name="pref_web_ogeleri_values" translatable="false">
+        <item>HEADING</item><item>H1</item><item>H2</item><item>H3</item>
+        <item>H4</item><item>H5</item><item>H6</item><item>LINK</item>
+        <item>VISITED_LINK</item><item>UNVISITED_LINK</item><item>BUTTON</item>
+        <item>CHECKBOX</item><item>RADIO</item><item>TEXT_FIELD</item>
+        <item>CONTROL</item><item>FOCUSABLE</item><item>GRAPHIC</item>
+        <item>LIST</item><item>LIST_ITEM</item><item>TABLE</item>
+        <item>COMBOBOX</item><item>LANDMARK</item>
+    </string-array>
+
+    <!-- DuyGör web rol anonsu transplantı (2026-08-24): görünen adlar mevcut
+         display_name_* string'lerinden (23 dile zaten çevrili). -->
+    <string name="pref_web_role_announce_key" translatable="false">pref_web_role_announce</string>
+    <string name="title_pref_web_role_announce">Announce roles of web elements</string>
+    <string name="summary_pref_web_role_announce">Choose which element roles are announced when focused on web pages</string>
+    <string-array name="pref_web_role_announce_entries">
+        <item>@string/display_name_button</item>
+        <item>@string/display_name_heading</item>
+        <item>@string/display_name_link</item>
+        <item>@string/display_name_checkbox</item>
+        <item>@string/display_name_radio</item>
+        <item>@string/display_name_edit_field</item>
+        <item>@string/display_name_list</item>
+        <item>@string/display_name_combobox</item>
+    </string-array>
+    <string-array name="pref_web_role_announce_values" translatable="false">
+        <item>button</item><item>heading</item><item>link</item><item>checkbox</item>
+        <item>radio</item><item>textfield</item><item>list</item><item>combobox</item>
+    </string-array>
+    <string-array name="pref_web_role_announce_default" translatable="false">
+        <item>button</item><item>heading</item><item>link</item><item>checkbox</item>
+        <item>radio</item><item>textfield</item><item>list</item><item>combobox</item>
+    </string-array>
+</resources>

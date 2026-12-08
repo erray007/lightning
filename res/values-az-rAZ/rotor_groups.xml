@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="title_pref_rotor_grouping">Rotor naviqasiyasını qruplaşdır</string>
+<string name="summary_pref_rotor_grouping">Üç barmaqla sola və ya sağa sürüşdürərək açıq olan rotor qrupları arasında keçin. Üç barmaqla yuxarı və ya aşağı sürüşdürmə və rotor seçilmiş qrupun elementləri arasında hərəkət edir</string>
+<string name="rotor_group_quick_menu">Cəld menyu elementləri</string>
+<string name="rotor_group_reading_controls">Oxu idarəetmələri</string>
+<string name="rotor_group_all">Bütün elementlər</string>
+<string name="whats_new_channel">Yeniliklər</string>
+<string name="title_pref_rotor_groups">Rotor qrupları</string>
+<string name="summary_pref_rotor_groups">Öz qruplarınızı yaradın və elementlərini seçin, qrupları açın və ya söndürün, sıralarını dəyişin</string>
+<string name="summary_reorder_rotor_groups">Üç barmaqla sola və ya sağa sürüşdürmə burada açıq olan qruplar arasında bu sıra ilə keçir. Sıranı dəyişmək üçün sətirdə \"Yuxarı keçin\" / \"Aşağı hərəkət edin\", qrupun tərkibini seçmək üçün isə \"Elementləri redaktə et\" əməliyyatından istifadə edin. Eyni seçimlər sətrə uzun basanda da açılır.</string>
+<string name="summary_reorder_rotor_group_items">Bu qrupa aid olan elementləri işarələyin, sıralarını dəyişmək üçün sətirdə \"Yuxarı keçin\" / \"Aşağı hərəkət edin\" əməliyyatından istifadə edin. Burada elementi işarələmək digər menyuları və qrupları dəyişmir.</string>
+<string name="rotor_group_create">Yeni qrup yarat</string>
+<string name="rotor_group_name_hint">Qrupun adı</string>
+<string name="rotor_group_default_name">Qrup %1$d</string>
+<string name="rotor_group_edit_items">Elementləri redaktə et</string>
+<string name="rotor_group_rename">Qrupun adını dəyiş</string>
+<string name="rotor_group_delete">Qrupu sil</string>
+<string name="rotor_group_delete_confirm">“%1$s” qrupu silinsin? Onun elementləri digər menyularda və qruplarda qalır.</string>
+<string name="rotor_group_deleted">%1$s silindi</string>
+<string name="rotor_group_last_enabled">Ən azı bir qrup açıq qalmalıdır</string>
+</resources>

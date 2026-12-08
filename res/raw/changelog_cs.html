@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Novinky ve verzi 2.8</title>
+<style>
+body { font-family: sans-serif; line-height: 1.5; margin: 16px; }
+@media (prefers-color-scheme: dark) { body { background: #121212; color: #e8e8e8; } }
+</style>
+</head>
+<body>
+<h1>Novinky ve verzi 2.8</h1>
+<ul>
+<li>Zvuky Braillovy klávesnice: šest vestavěných motivů, vlastní motivy vytvoříte a upravíte, zvuk pro každou událost (psaní znaku, mezera, mazání, nový řádek, velké písmeno, pohyb kurzoru a další) z libovolného zvukového souboru v telefonu, export a import. Oddělené od zvuků čtečky obrazovky. Podržením bodů 3 a 6 přejdete na další motiv.</li>
+<li>Turecké zkrácené Braillovo písmo: řetězené přípony nyní dodržují vokální harmonii (çevireceksin, gelmişsin), slova začínající písmeny dvoupísmenné zkratky se píší s bodem 4 před nimi (klavye) a změkčená slova a výjimky se čtou správně (kitabı, harfleri, gerek).</li>
+<li>Nabídky jako tabulka: v Upravit nabídky nastavte Styl nabídky na Tabulka (a Sloupce tabulky na 2, 3 nebo 4) a globální i místní nabídka se zobrazí v řádcích a sloupcích. Přejetím doprava nebo doleva přejdete na další nebo předchozí řádek, nahoru nebo dolů mezi položkami řádku; čtečka oznámí řádek a sloupec.</li>
+<li>Hovory aplikací jako WhatsApp, Telegram a Signal z libovolné obrazovky: kouzelné klepnutí přijme vyzvánějící hovor přes jeho oznámení a druhé kouzelné klepnutí ukončí probíhající hovor, i když jste obrazovku hovoru opustili (s přístupem k oznámením). Nové akce Přijmout hovor a Ukončit hovor lze přiřadit gestům; Ukončit hovor odmítne vyzvánějící hovor nebo ukončí probíhající, a během telefonního hovoru nejprve odmítne vyzvánějící hovor aplikace.</li>
+<li>Vlastní nabídky: v Upravit nabídky > Vlastní nabídky si vytvořte vlastní nabídky, pojmenujte je a vložte do nich cokoli, co umí gesto (funkce, aplikace, makra, pluginy, jiné nabídky), i do složek. Nabídku přiřaďte libovolnému gestu nebo tlačítku hlasitosti volbou Nabídka; otevře se jako seznam nebo tabulka podle stylu nabídky.</li>
+<li>Přijímání a odmítání hovorů přejetím: když vyzvání hovor, i z WhatsAppu, Telegramu nebo Signalu, ovládání čtení se přepne na Hovor; přejetím dolů hovor přijmete, nahoru odmítnete. Přejetím třemi prsty nahoru nebo dolů se vrátíte k ovládání čtení a po skončení vyzvánění se vrátí předchozí. Vypnout to lze v Nastavení zaměření volbou Přijímat a odmítat hovory přejetím.</li>
+<li>Nabídky a hovory: v zobrazení seznamu vrátí Zpět nebo Zrušit z podnabídky nabídku nad ní na řádku, ze kterého byla otevřena; na nabídku otevřenou, zatímco se jiná zavírala, nešlo klepnout, teď to jde. Během telefonního hovoru Přijmout hovor a kouzelné klepnutí nejdřív přijmou vyzvánějící hovor aplikace a Ukončit hovor ho odmítne, zatímco telefonní hovor pokračuje.</li>
+<li>Herní režim: Vyberte hry pro nevidomé, které hrajete gesty. Když je některá z nich v popředí, prozkoumávání dotykem se zastaví a celá obrazovka patří hře; okno hry se nečte, hovory a oznámení ano. Prozkoumávání dotykem vrátíte stisknutím obou tlačítek hlasitosti najednou.</li>
+<li>Zvuky začátku a konce gesta byly odstraněny; vibrace na začátku gesta zůstává.</li>
+<li>WhatsApp, když druhá strana píše: čtečka už po každém přejetí nezamrzne až na půl sekundy. Zvuk označující první nebo poslední položku seznamu se nyní určuje bez procházení celé obrazovky a dotyk obrazovky během řeči už aplikaci nedotazuje.</li>
+<li>Nové nastavení Pozastavit průzkum dotykem po přejetí (Nastavení dotyku, ve výchozím stavu vypnuto, 100 až 1000 ms): hned po přejetí se nový dotyk chvíli nečte, takže rychlé další přejetí nepřesune fokus na položku pod prstem.</li>
+<li>Klávesnice: po napsání písmene pokračuje přejetí doprava nebo doleva od této klávesy na další, místo aby opustilo klávesnici. Gboard po každém písmenu překresluje klávesy a fokus padal do textového pole.</li>
+<li>Obchod s pluginy: nainstalované pluginy se spravují na kartě Nainstalované v obchodě, která nyní nabízí také Spustit skript, Oprávnění, Globální nabídku a Znovu načíst; samostatný seznam na obrazovce Pluginy zmizel (vrací se jen při vypnutém obchodě). Řádky a podrobnosti v obchodě ukazují, kolikrát byl každý plugin stažen.</li>
+<li>Aplikace nyní běží jen na 64bitových telefonech; telefony, které umí spouštět jen 32bitové aplikace, zůstanou u stávající verze a další aktualizace nedostanou.</li>
+<li>Ovládací centrum na telefonech Xiaomi (MIUI): přejetí nyní prochází jeho položkami (Wi-Fi, Bluetooth, jas a další); dříve se fokus zasekl mezi prvními položkami a fungovalo jen prozkoumávání dotykem. Přejetí se už nezasekává ani v jiných oknech, jejichž položky neuvádějí nadřazený prvek.</li>
+<li>Podpora brailských řádků (Bluetooth): lze připojit Freedom Scientific Focus, HumanWare Brailliant, HIMS, Baum, Handy Tech, Alva, Papenmeier, Seika, BrailleMemo, Voyager a podobné řádky. Zapněte ji v Nastavení > Nástroje > Use a braille display (ve výchozím stavu vypnuto). Prvek s fokusem se zobrazí na řádku ve zvolené brailské tabulce, včetně zkratkopisu; tlačítky řádku posouváte text, tlačítky směrování kurzoru aktivujete prvek, přecházíte mezi prvky a používáte příkazy Plocha a Zpět. Psát můžete i klávesami řádku: od Androidu 13 jde text přímo do aktivního pole, ve starších verzích se použije braillská klávesnice NVMA; způsob zvolíte v nastavení Typing from the braille display. Připojení přes USB přijde v dalších verzích.</li>
+<li>Rychlost řeči nyní sahá až k nejvyšší rychlosti TalkBack: v rychlé nabídce a v profilech můžete jít nad 100 % po krocích 25 % až do 600 %. Vaše současná rychlost se nemění; skutečná nejvyšší rychlost závisí na hlasovém modulu.</li>
+<li>Změny stránek se oznamují: na obrazovkách, které se posouvají po stránkách, jako je prohlížeč fotek WhatsApp, se při změně stránky řekne „Stránka 2 z 5“, stejně jako v TalkBack. Navíc při vypnutém Na konci obsahu přejít na další stránku už konec seznamu na těchto obrazovkách nepřepne na další stránku (například na další fotku).</li>
+<li>Kouzelné klepnutí v textovém poli: při úpravě textového pole kouzelné klepnutí spustí nebo zastaví hlasové diktování, i když je pokročilé úpravy textu vypnuté.</li>
+<li>Při otevření aplikace nebo okna zazní zvuk okna a jeho název jen jednou; opakované události okna, zatímco se obrazovka ustaluje, zůstávají tiché jako v TalkBacku.</li>
+<li>Nové nastavení Vypnout animace (Nastavení zaměření, Android 13 a novější, ve výchozím stavu vypnuto): vypne animace oken a přechodů v celém telefonu, takže se nová okna otevírají a čtou dříve. Animace se vrátí, když nastavení vypnete nebo vypnete čtečku obrazovky.</li>
+<li>Dvojité klepnutí je spolehlivější: po rychlém klepnutí čtečka čeká na druhé klepnutí od chvíle, kdy zvednete prst, takže se dvojitá klepnutí při rychlém prozkoumávání už neztrácejí. Rychlost dotykového průzkumu a Rychlost zkoumání klávesnice nyní ukazují skutečné čekání v milisekundách (dotyk 70 až 350, klávesnice 0 až 350). Pokud telefon při zaneprázdnění klepnutí zahodí, položka pod prstem se přesto přečte.</li>
+<li>WhatsApp: v okně uložení kontaktu už fokus neustále neskáče na úchyt a tlačítko Zavřít, malá okna mají krátké názvy a posouvání v seznamech WhatsAppu reaguje rychleji.</li>
+<li>Nové nastavení Čas mezi klepnutími (Nastavení dotyku, 150 až 500 ms, výchozí 250): kratší přečte jedno klepnutí dříve, delší pomůže, pokud klepete pomalu; pomalá dvojitá klepnutí se už neztrácejí.</li>
+<li>Nastavení se opět projeví okamžitě: hlasitost zvukové odezvy, zapnutí a vypnutí zvukové odezvy a vibrací, síla vibrací, řeč, ztmavení obrazovky a emoji se dříve projevily až po vypnutí a zapnutí čtečky obrazovky.</li>
+<li>Španělský braill: body 2-6 a 2-3-5 na začátku slova nyní píší úvodní znaménka ¿ a ¡ jako v TalkBacku; na konci slova zůstávají ? a !.</li>
+</ul>
+<h1>Novinky ve verzi 2.7</h1>
+<ul>
+<li>V nastavení s postranní nabídkou se při tažení dolů v dlouhém seznamu nyní nejprve posouvá seznam nahoru; postranní nabídka se otevře, až když je seznam na začátku.</li>
+<li>Nové rotory čtyřmi a pěti prsty: otáčejte celou rukou jako otočným knoflíkem. Ve výchozím stavu čtyři prsty přepínají na další nebo předchozí skladbu a pět prstů přetáčí médium vpřed nebo zpět. Přetáčení lze přiřadit i libovolnému gestu.</li>
+<li>Nastavení gest je nyní rozdělené do kategorií: otevřete kategorii a uvidíte jen její gesta. Gesta tam a zpět dvěma prsty, rotor dvěma a třemi prsty a gesta 3, 4 a 5 prsty mají každé vlastní vypínač, i pro jednotlivé aplikace. Nový rotor třemi prsty: jeden prst držte uprostřed a dva další jím otáčejte kolem. Oba rotory fungují jako otočný knoflík: otočte, vraťte a otočte znovu bez zvednutí prstů, rychlé švihnutí zůstane jedním krokem; rotor dvěma prsty ve výchozím stavu přepíná skupiny rotoru. Obnovení je dole na každé obrazovce gest.</li>
+<li>Nová gesta dvěma prsty: nahoru a dolů, dolů a nahoru, doleva a doprava, doprava a doleva jedním pohybem. Dvěma prsty nahoru a dolů se vrátíte zpět, ostatní lze přiřadit v základních gestech i gestech úprav textu. Pokročilé rozpoznávání gest je nyní v Androidu 13 a novějším ve výchozím stavu zapnuté.</li>
+<li>Nová položka „Akce AI“ v rychlé nabídce a rotoru: přejetím nahoru nebo dolů uslyšíte akce (popsat obrazovku, popsat zaměřenou položku, asistent, rozpoznat text) a dvojitým klepnutím spustíte tu, kterou jste slyšeli.</li>
+<li>Opraveno označování neoznačených tlačítek: nový štítek se použije hned bez restartu čtečky a stejnému tlačítku se už nepřidávají duplicitní štítky.</li>
+<li>Opraveno pozastavení řeči klepnutím dvěma prsty: klepněte znovu dvěma prsty a řeč pokračuje od slova, kde se zastavila, i při souvislém čtení.</li>
+<li>Pluginy mohou zobrazit textové pole pouze pro čtení: dejte textovému nebo číselnému poli ve formuláři okna nebo na obrazovce pluginu <code>readOnly = true</code> (turecky <code>saltOkunur</code>). Můžete ho číst po znacích, slovech nebo řádcích, označit a zkopírovat, ale neotevře se klávesnice a nelze ho změnit. Čtečka obrazovky ho ohlásí jako „Pouze pro čtení“.</li>
+<li>Nová událost pluginů <code>contentChanged</code> (turecky <code>icerikDegisti</code>): plugin se dozví, když se změní obsah obrazovky. Změny se slučují a doručují nejvýše čtyřikrát za sekundu spolu s počtem změn od posledního volání, takže plugin může měřit, jak rušná obrazovka je, aniž by zpomaloval čtečku obrazovky.</li>
+<li>Plugin, který na obrazovce hledá prvek (podle textu, popisu nebo ID), už nezdržuje čtečku obrazovky. V aplikaci WhatsApp mohlo takové hledání, zatímco druhá osoba psala, zablokovat čtečku obrazovky na více než půl sekundy.</li>
+</ul>
+<h1>Novinky ve verzi 2.6</h1>
+<ul>
+<li>Nyní si můžete vybrat zobrazení nastavení: Obecné &gt; Zobrazení nastavení. „Karty“ zobrazují sekce v kartách jako dosud. „Plochý seznam“ řadí všechny sekce včetně Obecné pod sebe do jednoho seznamu; klepnutím na sekci otevřete její nastavení.</li>
+<li>Dvojité klepnutí nyní otevírá některé položky, které dříve nešlo aktivovat, například příspěvky poslané v přímých zprávách na Instagramu. Když položka aktivaci nepřijme, už se místo ní neaktivuje okolní zpráva, ale na položku se provede skutečné klepnutí.</li>
+<li>Opraveno, že dvojité klepnutí na většině položek nic nedělalo po pozastavení a obnovení čtečky obrazovky.</li>
+<li>Průběžná hlášení stopek zaznívají včas. Při intervalu 5 minut se „10 minut“ ohlašovalo po sedmi a půl minutách.</li>
+<li>„Oznámit čas po odemknutí“ nyní funguje i při zapnutí obrazovky, nejen po odemknutí zámku.</li>
+<li>Nová položka rychlé nabídky „Předchozí / další skladba“: přejetím nahoru přejdete na další skladbu, dolů na předchozí. Na položce uslyšíte, co hraje.</li>
+<li>Nová položka rychlé nabídky „Rychlost médií“: přejetím nahoru nebo dolů měníte rychlost přehrávání po 0,25 v rozsahu 0,5 až 3. Funguje v přehrávačích, které to dovolí, například v aplikacích pro podcasty a audioknihy; v ostatních to položka oznámí.</li>
+<li>Nastavení „Abeceda foneticky“ má nyní tři volby: „Jen název písmene“, „Jen fonetické slovo“ a novou „Písmeno a fonetické slovo“, která přečte nejprve písmeno a pak jeho fonetické slovo. Vaše dosavadní nastavení zůstává.</li>
+<li>Při pohybu prstem po klávesnici se interpunkce a symboly nyní čtou v jazyce čtečky obrazovky. Dříve se většina četla vlastním anglickým názvem klávesnice, například „period“.</li>
+</ul>
+<h1>Novinky ve verzi 2.5</h1>
+<ul>
+<li>Nové nastavení „Seskupit navigaci rotorem“ (Zaměření a ovládání &gt; Upravit nabídky). Když je zapnuté, přejetím třemi prsty doleva nebo doprava přepínáte mezi skupinami Položky rychlého menu, Ovládání čtení a Všechny položky a přejetím třemi prsty nahoru nebo dolů procházíte položky vybrané skupiny. Rotor také zobrazuje položky vybrané skupiny. Když je nastavení vypnuté, gesta fungují jako dřív.</li>
+<li>Pokud se po aktualizaci změnil seznam změn, novinky se nyní zobrazí jako oznámení; klepnutím na oznámení seznam změn otevřete.</li>
+<li>Můžete si vytvářet vlastní skupiny rotoru (Zaměření a ovládání &gt; Upravit nabídky &gt; Skupiny rotoru). Pomocí „Vytvořit novou skupinu“ skupinu pojmenujte, pak do ní přidejte požadované ovládání čtení a položky rychlého menu a seřaďte je. Každou skupinu, včetně Položky rychlého menu, Ovládání čtení a Všechny položky, lze vypnout nebo přesunout; přejetí třemi prsty doleva nebo doprava přepíná jen mezi zapnutými skupinami. Vlastní skupiny lze přejmenovat a smazat. Nastavení „Položky rotoru“ se nyní jmenuje „Všechny položky“.</li>
+<li>Aplikace se nyní jmenuje Non Visual Mobile Access (NVMA). V nastavení přístupnosti, ve zkratce a ve zprávách o zapnutí a vypnutí se zobrazuje jako NVMA.</li>
+<li>Pluginy teď mohou otevírat vlastní obrazovky s tlačítky, zaškrtávacími poli, textovými poli a seznamy. Plugin může uvést oprávnění, která potřebuje, a ta se udělí při jeho instalaci. Přibyl také nový ukázkový plugin Dialer.</li>
+<li>Globální kontextová nabídka má novou položku Pluginy. Zobrazí povolené pluginy: vyberte jeden a otevře se, a pokud má více skriptů, vyberte ten, který chcete spustit.</li>
+<li>Režim podrobného zaměření lze nyní zapnout nebo vypnout gestem: přiřaďte akci „Zapnout nebo vypnout režim podrobného zaměření“ gestu nebo zkratce tlačítka hlasitosti.</li>
+</ul>
+<h1>Novinky ve verzi 2.3</h1>
+<ul>
+<li>Pluginy teď mohou nastavovat časovače a posílat oznámení. Plugin může spustit svůj skript v určený čas, každý den nebo v pravidelných intervalech, oznámení přečíst nahlas a zobrazit. Klepnutí na oznámení nebo na některé z jeho tlačítek spustí skript pluginu. Časovače zmeškané, když byl telefon nebo čtečka obrazovky vypnutá, se oznámí dodatečně. Když je plugin odstraněn, zakázán nebo aktualizován, řídí se jeho časovače stejně. Podrobnosti a ukázkový plugin Připomínka najdete v příručce k psaní pluginů.</li>
+<li>Pluginy teď mohou vytvářet objekty přímo z tříd Javy, stejně jako v AndroLua, např. <code>File(folder, "name")</code>. Tento zápis, běžný v pluginech psaných umělou inteligencí, dříve selhával s chybou „attempt to call userdata“. Příručka k psaní pluginů teď obsahuje příklady, jak třídy Javy používat.</li>
+<li>Opraveno otevírání položek v Telegramu a některých dalších aplikacích, když byla z akcí vybrána možnost „Aktivovat“ a dvakrát klepnuto. Okno s názvem akce a animace gesta už nepohlcují doteky a klepnutí se na některých telefonech Samsung už tiše neztrácí.</li>
+<li>Při zapnuté volbě „Přepnout na akce automaticky“ se nyní přepíná i při procházení dotykem: dotkněte se položky, která má akce, a ovládací prvek čtení přejde na její akce. Navigace po nadpisech, odkazech a ovládacích prvcích se nikdy nepřepíná.</li>
+<li>Seznam akcí se nyní obnovuje při každém přejetí nahoru nebo dolů, takže pokud aplikace změní své akce, zatímco fokus zůstane na stejné položce, uslyšíte aktuální seznam. Pokud mezitím vybraná akce zmizela, místo ní se nespustí žádná jiná akce; uslyšíte „Tato akce již není k dispozici“.</li>
+<li>Když se tlačítkem Zpět vrátíte na předchozí obrazovku, fokus se nyní vrátí tam, kde jste byli; dříve někdy skončil na tlačítku Zpět v navigační liště.</li>
+</ul>
+<h1>Novinky ve verzi 2.2</h1>
+<ul>
+<li>Přibyl obchod s pluginy: Nástroje &gt; Pluginy &gt; Obchod s pluginy. Podobně jako obchod NVDA má karty Nainstalované, K aktualizaci, Dostupné a Nekompatibilní a vyhledávání. U každého pluginu se přečte název, verze, autor a stav; k akcím jako Instalovat, Aktualizovat, Odebrat, Zakázat, Podrobnosti a Zdrojový kód se dostanete přejetím prstem nahoru nebo dolů.</li>
+<li>Při prvním vstupu do obchodu se vysvětlí rizika pluginů; dokud nepřijmete odpovědnost, obchod se neotevře.</li>
+<li>NVMA jednou denně kontroluje aktualizace pluginů a upozorní vás tichým oznámením. Pokud chcete, mohou se pluginy nainstalované z obchodu aktualizovat i samy (ve výchozím stavu vypnuto).</li>
+<li>U každého staženého pluginu se kontroluje otisk; soubor, který nesouhlasí, se nenainstaluje. Pokud se aktualizace přeruší, zůstane stará verze beze změny.</li>
+<li>Autoři pluginů mohou své pluginy zveřejnit na GitHubu a přidat je do obchodu pomocí formuláře; autoři, kteří publikují poprvé, jsou schváleni, další verze se do obchodu dostanou samy. Podrobnosti najdete v části „Zveřejnění pluginu v obchodě“ v průvodci psaním pluginů.</li>
+</ul>
+<h1>Novinky ve verzi 2.1</h1>
+<ul>
+<li>Pluginy lze nyní přeložit do libovolného jazyka. Balíček pluginu obsahuje složku „languages“ s jedním překladovým souborem pro každý jazyk (například de.json): vlevo je původní věta, vpravo její překlad. Plugin můžete přeložit a sdílet i bez znalosti programování. Plugin standardně používá jazyk čtečky obrazovky; pomocí položky „Jazyk doplňku“ v Nastavení pluginu můžete zvolit jazyk pro každý plugin zvlášť. Název, popis, skripty a nastavení pluginu se v tomto jazyce zobrazují také na obrazovce Pluginy, při přiřazování gest a v globální kontextové nabídce. (Nástroje &gt; Pluginy)</li>
+<li>Ukázkové pluginy (Počasí, Be My Eyes, Pomocník čtení, Automatizace, Ukázka gesta) se dodávají s tureckým a anglickým překladem a lze je použít jako šablonu pro přidání nového jazyka. Vaše přiřazená gesta a uložená nastavení fungují i po aktualizaci.</li>
+<li>Po klepnutí na soubor pluginu .dgp ve správci souborů, ve Stažených souborech nebo v Telegramu se nyní otevře NVMA a nabídne instalaci pluginu. V okně instalace se při aktualizacích zobrazí také stará a nová verze a seznam jazyků obsažených v pluginu.</li>
+<li>Na obrazovku Pluginy byla přidána položka „Zabalit ze složky“: vyberte složku obsahující manifest.json a main.lua, NVMA ji zkontroluje, vytvoří balíček .dgp a na přání jej ihned nainstaluje. Plugin tak můžete připravit nebo přidat překlad přímo v telefonu bez práce se soubory zip.</li>
+<li>Na některých telefonech (Xiaomi, Oppo, OnePlus, Vivo, Huawei, Honor a další) nefungovala tlačítka Zpět, Domů a Nedávné aplikace při výběru přejetím a přímém dotyku; to je opraveno. Opraveno bylo také přejetí od okraje, které na některých telefonech začínalo na špatném místě.</li>
+<li>Do průvodce psaním pluginů byla přidána část „Překlad pluginu“.</li>
+</ul>
+<h1>Novinky ve verzi 2.0</h1>
+<ul>
+<li>Byla přidána podpora pluginů. Pluginy jsou malé programy Lua, které přidávají do čtečky obrazovky nové funkce, například odesílání obrazovky Be My Eyes, čtení počasí nebo čtení zkratek v plném rozsahu. Nainstalujte plugin (soubor .dgp) a přiřaďte jeho skripty gestu, tlačítku hlasitosti nebo globální kontextové nabídce. Pomocí „Uložit průvodce psaním pluginu“ můžete průvodce uložit a předat jej asistentovi AI, aby si napsal svůj vlastní plugin. (Nástroje &gt; Pluginy)</li>
+<li>Čtení emodži bylo opraveno. Změna nastavení emotikonů se nyní projeví okamžitě, bez restartování čtečky obrazovky. Emoji nyní čtou také hlasové nástroje, které hlásí svůj jazyk v jiné formě, jako je Multi 0 , 1 a RHVoice. (Číst emodži)</li>
+<li>Po restartování telefonu se nyní na zamykací obrazovce spustí čtečka obrazovky, než zadáte heslo. Dříve se na některých telefonech spouštělo až po odemčení telefonu.</li>
+</ul>
+<h1>Novinky ve verzi 1.9</h1>
+<ul>
+<li>Byla přidána makra (automatické kliknutí): zaznamenejte tlačítka, na která jednou klepnete nebo dlouze stisknete, a poté je zopakujte gestem. Přejděte na Zaměření a ovládání &gt; Spravovat gesta &gt; Makra a vyberte „Zaznamenejte nové makro“. Můžete začít nahrávat jako výchozí (makro se spustí v kterékoli otevřené aplikaci) nebo otevřít aplikaci a spustit; čtečka pak sleduje vaše klepnutí. K dokončení použijte oznámení, globální kontextovou nabídku nebo akci „Spusťte nebo dokončete záznam makra“. Přiřaďte makro gestu v základních gestech nebo gestech specifických pro aplikaci výběrem „Makro“. Makro můžete vytvořit také zadáním textů tlačítek.</li>
+<li>Rotor nyní funguje také v režimu úpravy textu. Když vstoupíte do režimu úprav, ovládací prvek čtení se změní na znak, jedním prstem nahoru a dolů sledujte vybraný ovládací prvek čtení a otáčením rotoru se přepne na jiný ovládací prvek. Chcete-li získat nové chování nahoru a dolů, možná budete muset jednou použít „Obnovit gesta do továrního nastavení“ na obrazovce Zaměření a ovládání &gt; Spravovat gesta &gt; Gesta pro úpravu textu.</li>
+<li>Byl přidán podrobný režim ostření: zapněte jej v Zaměření a ovládání &gt; Nastavení zaměření &gt; Režim podrobného zaměření. Když je zapnutá, každý text v řádku dostane svůj vlastní fokus (například jméno, číslo a datum v protokolu hovorů) a dojde také k textu, který aplikace skryje před čtečkami obrazovky. Dvojité klepnutí stále otevře řádek.</li>
+<li>K ovládání rotoru a čtení bylo přidáno „Historie schránky“. Přejetím nahoru a dolů můžete procházet historií schránky. V textovém poli dvojitým klepnutím vložíte položku na kurzor, aniž byste smazali existující text; jinde zkopíruje záznam. Okno historie schránky nyní také říká, kolik záznamů obsahuje.</li>
+<li>Ovládací prvek čtení schránky se nyní nazývá „Zkopírujte a připojte“. „Zkopírujte poslední řeč“ a „Přidat naposledy vyslovené slovo do schránky“ byly přidány k Globální kontextová nabídka; tyto a „Pasta“ lze také přiřadit gestům a tlačítkům hlasitosti.</li>
+<li>Nastavení schránky byly přidány pod Nástroje: vyberte, kolik záznamů historie schránky uchovává (50 až 1000) a zda Kopírovat a Přidat také zahrnují upozornění a vyskakovací okna. Ve výchozím nastavení se zkopíruje pouze text přečtený z fokusu, takže oznámení, které dorazí, když jste na textu, se nezkopíruje.</li>
+<li>„Obnovit gesta do továrního nastavení“ bylo přidáno do horní části obrazovek Zaměření a ovládání &gt; Spravovat gesta &gt; Upravit základní gesta, Gesta pro úpravu textu a Gesta pro aplikace. Po potvrzení se každé gesto vrátí ke své původní akci; na obrazovkách gest specifických pro aplikaci jsou přiřazení odstraněna.</li>
+<li>„Zaměřit první tlačítko v dialozích“ bylo přidáno k Zaměření a ovládání &gt; Nastavení zaměření. Když je zapnuto a otevře se upozornění nebo dialogové okno, fokus přejde přímo na jeho první tlačítko (OK, Povolit, Smazat...) namísto jeho názvu nebo zprávy. Přejetím zpět si zprávu poslechnete.</li>
+<li>Překlad aplikace byl dokončen: texty, které v některých jazycích chyběly, byly přidány do všech jazyků.</li>
+</ul>
+<h1>Novinky ve verzi 1.7</h1>
+<ul>
+<li>Do obecných nastavení přibylo „Set up permissions“: ukazuje oprávnění, která aplikace používá, k čemu slouží a zda jsou udělena; dvojitým klepnutím otevřete obrazovku, kde je udělíte. Pokud nejde zapnout přístup k oznámením, vysvětlí také, co dělat.</li>
+</ul>
+<h1>Novinky ve verzi 1.6</h1>
+<ul>
+<li>Přiřazení dvojitého a trojitého stisku u zkratek tlačítek hlasitosti nefungovala; opraveno. Opraveno je i to, že se rychlý trojitý stisk počítal jako dvojitý, a nastavení prodlevy mezi stisky se nyní uplatňuje.</li>
+<li>Opraveno nefungující přejíždění doleva, doprava, nahoru a dolů, když byl jazyk telefonu nastaven na ázerbájdžánštinu.</li>
+<li>Opravena chyba v rotoru, kdy se po návratu o jednu položku z „Výchozí“ a zpět na „Výchozí“ dál upravovala předchozí položka.</li>
+<li>Do rychlé nabídky (za „Hlasitost médií“) a do rotoru přibylo „Media seek“: přejetím nahoru se přehrávané médium posune o 10 sekund vpřed, přejetím dolů o 10 sekund zpět. Skladba se nemění. Vyžaduje přístup k oznámením.</li>
+<li>Přibylo zobrazení „Detailed text“. Rozdělí text s fokusem na odstavce, věty, slova nebo znaky a zobrazí je pod sebou. Dvojitým klepnutím na část ji uslyšíte hláskovanou; při změně režimu zůstane vaše místo zachováno a vybrané části lze zkopírovat. Najdete ho v „Globální kontextová nabídka“ pod „Historie schránky“ a v „Místní kontextová nabídka“; lze ho také přiřadit gestu v nastavení gest.</li>
+<li>Procházení webových stránek po nadpisech, odkazech a podobných prvcích je rychlejší. Na stránkách, které načítají obsah při posouvání, už přejetí nepřijde nazmar: stránka se sama posune a hledání dalšího prvku pokračuje.</li>
+<li>Při vysoké rychlosti řeči se dlouhé texty začnou číst dříve.</li>
+<li>Do rotoru přibyly webové prvky vybrané v nastavení „Webové prvky v navigačním cyklu“, například tlačítka a textová pole.</li>
+<li>Ovládání čtení „Ovládací prvky“ se nyní jmenuje „Pole formuláře“: přechází mezi textovými poli, zaškrtávacími políčky, rozbalovacími seznamy a tlačítky. Na webových stránkách použijte jen pro tlačítka „Tlačítko“.</li>
+<li>Opravena tlačítka, která v některých aplikacích, například v Zoomu, nereagovala na dvojité klepnutí (třeba tlačítko ztlumení v Zoomu).</li>
+<li>Informace ze stavového řádku nyní říkají stav nabíjení, typ sítě 2G/3G/4G/5G a připojené zvukové zařízení Bluetooth.</li>
+</ul>
+<h1>Novinky ve verzi 1.5</h1>
+<ul>
+<li>Nyní lze upravovat gesta specifická pro aplikace.</li>
+<li>Přidány profily nastavení řeči specifické pro aplikace. Později budou rozšířeny i na další nastavení.</li>
+<li>Automatický režim úprav je nyní ve výchozím stavu vypnutý.</li>
+<li>Možnosti úprav textu v ovládání čtení se nyní zobrazují jen v textových polích.</li>
+<li>Ke gestům úprav textu lze nyní přiřadit překlad textu, živý překlad, prohození jazyků překladu a zavření klávesnice.</li>
+<li>Opravena chyba, kvůli které se ovládání čtení samo přepínalo na vlastní akce při procházení pomocí ovládání čtení, jako jsou nadpisy, odkazy a tlačítka. Automatické přepnutí na vlastní akce nyní nastává jen při přejetí doleva nebo doprava mezi položkami.</li>
+<li>Do ovládání čtení a rotoru přibyla možnost „Výchozí“: přejetím nahoru přejdete na předchozí položku, dolů na další.</li>
+<li>Po zapnutí obrazovky lze nyní po čase oznámit i počet čekajících oznámení. Zapíná se v nastavení oznámení.</li>
+<li>Při označování textu se nyní čte jen nově označená nebo odznačená část.</li>
+<li>Opravena akce „Kopírovat“ v chatu s popisem obrázku.</li>
+<li>Opraveno zpožďování hodinových oznámení. Do nastavení mluvících hodin přibyla možnost „Přesné načasování“.</li>
+<li>Vylepšení výkonu.</li>
+</ul>
+<h1>Novinky ve verzi 1.4</h1>
+<ul>
+<li>Přechod mezi položkami je rychlejší, zejména v seznamech.</li>
+<li>Gesta dvěma prsty pro úpravu textu (kopírovat, vyjmout, vložit, vybrat vše) opět fungují.</li>
+<li>Dvě nové možnosti v nastavení Nastavení zaměření: „Rychlé zjištění konce seznamu“ a „Rychlá kontrola fokusu“. Ještě více zrychlují pohyb v seznamech. Vypněte je, pokud se seznamy posouvají ve špatnou chvíli nebo se přeskakují položky.</li>
+<li>Při použití slovníků řeči je čtení plynulejší.</li>
+</ul>
+<h1>Novinky ve verzi 1.3</h1>
+<ul>
+<li>Byla opravena selhání, ke kterým docházelo na některých telefonech.</li>
+<li>Byla přidána gesta více prsty pro klepnutí 3, 4 a 5krát a pro klepnutí a podržení.</li>
+<li>Aplikace Outlook se nyní čte správně.</li>
+<li>Akce lze nyní přiřadit více gestům.</li>
+</ul>
+<h1>Novinky ve verzi 1.2</h1>
+<ul>
+<li>Diktování lze nyní zastavit i při použití služby Google pro převod řeči na text.</li>
+<li>Byly opraveny akce pro přechod na začátek a konec obrazovky. Na posuvnících je tyto akce nyní nastaví na nejnižší a nejvyšší hodnotu.</li>
+<li>Byl opraven problém, kdy se některé položky nezobrazovaly v rotoru.</li>
+<li>Byl opraven problém, který bránil otevření nabídky nastavení braillské klávesnice.</li>
+<li>Braillskou klávesnici lze nyní zapnout automaticky.</li>
+<li>Do rychlé nabídky bylo přidáno zapnutí a vypnutí živého překladu.</li>
+<li>Do rychlé nabídky byla přidána hlasitost zvukové odezvy, kterou lze nyní nastavovat po 5 %.</li>
+</ul>
+<h1>Novinky ve verzi 1.1</h1>
+<ul>
+<li>V této verzi byl zcela opuštěn framework TalkBack a jeho SDK.</li>
+<li>Byl zlepšen výkon a stabilita.</li>
+<li>Díky modelům Gemma 4 byl na podporovaných zařízeních přidán offline popis obrázků a chat s AI. Fungují bez připojení k internetu.</li>
+<li>Systém popisů byl vylepšen.</li>
+<li>Nově je k dispozici nastavení ekvalizéru TTS.</li>
+<li>Byly přidány nové zkratky pro úpravu textu. Podrobnosti najdete v části Zaměření a ovládání &gt; Spravovat gesta &gt; Gesta pro úpravu textu.</li>
+<li>Byla přidána funkce živého vysílání pro aplikace jako TikTok, YouTube a QQ Chat.</li>
+<li>Diktování a OCR získaly několik vylepšení.</li>
+</ul>
+<h2>Odebrané nebo vypnuté funkce</h2>
+<ul>
+<li>Čtení titulků pomocí OCR bylo dočasně vypnuto, protože nebylo stabilní.</li>
+<li>Přijímání hovorů gestem bylo kvůli některým konfliktům vypnuto. Prozatím lze hovory přijmout dvojitým klepnutím dvěma prsty.</li>
+</ul>
+</body>
+</html>

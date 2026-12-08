@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_action_move_up">上に移動</string>
+    <string name="menu_action_move_down">下に移動</string>
+    <string name="menu_item_moved_up">%1$s が上に移動しました。位置 %2$d / %3$d</string>
+    <string name="menu_item_moved_down">%1$s が下に移動しました。位置 %2$d / %3$d</string>
+    <string name="menu_item_position">%1$s、位置 %2$d / %3$d</string>
+    <string name="title_pref_rotor_items">すべての項目</string>
+    <string name="summary_pref_rotor_items">ローターが循環するアイテムを選択して注文します。読み取りコントロールやクイック メニューまでのすべてが含まれています。「ローターのナビゲーションをグループ化」がオンのとき、このリストは「すべての項目」グループになります。オフのときは、ローターは常にこのリストを使います。</string>
+    <string name="summary_reorder_reading_controls">項目をオンまたはオフにし、行の上に移動/下に移動を使用して順序を変更します。</string>
+    <string name="summary_reorder_rotor">項目をオンまたはオフにし、行の上に移動/下に移動を使用して順序を変更します。読書コントロールまたはクイック メニューに追加されたものはすべて、単独でここに表示されます。</string>
+    <string name="shortcut_rotor_next">次のローターアイテム</string>
+    <string name="shortcut_rotor_previous">前のローター項目</string>
+    <string name="menu_action_toggle">表示または非表示</string>
+    <string name="menu_item_shown">%1$s を表示</string>
+    <string name="menu_item_hidden">%1$s を非表示にしました</string>
+</resources>

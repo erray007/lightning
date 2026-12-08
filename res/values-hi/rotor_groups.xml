@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="title_pref_rotor_grouping">रोटर नेविगेशन को समूहित करें</string>
+<string name="summary_pref_rotor_grouping">तीन उँगलियों से बाएँ या दाएँ स्वाइप करके चालू रोटर समूहों के बीच स्विच करें। तीन उँगलियों से ऊपर या नीचे स्वाइप करना और रोटर चुने गए समूह के आइटम के बीच ले जाते हैं</string>
+<string name="rotor_group_quick_menu">शीघ्र मेन्यू आइटम</string>
+<string name="rotor_group_reading_controls">पठन नियंत्रण</string>
+<string name="rotor_group_all">सभी आइटम</string>
+<string name="whats_new_channel">नया क्या है</string>
+<string name="title_pref_rotor_groups">रोटर समूह</string>
+<string name="summary_pref_rotor_groups">अपने समूह बनाएँ और उनके आइटम चुनें, समूहों को चालू या बंद करें और उनका क्रम बदलें</string>
+<string name="summary_reorder_rotor_groups">तीन उँगलियों से बाएँ या दाएँ स्वाइप करने पर यहाँ चालू समूहों के बीच इसी क्रम में जाया जाता है। क्रम बदलने के लिए किसी पंक्ति पर \"बढ़ाना\" / \"नीचे की ओर\" और समूह में क्या रहे यह चुनने के लिए \"आइटम संपादित करें\" का उपयोग करें। पंक्ति को देर तक दबाने पर भी यही विकल्प मिलते हैं।</string>
+<string name="summary_reorder_rotor_group_items">इस समूह में शामिल होने वाले आइटम पर सही का निशान लगाएँ, और उनका क्रम बदलने के लिए किसी पंक्ति पर \"बढ़ाना\" / \"नीचे की ओर\" का उपयोग करें। यहाँ किसी आइटम पर निशान लगाने से दूसरे मेन्यू या समूह नहीं बदलते।</string>
+<string name="rotor_group_create">नया समूह बनाएँ</string>
+<string name="rotor_group_name_hint">समूह का नाम</string>
+<string name="rotor_group_default_name">समूह %1$d</string>
+<string name="rotor_group_edit_items">आइटम संपादित करें</string>
+<string name="rotor_group_rename">समूह का नाम बदलें</string>
+<string name="rotor_group_delete">समूह हटाएँ</string>
+<string name="rotor_group_delete_confirm">“%1$s” समूह हटाएँ? इसके आइटम दूसरे मेन्यू और समूहों में बने रहेंगे।</string>
+<string name="rotor_group_deleted">%1$s हटाया गया</string>
+<string name="rotor_group_last_enabled">कम से कम एक समूह चालू रहना चाहिए</string>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- General -> Set up permissions screen (IzinlerFragment). -->
+<resources>
+<string name="izinler_baslik">Skonfiguruj uprawnienia</string>
+<string name="izinler_ozet">Zobacz, jakich uprawnień używa aplikacja, do czego służy każde z nich, i nadaj je</string>
+<string name="izin_verildi">przyznane</string>
+<string name="izin_verilmedi">nieprzyznane</string>
+<string name="izin_bildirim_erisimi">Dostęp do powiadomień</string>
+<string name="izin_bildirim_erisimi_amac">Aby podawać liczbę oczekujących powiadomień po włączeniu ekranu oraz przewijać odtwarzane multimedia za pomocą „Przewijanie multimediów” w szybkim menu.</string>
+<string name="izin_mikrofon">Mikrofon</string>
+<string name="izin_mikrofon_amac">Do dyktowania i rozmowy z asystentem.</string>
+<string name="izin_telefon">Telefon</string>
+<string name="izin_telefon_amac">Aby odbierać i kończyć połączenia gestem, poprawnie działać podczas połączeń oraz podawać typ sieci komórkowej (4G, 5G) w informacjach z paska stanu.</string>
+<string name="izin_bildirim_gosterme">Wyświetlanie powiadomień</string>
+<string name="izin_bildirim_gosterme_amac">Aby wyświetlać powiadomienie wznawiające czytnik ekranu po wstrzymaniu.</string>
+<string name="izin_rahatsiz_etmeyin">Dostęp do trybu Nie przeszkadzać</string>
+<string name="izin_rahatsiz_etmeyin_amac">Aby zmieniać tryb dzwonka (cichy, wibracje) z szybkiego menu.</string>
+<string name="izin_kesin_alarm">Alarmy i przypomnienia</string>
+<string name="izin_kesin_alarm_amac">Aby mówiący zegar ogłaszał godzinę dokładnie na czas (dokładne planowanie).</string>
+<string name="izin_sistem_ayarlari">Modyfikowanie ustawień systemu</string>
+<string name="izin_sistem_ayarlari_amac">Aby przy włączonej kurtynie ekranu zmniejszać też jasność ekranu. Kurtyna działa i bez tego.</string>
+<string name="izin_pil">Wyłącz z optymalizacji baterii</string>
+<string name="izin_pil_amac">Aby telefon nie zamykał czytnika ekranu w tle. Zalecane.</string>
+<string name="izin_guvenli_ayarlar">Ustawienia zabezpieczone (tylko z komputera)</string>
+<string name="izin_guvenli_ayarlar_amac">Aby bezpośrednio zmieniać niektóre systemowe ustawienia ułatwień dostępu. Można je przyznać tylko z komputera poleceniem adb; kliknij dwukrotnie, aby skopiować polecenie. Aplikacja działa i bez tego.</string>
+<string name="izin_guvenli_ayarlar_kopyalandi">Polecenie adb skopiowane do schowka</string>
+<string name="izin_uygulama_bilgisinden">To uprawnienie zostało wcześniej odrzucone. Możesz je przyznać w sekcji Uprawnienia na ekranie informacji o aplikacji.</string>
+<string name="izin_bildirim_erisimi_kisitli">Jeśli przełącznik jest szary i nie daje się włączyć: otwórz Informacje o aplikacji, kliknij menu w prawym górnym rogu, wybierz „Zezwól na ustawienia z ograniczonym dostępem” i spróbuj ponownie.</string>
+</resources>

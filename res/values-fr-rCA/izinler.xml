@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- General -> Set up permissions screen (IzinlerFragment). -->
+<resources>
+<string name="izinler_baslik">Configurer les autorisations</string>
+<string name="izinler_ozet">Voir les autorisations utilisées par l\'application, leur rôle, et les accorder</string>
+<string name="izin_verildi">accordée</string>
+<string name="izin_verilmedi">non accordée</string>
+<string name="izin_bildirim_erisimi">Accès aux notifications</string>
+<string name="izin_bildirim_erisimi_amac">Pour annoncer le nombre de notifications en attente à l\'allumage de l\'écran, et pour se déplacer dans le média en cours de lecture avec « Avance et retour média » dans le menu rapide.</string>
+<string name="izin_mikrofon">Micro</string>
+<string name="izin_mikrofon_amac">Pour la dictée et pour parler à l\'assistant.</string>
+<string name="izin_telefon">Téléphone</string>
+<string name="izin_telefon_amac">Pour répondre aux appels et y mettre fin par un geste, se comporter correctement pendant les appels, et annoncer le type de réseau mobile (4G, 5G) dans les informations de la barre d\'état.</string>
+<string name="izin_bildirim_gosterme">Afficher les notifications</string>
+<string name="izin_bildirim_gosterme_amac">Pour afficher la notification qui relance le lecteur d\'écran après une pause.</string>
+<string name="izin_rahatsiz_etmeyin">Accès à Ne pas déranger</string>
+<string name="izin_rahatsiz_etmeyin_amac">Pour changer le mode de sonnerie (silencieux, vibreur) depuis le menu rapide.</string>
+<string name="izin_kesin_alarm">Alarmes et rappels</string>
+<string name="izin_kesin_alarm_amac">Pour que l\'horloge parlante annonce l\'heure pile à temps (planification exacte).</string>
+<string name="izin_sistem_ayarlari">Modifier les paramètres système</string>
+<string name="izin_sistem_ayarlari_amac">Pour baisser aussi la luminosité quand le rideau d\'écran est activé. Le rideau fonctionne sans.</string>
+<string name="izin_pil">Exclure de l\'optimisation de la batterie</string>
+<string name="izin_pil_amac">Pour que le téléphone ne ferme pas le lecteur d\'écran en arrière-plan. Recommandé.</string>
+<string name="izin_guvenli_ayarlar">Paramètres sécurisés (depuis un ordinateur uniquement)</string>
+<string name="izin_guvenli_ayarlar_amac">Pour modifier directement certains paramètres d\'accessibilité du système. Ne peut être accordée que depuis un ordinateur avec une commande adb ; appuyez deux fois pour copier la commande. L\'application fonctionne sans.</string>
+<string name="izin_guvenli_ayarlar_kopyalandi">Commande adb copiée dans le presse-papiers</string>
+<string name="izin_uygulama_bilgisinden">Cette autorisation a déjà été refusée. Vous pouvez l\'accorder dans la section Autorisations de l\'écran d\'infos de l\'application.</string>
+<string name="izin_bildirim_erisimi_kisitli">Si l\'interrupteur est grisé et ne s\'active pas : ouvrez les infos de l\'application, appuyez sur le menu en haut à droite, choisissez « Autoriser les paramètres restreints », puis réessayez.</string>
+</resources>

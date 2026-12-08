@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_pref_native_role_announce">ประกาศบทบาทขององค์ประกอบที่ไม่ใช่เว็บ</string>
+    <string name="summary_pref_native_role_announce">เลือกบทบาทขององค์ประกอบที่จะประกาศเมื่อโฟกัสภายนอกหน้าเว็บ</string>
+    <string name="role_name_checkbox">ช่องทำเครื่องหมาย</string>
+    <string name="role_name_dropdown">รายการแบบเลื่อนลง</string>
+    <string name="role_name_edit_field">ช่องข้อความ</string>
+    <string name="role_name_switch">สวิตช์</string>
+    <string name="role_name_slider">สไลเดอร์</string>
+    <string name="role_name_table_row_column">แถวและคอลัมน์ของตาราง</string>
+</resources>

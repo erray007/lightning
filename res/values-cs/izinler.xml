@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- General -> Set up permissions screen (IzinlerFragment). -->
+<resources>
+<string name="izinler_baslik">Nastavit oprávnění</string>
+<string name="izinler_ozet">Zobrazte oprávnění, která aplikace používá, k čemu slouží, a udělte je</string>
+<string name="izin_verildi">uděleno</string>
+<string name="izin_verilmedi">neuděleno</string>
+<string name="izin_bildirim_erisimi">Přístup k oznámením</string>
+<string name="izin_bildirim_erisimi_amac">K oznámení počtu čekajících oznámení po zapnutí obrazovky a k posunu v přehrávaných médiích pomocí položky „Posun v médiích“ v rychlé nabídce.</string>
+<string name="izin_mikrofon">Mikrofon</string>
+<string name="izin_mikrofon_amac">Pro diktování a mluvení s asistentem.</string>
+<string name="izin_telefon">Telefon</string>
+<string name="izin_telefon_amac">K přijímání a ukončování hovorů gestem, ke správnému chování během hovorů a k oznámení typu mobilní sítě (4G, 5G) v informacích stavového řádku.</string>
+<string name="izin_bildirim_gosterme">Zobrazovat oznámení</string>
+<string name="izin_bildirim_gosterme_amac">K zobrazení oznámení, které obnoví čtečku obrazovky po jejím pozastavení.</string>
+<string name="izin_rahatsiz_etmeyin">Přístup k režimu Nerušit</string>
+<string name="izin_rahatsiz_etmeyin_amac">Ke změně režimu vyzvánění (tichý, vibrace) z rychlé nabídky.</string>
+<string name="izin_kesin_alarm">Budíky a připomenutí</string>
+<string name="izin_kesin_alarm_amac">Aby mluvící hodiny oznamovaly čas přesně včas (přesné plánování).</string>
+<string name="izin_sistem_ayarlari">Úprava nastavení systému</string>
+<string name="izin_sistem_ayarlari_amac">Ke ztlumení jasu obrazovky při zapnuté clonce obrazovky. Clona funguje i bez toho.</string>
+<string name="izin_pil">Vyloučit z optimalizace baterie</string>
+<string name="izin_pil_amac">Aby telefon neukončoval čtečku obrazovky na pozadí. Doporučeno.</string>
+<string name="izin_guvenli_ayarlar">Zabezpečená nastavení (pouze z počítače)</string>
+<string name="izin_guvenli_ayarlar_amac">K přímé změně některých systémových nastavení přístupnosti. Lze udělit pouze z počítače příkazem adb; dvojitým klepnutím příkaz zkopírujete. Aplikace funguje i bez toho.</string>
+<string name="izin_guvenli_ayarlar_kopyalandi">Příkaz adb zkopírován do schránky</string>
+<string name="izin_uygulama_bilgisinden">Toto oprávnění bylo dříve zamítnuto. Můžete ho udělit v sekci Oprávnění na obrazovce informací o aplikaci.</string>
+<string name="izin_bildirim_erisimi_kisitli">Pokud je přepínač šedý a nejde zapnout: otevřete Informace o aplikaci, klepněte na nabídku vpravo nahoře, zvolte „Povolit omezená nastavení“ a zkuste to znovu.</string>
+</resources>

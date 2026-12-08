@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- General -> Set up permissions screen (IzinlerFragment). -->
+<resources>
+<string name="izinler_baslik">Configurar permisos</string>
+<string name="izinler_ozet">Consulta los permisos que usa la app, para qué sirve cada uno, y concédelos</string>
+<string name="izin_verildi">concedido</string>
+<string name="izin_verilmedi">no concedido</string>
+<string name="izin_bildirim_erisimi">Acceso a notificaciones</string>
+<string name="izin_bildirim_erisimi_amac">Para decir cuántas notificaciones esperan al encender la pantalla y para moverte por el contenido multimedia en reproducción con «Avance y retroceso multimedia» del menú rápido.</string>
+<string name="izin_mikrofon">Micrófono</string>
+<string name="izin_mikrofon_amac">Para el dictado y para hablar con el asistente.</string>
+<string name="izin_telefon">Teléfono</string>
+<string name="izin_telefon_amac">Para contestar y colgar llamadas con un gesto, comportarse correctamente durante las llamadas y decir el tipo de red móvil (4G, 5G) en la información de la barra de estado.</string>
+<string name="izin_bildirim_gosterme">Mostrar notificaciones</string>
+<string name="izin_bildirim_gosterme_amac">Para mostrar la notificación que reanuda el lector de pantalla después de pausarlo.</string>
+<string name="izin_rahatsiz_etmeyin">Acceso a No molestar</string>
+<string name="izin_rahatsiz_etmeyin_amac">Para cambiar el modo de timbre (silencio, vibración) desde el menú rápido.</string>
+<string name="izin_kesin_alarm">Alarmas y recordatorios</string>
+<string name="izin_kesin_alarm_amac">Para que el reloj parlante anuncie la hora en punto (programación exacta).</string>
+<string name="izin_sistem_ayarlari">Modificar ajustes del sistema</string>
+<string name="izin_sistem_ayarlari_amac">Para bajar también el brillo de la pantalla cuando la cortina de pantalla está activada. La cortina funciona sin él.</string>
+<string name="izin_pil">Excluir de la optimización de batería</string>
+<string name="izin_pil_amac">Para que el teléfono no cierre el lector de pantalla en segundo plano. Recomendado.</string>
+<string name="izin_guvenli_ayarlar">Ajustes seguros (solo desde un ordenador)</string>
+<string name="izin_guvenli_ayarlar_amac">Para cambiar directamente algunos ajustes de accesibilidad del sistema. Solo se puede conceder desde un ordenador con un comando adb; toca dos veces para copiar el comando. La app funciona sin él.</string>
+<string name="izin_guvenli_ayarlar_kopyalandi">Comando adb copiado al portapapeles</string>
+<string name="izin_uygulama_bilgisinden">Este permiso se denegó antes. Puedes concederlo en la sección Permisos de la pantalla de información de la app.</string>
+<string name="izin_bildirim_erisimi_kisitli">Si el interruptor está gris y no se activa: abre la información de la app, toca el menú de arriba a la derecha, elige «Permitir ajustes restringidos» y vuelve a intentarlo.</string>
+</resources>

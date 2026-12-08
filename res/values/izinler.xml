@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Genel -> Izinleri ayarla ekrani (IzinlerFragment). -->
+<resources>
+    <string name="izinler_baslik">Set up permissions</string>
+    <string name="izinler_ozet">See the permissions the app uses, what each one is for, and grant them</string>
+    <string name="izin_satir_baslik" translatable="false">%1$s: %2$s</string>
+    <string name="izin_verildi">granted</string>
+    <string name="izin_verilmedi">not granted</string>
+    <string name="izin_bildirim_erisimi">Notification access</string>
+    <string name="izin_bildirim_erisimi_amac">To say the number of waiting notifications when the screen turns on, and to seek the playing media with “Media seek” in the quick menu.</string>
+    <string name="izin_mikrofon">Microphone</string>
+    <string name="izin_mikrofon_amac">For dictation and talking to the assistant.</string>
+    <string name="izin_telefon">Phone</string>
+    <string name="izin_telefon_amac">To answer and end calls with a gesture, to behave correctly during calls, and to say the mobile network type (4G, 5G) in status bar information.</string>
+    <string name="izin_bildirim_gosterme">Show notifications</string>
+    <string name="izin_bildirim_gosterme_amac">To show the notification that resumes the screen reader after it is paused.</string>
+    <string name="izin_rahatsiz_etmeyin">Do Not Disturb access</string>
+    <string name="izin_rahatsiz_etmeyin_amac">To change the ringer mode (silent, vibrate) from the quick menu.</string>
+    <string name="izin_kesin_alarm">Alarms and reminders</string>
+    <string name="izin_kesin_alarm_amac">So the talking clock announces the hour exactly on time (Exact scheduling).</string>
+    <string name="izin_sistem_ayarlari">Modify system settings</string>
+    <string name="izin_sistem_ayarlari_amac">To also turn the screen brightness down when the screen curtain is on. The curtain works without it.</string>
+    <string name="izin_pil">Exclude from battery optimization</string>
+    <string name="izin_pil_amac">So the phone does not close the screen reader in the background. Recommended.</string>
+    <string name="izin_guvenli_ayarlar">Secure settings (from a computer only)</string>
+    <string name="izin_guvenli_ayarlar_amac">To change some system accessibility settings directly. It can only be granted from a computer with an adb command; double-tap to copy the command. The app works without it.</string>
+    <string name="izin_guvenli_ayarlar_kopyalandi">adb command copied to the clipboard</string>
+    <string name="izin_uygulama_bilgisinden">This permission was denied before. You can grant it in the Permissions section of the app info screen.</string>
+    <string name="izin_bildirim_erisimi_kisitli">If the switch is grey and will not turn on: open App info, tap the menu at the top right and choose “Allow restricted settings”, then try again.</string>
+</resources>

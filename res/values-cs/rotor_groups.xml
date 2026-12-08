@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="title_pref_rotor_grouping">Seskupit navigaci rotorem</string>
+<string name="summary_pref_rotor_grouping">Přejetím třemi prsty doleva nebo doprava přepínáte mezi zapnutými skupinami rotoru. Přejetí třemi prsty nahoru nebo dolů a rotor procházejí položky vybrané skupiny</string>
+<string name="rotor_group_quick_menu">Položky rychlého menu</string>
+<string name="rotor_group_reading_controls">Ovládání čtení</string>
+<string name="rotor_group_all">Všechny položky</string>
+<string name="whats_new_channel">Novinky</string>
+<string name="title_pref_rotor_groups">Skupiny rotoru</string>
+<string name="summary_pref_rotor_groups">Vytvářejte vlastní skupiny a vybírejte jejich položky, zapínejte a vypínejte skupiny a měňte jejich pořadí</string>
+<string name="summary_reorder_rotor_groups">Přejetím třemi prsty doleva nebo doprava přecházíte v tomto pořadí mezi skupinami, které jsou zde zapnuté. Pořadí změníte akcí \"Posuňte se nahoru\" / \"Posuňte se dolů\" na řádku a obsah skupiny vyberete akcí \"Upravit položky\". Stejné možnosti nabídne i dlouhé stisknutí řádku.</string>
+<string name="summary_reorder_rotor_group_items">Zaškrtněte položky, které mají patřit do této skupiny, a jejich pořadí změňte akcí \"Posuňte se nahoru\" / \"Posuňte se dolů\" na řádku. Zaškrtnutí položky zde nemění ostatní nabídky ani skupiny.</string>
+<string name="rotor_group_create">Vytvořit novou skupinu</string>
+<string name="rotor_group_name_hint">Název skupiny</string>
+<string name="rotor_group_default_name">Skupina %1$d</string>
+<string name="rotor_group_edit_items">Upravit položky</string>
+<string name="rotor_group_rename">Přejmenovat skupinu</string>
+<string name="rotor_group_delete">Smazat skupinu</string>
+<string name="rotor_group_delete_confirm">Smazat skupinu „%1$s“? Její položky zůstanou v ostatních nabídkách a skupinách.</string>
+<string name="rotor_group_deleted">Smazáno: %1$s</string>
+<string name="rotor_group_last_enabled">Alespoň jedna skupina musí zůstat zapnutá</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_action_move_up">बढ़ाना</string>
+    <string name="menu_action_move_down">नीचे की ओर</string>
+    <string name="menu_item_moved_up">%1$s ऊपर चला गया, %3$d की स्थिति %2$d</string>
+    <string name="menu_item_moved_down">%1$s नीचे चला गया, %3$d की स्थिति %2$d</string>
+    <string name="menu_item_position">%1$s, %3$d में से स्थिति %2$d</string>
+    <string name="title_pref_rotor_items">सभी आइटम</string>
+    <string name="summary_pref_rotor_items">उन वस्तुओं को चुनें और ऑर्डर करें जिनसे होकर रोटर चक्रित होता है। इसमें पठन नियंत्रण और त्वरित मेनू से लेकर सब कुछ शामिल है। “रोटर नेविगेशन को समूहित करें” चालू होने पर यह सूची सभी आइटम समूह है; बंद होने पर रोटर हमेशा इसी सूची का उपयोग करता है।</string>
+    <string name="summary_reorder_reading_controls">आइटम को चालू या बंद करें, और पंक्ति का क्रम बदलने के लिए ऊपर ले जाएं/नीचे ले जाएं का उपयोग करें।</string>
+    <string name="summary_reorder_rotor">आइटम को चालू या बंद करें, और पंक्ति का क्रम बदलने के लिए ऊपर ले जाएं/नीचे ले जाएं का उपयोग करें। पठन नियंत्रण या त्वरित मेनू में जोड़ी गई कोई भी चीज़ यहां अपने आप दिखाई देती है।</string>
+    <string name="shortcut_rotor_next">अगला रोटर आइटम</string>
+    <string name="shortcut_rotor_previous">पिछला रोटर आइटम</string>
+    <string name="menu_action_toggle">दिखाओ या छुपाओ</string>
+    <string name="menu_item_shown">%1$s दिखाया गया</string>
+    <string name="menu_item_hidden">%1$s छिपा हुआ</string>
+</resources>

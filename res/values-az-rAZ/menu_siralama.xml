@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_action_move_up">Yuxarı keçin</string>
+    <string name="menu_action_move_down">Aşağı hərəkət edin</string>
+    <string name="menu_item_moved_up">%1$s yuxarı daşındı, %3$d mövqedən %2$d mövqeyi</string>
+    <string name="menu_item_moved_down">%1$s aşağı köçürüldü, %3$d mövqedən %2$d mövqeyi</string>
+    <string name="menu_item_position">%1$s, %3$d mövqedən %2$d</string>
+    <string name="title_pref_rotor_items">Bütün elementlər</string>
+    <string name="summary_pref_rotor_items">Rotorun keçdiyi elementləri seçin və sifariş edin. Oxuma nəzarətlərindən və sürətli menyudan hər şeyi ehtiva edir. “Rotor naviqasiyasını qruplaşdır” açıq olduqda bu siyahı Bütün elementlər qrupudur; bağlı olduqda rotor həmişə bu siyahıdan istifadə edir.</string>
+    <string name="summary_reorder_reading_controls">Elementləri yandırın və ya söndürün və sırasını dəyişmək üçün cərgədə Yuxarı / Aşağı hərəkət et seçimindən istifadə edin.</string>
+    <string name="summary_reorder_rotor">Elementləri yandırın və ya söndürün və sırasını dəyişmək üçün cərgədə Yuxarı / Aşağı hərəkət et seçimindən istifadə edin. Oxu nəzarətlərinə və ya sürətli menyuya əlavə edilən hər şey burada öz-özünə görünür.</string>
+    <string name="shortcut_rotor_next">Növbəti rotor elementi</string>
+    <string name="shortcut_rotor_previous">Əvvəlki rotor elementi</string>
+    <string name="menu_action_toggle">Göstər və ya gizlət</string>
+    <string name="menu_item_shown">%1$s göstərilir</string>
+    <string name="menu_item_hidden">%1$s gizlədilib</string>
+</resources>

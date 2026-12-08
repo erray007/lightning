@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="template_containers">
+        <item quantity="other">%1$s menampilkan %2$d item</item>
+        <item quantity="one">%1$s menampilkan %2$d item</item>
+    </plurals>
+    <plurals name="timer_unit_hours">
+        <item quantity="other">%d jam</item>
+    </plurals>
+    <plurals name="timer_unit_minutes">
+        <item quantity="other">%d menit</item>
+    </plurals>
+    <plurals name="timer_unit_seconds">
+        <item quantity="other">%d detik</item>
+    </plurals>
+    <plurals name="template_list_item_count">
+    <item quantity="one">%1$d item, %2$d diabaikan</item>
+    <item quantity="other">%1$d item, %2$d diabaikan</item>
+  </plurals>
+    <plurals name="template_list_row_count">
+    <item quantity="one">%1$d baris</item>
+    <item quantity="other">%1$d baris</item>
+  </plurals>
+    <plurals name="template_list_column_count">
+    <item quantity="one">%1$d kolom</item>
+    <item quantity="other">%1$d kolom</item>
+  </plurals>
+    <plurals name="template_list_total_count">
+    <item quantity="one">%1$d item</item>
+    <item quantity="other">%1$d item</item>
+  </plurals>
+<plurals name="bildirim_sayisi">
+<item quantity="other">%d notifikasi</item>
+</plurals>
+<plurals name="store_results">
+<item quantity="other">%1$d plugin</item>
+</plurals>
+<plurals name="store_updating">
+<item quantity="other">Memperbarui %1$d plugin</item>
+</plurals>
+<plurals name="store_updates_available">
+<item quantity="other">%d pembaruan plugin tersedia</item>
+</plurals>
+<plurals name="store_updates_installed">
+<item quantity="other">%d plugin diperbarui</item>
+</plurals>
+</resources>

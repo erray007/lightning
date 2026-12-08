@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="html_input_to_desc_values">
+        <item>Düğme</item>
+        <item>İşaret kutusu</item>
+        <item>Renk seçici</item>
+        <item>Tarih ve saat kontrolü</item>
+        <item>Tarih ve saat kontrolü</item>
+        <item>Tarih kontrolü</item>
+        <item>E-posta adresi metin alanı</item>
+        <item>Dosya seçici</item>
+        <item></item>
+        <item>Düğme</item>
+        <item>Ay kontrolü</item>
+        <item>Sayısal metin alanı</item>
+        <item>Şifre metin alanı</item>
+        <item>Radyo tuşu</item>
+        <item>Kaydırıcı</item>
+        <item>Sıfırla</item>
+        <item>Arama metin alanı</item>
+        <item>Düğme</item>
+        <item>Telefon numarası metin alanı</item>
+        <item>Metni düzenle</item>
+        <item>Web adresi metin alanı</item>
+        <item>Yılın haftası kontrolü</item>
+    </string-array>
+    <string-array name="html_role_to_desc_values">
+        <item>Uyarı</item>
+        <item>Bilgi açılır penceresi</item>
+        <item>Düğme</item>
+        <item>İşaret kutusu</item>
+        <item>Açılır menü</item>
+        <item>Onay açılır penceresi</item>
+        <item>Matris hücresi</item>
+        <item>Bağlantı</item>
+        <item>log</item>
+        <item>Kayan yazı metni</item>
+        <item>Menü öğesi</item>
+        <item>Onay kutusu</item>
+        <item>Menü öğesi radyo tuşu</item>
+        <item>Seçenekler</item>
+        <item>İlerleme çubuğu</item>
+        <item>Radyo tuşu</item>
+        <item>Radyo tuşu listesi</item>
+        <item>Kaydırma çubuğu</item>
+        <item>Kaydırıcı</item>
+        <item>Döndürme tuşu</item>
+        <item>Durum</item>
+        <item>Sekme</item>
+        <item>Sekme paneli</item>
+        <item>Metin kutusu</item>
+        <item>Zamanlayıcı</item>
+        <item>Araç çubuğu</item>
+        <item>Araç ipucu</item>
+        <item>Ağaç öğesi</item>
+    </string-array>
+    <string-array name="html_tag_to_desc_values">
+        <item>Bağlantı</item>
+        <item>Başlık bir</item>
+        <item>Başlık iki</item>
+        <item>Başlık üç</item>
+        <item>Başlık dört</item>
+        <item>Başlık beş</item>
+        <item>Başlık altı</item>
+        <item>Düğme</item>
+        <item>Açılır menü</item>
+        <item>Tablo</item>
+        <item>Metin alanı</item>
+    </string-array>
+    <string-array name="assistant_alarm_keywords">
+        <item>alarm</item>
+    </string-array>
+    <string-array name="assistant_battery_phrases">
+        <item>pil</item><item>şarj</item>
+    </string-array>
+    <string-array name="assistant_call_keywords">
+        <item>ara</item><item>arar mısın</item>
+    </string-array>
+    <string-array name="assistant_no_keywords">
+        <item>hayır</item><item>iptal</item><item>vazgeç</item>
+    </string-array>
+    <string-array name="assistant_open_keywords">
+        <item>aç</item><item>başlat</item>
+    </string-array>
+    <string-array name="assistant_time_phrases">
+        <item>saat kaç</item>
+    </string-array>
+    <string-array name="assistant_yes_keywords">
+        <item>evet</item><item>onayla</item><item>tamam</item>
+    </string-array>
+    <string-array name="pref_night_mode_entries">
+        <item>Sistemi izle</item>
+        <item>Açık</item>
+        <item>Koyu</item>
+    </string-array>
+
+    <!-- VoIP cagri dugmesi arama anahtarlari (2026-10-18). Bunlar GORUNEN
+         metin degil, uygulamanin dugme etiketinde aranan parcalardir.
+         Ingilizce ogeler bilerek birlikte tasinir: bazi uygulamalar etiketi
+         cevirmiyor. Kisa/genel parca YAZILMAZ : Turkcede "ac" yazilsa
+         "Hoparloru ac" dugmesine takilirdi. -->
+    <string-array name="voip_metin_yanitla">
+        <item>yanıtla</item>
+        <item>kabul et</item>
+        <item>cevapla</item>
+        <item>answer</item>
+        <item>accept</item>
+        <item>pick up</item>
+    </string-array>
+    <string-array name="voip_metin_bitir">
+        <item>aramadan ayrıl</item>
+        <item>aramayı bitir</item>
+        <item>sonlandır</item>
+        <item>görüşmeyi bitir</item>
+        <item>end call</item>
+        <item>hang up</item>
+        <item>leave call</item>
+        <item>disconnect</item>
+    </string-array>
+    <string-array name="voip_metin_reddet">
+        <item>geri çevir</item>
+        <item>reddet</item>
+        <item>yoksay</item>
+        <item>decline</item>
+        <item>reject</item>
+        <item>dismiss</item>
+        <item>ignore</item>
+    </string-array>
+<string-array name="pref_settings_layout_entries">
+<item>Sekmeli</item>
+<item>Düz liste</item>
+</string-array>
+</resources>

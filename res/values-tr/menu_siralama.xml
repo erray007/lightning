@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_action_move_up">Yukarı taşı</string>
+    <string name="menu_action_move_down">Aşağı taşı</string>
+    <string name="menu_item_moved_up">%1$s yukarı taşındı, %3$d öğeden %2$d.</string>
+    <string name="menu_item_moved_down">%1$s aşağı taşındı, %3$d öğeden %2$d.</string>
+    <string name="menu_item_position">%1$s, %3$d öğeden %2$d.</string>
+    <string name="menu_action_toggle">Göster ya da gizle</string>
+    <string name="menu_item_shown">%1$s gösteriliyor</string>
+    <string name="menu_item_hidden">%1$s gizlendi</string>
+
+    <string name="title_pref_rotor_items">Tüm öğeler</string>
+    <string name="summary_pref_rotor_items">Rotoru çevirdiğinde gezilecek öğeleri ve sıralarını seçin. Okuma kontrolleri ve hızlı menüdeki her şeyi içerir. “Rotor gezinmesini gruplandır” açıkken bu liste Tüm öğeler grubudur; kapalıyken rotor her zaman bu listeyi kullanır.</string>
+    <string name="summary_reorder_reading_controls">Öğeleri açıp kapatın; sırayı değiştirmek için satırın üzerinde \"Yukarı taşı\" / \"Aşağı taşı\" eylemini kullanın.</string>
+    <string name="summary_reorder_rotor">Öğeleri açıp kapatın; sırayı değiştirmek için satırın üzerinde \"Yukarı taşı\" / \"Aşağı taşı\" eylemini kullanın. Okuma kontrollerine ya da hızlı menüye eklenen her şey buraya kendiliğinden düşer.</string>
+
+    <string name="shortcut_rotor_next">Sonraki rotor öğesi</string>
+    <string name="shortcut_rotor_previous">Önceki rotor öğesi</string>
+</resources>

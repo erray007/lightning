@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="html_input_to_desc_values">
+        <item>Düymə</item>
+        <item>Qeyd xanası</item>
+        <item>Rəng seçici</item>
+        <item>Tarix və vaxta nəzarət</item>
+        <item>Tarix və vaxta nəzarət</item>
+        <item>Tarixə nəzarət</item>
+        <item>E-poçt ünvanının mətn xanası</item>
+        <item>Fayl seçici</item>
+        <item></item>
+        <item>Düymə</item>
+        <item>Aylıq nəzarət</item>
+        <item>Rəqəmsal mətn xanası</item>
+        <item>Parol mətni xanası</item>
+        <item>Radio düyməsi</item>
+        <item>Sürüngəc</item>
+        <item>Sıfırlansın</item>
+        <item>Mətn xanasını axtar</item>
+        <item>Düymə</item>
+        <item>Telefon nömrəsi xanası</item>
+        <item>Mətni redaktə et</item>
+        <item>Vebünvan mətn xanası</item>
+        <item>İlin həftəsi nəzarəti</item>
+    </string-array>
+    <string-array name="html_role_to_desc_values">
+        <item>Xəbərdarlıq zəngi</item>
+        <item>Məlumat pəncərəsi</item>
+        <item>Düymə</item>
+        <item>Qeyd xanası</item>
+        <item>Enən menyu</item>
+        <item>Təsdiq pəncərəsi</item>
+        <item>Tor şəbəkə</item>
+        <item>Keçid</item>
+        <item>Jurnal</item>
+        <item>Seçilən mətn</item>
+        <item>Menyu elementi</item>
+        <item>Qeyd xanası</item>
+        <item>Menyu radio düyməsi</item>
+        <item>Seçim</item>
+        <item>Gedişat paneli</item>
+        <item>Radio düyməsi</item>
+        <item>Radio düymə siyahısı</item>
+        <item>Sürüşdürmə zolağı</item>
+        <item>Sürüngəc</item>
+        <item>Fırlanan düymə</item>
+        <item>Durum</item>
+        <item>Tab-vərəqə</item>
+        <item>Keçid paneli</item>
+        <item>Mətn xanası</item>
+        <item>Sayqac</item>
+        <item>Alət paneli</item>
+        <item>Alət ipucu</item>
+        <item>Ağac elementi</item>
+    </string-array>
+    <string-array name="html_tag_to_desc_values">
+        <item>Keçid</item>
+        <item>Baş bir</item>
+        <item>Baş iki</item>
+        <item>Baş üç</item>
+        <item>Baş dörd</item>
+        <item>Baş beş</item>
+        <item>Baş altı</item>
+        <item>Düymə</item>
+        <item>Enən menyu</item>
+        <item>Table</item>
+        <item>Mətn xanası</item>
+    </string-array>
+    <string-array name="assistant_alarm_keywords">
+        <item>zəngli saat</item><item>oyatma</item><item>alarm</item>
+    </string-array>
+    <string-array name="assistant_battery_phrases">
+        <item>batareya</item><item>enerji</item><item>şarj</item>
+    </string-array>
+    <string-array name="assistant_call_keywords">
+        <item>zəng et</item><item>zəng elə</item><item>zəng edər</item><item>zəng vur</item>
+    </string-array>
+    <string-array name="assistant_no_keywords">
+        <item>xeyr</item><item>yox</item><item>ləğv et</item><item>vaz keç</item>
+    </string-array>
+    <string-array name="assistant_open_keywords">
+        <item>aç</item><item>başlat</item><item>işə sal</item>
+    </string-array>
+    <string-array name="assistant_time_phrases">
+        <item>saat neçədir</item><item>saat neçə</item>
+    </string-array>
+    <string-array name="assistant_yes_keywords">
+        <item>bəli</item><item>hə</item><item>təsdiq et</item><item>oldu</item>
+    </string-array>
+    <string-array name="pref_night_mode_entries">
+        <item>Sistemə uyğun</item>
+        <item>İşıqlı</item>
+        <item>Tünd</item>
+    </string-array>
+
+    <!-- VoIP cagri dugmesi arama anahtarlari (2026-10-18). Bunlar GORUNEN
+         metin degil, uygulamanin dugme etiketinde aranan parcalardir.
+         Ingilizce ogeler bilerek birlikte tasinir: bazi uygulamalar etiketi
+         cevirmiyor. Kisa/genel parca YAZILMAZ : Turkcede "ac" yazilsa
+         "Hoparloru ac" dugmesine takilirdi. -->
+    <string-array name="voip_metin_yanitla">
+        <item>cavablandır</item>
+        <item>cavab ver</item>
+        <item>qəbul et</item>
+        <item>answer</item>
+        <item>accept</item>
+        <item>pick up</item>
+    </string-array>
+    <string-array name="voip_metin_bitir">
+        <item>zəngi bitir</item>
+        <item>zəngi sonlandır</item>
+        <item>söhbəti tərk et</item>
+        <item>zəngdən çıx</item>
+        <item>end call</item>
+        <item>hang up</item>
+        <item>leave call</item>
+        <item>disconnect</item>
+    </string-array>
+    <string-array name="voip_metin_reddet">
+        <item>rədd et</item>
+        <item>imtina</item>
+        <item>decline</item>
+        <item>reject</item>
+        <item>dismiss</item>
+        <item>ignore</item>
+    </string-array>
+<string-array name="pref_settings_layout_entries">
+<item>Tablı</item>
+<item>Düz siyahı</item>
+</string-array>
+</resources>

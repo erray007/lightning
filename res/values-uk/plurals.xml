@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="template_containers">
+        <item quantity="other">У %1$s відображено елементів: %2$d</item>
+        <item quantity="one">У %1$s відображено елементів: %2$d</item>
+    </plurals>
+    <plurals name="timer_unit_hours">
+        <item quantity="one">%d година</item>
+        <item quantity="few">%d години</item>
+        <item quantity="many">%d годин</item>
+        <item quantity="other">%d години</item>
+    </plurals>
+    <plurals name="timer_unit_minutes">
+        <item quantity="one">%d хвилина</item>
+        <item quantity="few">%d хвилини</item>
+        <item quantity="many">%d хвилин</item>
+        <item quantity="other">%d хвилини</item>
+    </plurals>
+    <plurals name="timer_unit_seconds">
+        <item quantity="one">%d секунда</item>
+        <item quantity="few">%d секунди</item>
+        <item quantity="many">%d секунд</item>
+        <item quantity="other">%d секунди</item>
+    </plurals>
+    <plurals name="template_list_item_count">
+    <item quantity="one">%1$d об’єкт, проігноровано: %2$d</item>
+    <item quantity="few">%1$d об’єкти, проігноровано: %2$d</item>
+    <item quantity="many">%1$d об’єктів, проігноровано: %2$d</item>
+    <item quantity="other">%1$d об’єкта, проігноровано: %2$d</item>
+  </plurals>
+    <plurals name="template_list_row_count">
+    <item quantity="one">%1$d рядок</item>
+    <item quantity="few">%1$d рядки</item>
+    <item quantity="many">%1$d рядків</item>
+    <item quantity="other">%1$d рядка</item>
+  </plurals>
+    <plurals name="template_list_column_count">
+    <item quantity="one">%1$d стовпець</item>
+    <item quantity="few">%1$d стовпці</item>
+    <item quantity="many">%1$d стовпців</item>
+    <item quantity="other">%1$d стовпця</item>
+  </plurals>
+    <plurals name="template_list_total_count">
+    <item quantity="one">%1$d елемент</item>
+    <item quantity="few">%1$d елементи</item>
+    <item quantity="many">%1$d елементів</item>
+    <item quantity="other">%1$d елемента</item>
+  </plurals>
+<plurals name="bildirim_sayisi">
+<item quantity="one">%d сповіщення</item>
+<item quantity="few">%d сповіщення</item>
+<item quantity="many">%d сповіщень</item>
+<item quantity="other">%d сповіщення</item>
+</plurals>
+<plurals name="store_results">
+<item quantity="one">%1$d додаток</item>
+<item quantity="few">%1$d додатки</item>
+<item quantity="many">%1$d додатків</item>
+<item quantity="other">%1$d додатка</item>
+</plurals>
+<plurals name="store_updating">
+<item quantity="one">Оновлюється %1$d додаток</item>
+<item quantity="few">Оновлюються %1$d додатки</item>
+<item quantity="many">Оновлюються %1$d додатків</item>
+<item quantity="other">Оновлюються %1$d додатка</item>
+</plurals>
+<plurals name="store_updates_available">
+<item quantity="one">Доступне %d оновлення додатків</item>
+<item quantity="few">Доступні %d оновлення додатків</item>
+<item quantity="many">Доступно %d оновлень додатків</item>
+<item quantity="other">Доступно %d оновлення додатків</item>
+</plurals>
+<plurals name="store_updates_installed">
+<item quantity="one">Оновлено %d додаток</item>
+<item quantity="few">Оновлено %d додатки</item>
+<item quantity="many">Оновлено %d додатків</item>
+<item quantity="other">Оновлено %d додатка</item>
+</plurals>
+</resources>

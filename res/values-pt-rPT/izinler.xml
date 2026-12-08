@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- General -> Set up permissions screen (IzinlerFragment). -->
+<resources>
+<string name="izinler_baslik">Configurar autorizações</string>
+<string name="izinler_ozet">Veja as autorizações que a app utiliza, para que serve cada uma e conceda-as</string>
+<string name="izin_verildi">concedida</string>
+<string name="izin_verilmedi">não concedida</string>
+<string name="izin_bildirim_erisimi">Acesso a notificações</string>
+<string name="izin_bildirim_erisimi_amac">Para dizer o número de notificações em espera quando o ecrã liga e para avançar e recuar o conteúdo multimédia em reprodução com “Avanço e recuo de multimédia” no menu rápido.</string>
+<string name="izin_mikrofon">Microfone</string>
+<string name="izin_mikrofon_amac">Para ditado e para falar com o assistente.</string>
+<string name="izin_telefon">Telefone</string>
+<string name="izin_telefon_amac">Para atender e terminar chamadas com um gesto, funcionar corretamente durante chamadas e dizer o tipo de rede móvel (4G, 5G) nas informações da barra de estado.</string>
+<string name="izin_bildirim_gosterme">Mostrar notificações</string>
+<string name="izin_bildirim_gosterme_amac">Para mostrar a notificação que retoma o leitor de ecrã depois de pausado.</string>
+<string name="izin_rahatsiz_etmeyin">Acesso a Não incomodar</string>
+<string name="izin_rahatsiz_etmeyin_amac">Para mudar o modo de toque (silencioso, vibrar) a partir do menu rápido.</string>
+<string name="izin_kesin_alarm">Alarmes e lembretes</string>
+<string name="izin_kesin_alarm_amac">Para que o relógio falante anuncie a hora exatamente a horas (agendamento exato).</string>
+<string name="izin_sistem_ayarlari">Modificar definições do sistema</string>
+<string name="izin_sistem_ayarlari_amac">Para também baixar o brilho do ecrã quando a cortina de ecrã está ativada. A cortina funciona sem isto.</string>
+<string name="izin_pil">Excluir da otimização da bateria</string>
+<string name="izin_pil_amac">Para que o telemóvel não feche o leitor de ecrã em segundo plano. Recomendado.</string>
+<string name="izin_guvenli_ayarlar">Definições seguras (apenas a partir de um computador)</string>
+<string name="izin_guvenli_ayarlar_amac">Para alterar diretamente algumas definições de acessibilidade do sistema. Só pode ser concedida a partir de um computador com um comando adb; toque duas vezes para copiar o comando. A app funciona sem isto.</string>
+<string name="izin_guvenli_ayarlar_kopyalandi">Comando adb copiado para a área de transferência</string>
+<string name="izin_uygulama_bilgisinden">Esta autorização foi recusada anteriormente. Pode concedê-la na secção Autorizações do ecrã de informações da app.</string>
+<string name="izin_bildirim_erisimi_kisitli">Se o interruptor estiver cinzento e não ligar: abra as Informações da app, toque no menu no canto superior direito, escolha “Permitir definições restritas” e tente novamente.</string>
+</resources>

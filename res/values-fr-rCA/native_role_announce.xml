@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_pref_native_role_announce">Annoncer les rôles des éléments non Web</string>
+    <string name="summary_pref_native_role_announce">Choisissez quels rôles d\'élément sont annoncés lorsqu\'ils sont ciblés en dehors des pages Web</string>
+    <string name="role_name_checkbox">Case à cocher</string>
+    <string name="role_name_dropdown">Liste déroulante</string>
+    <string name="role_name_edit_field">Champ de texte</string>
+    <string name="role_name_switch">Changer</string>
+    <string name="role_name_slider">Curseur</string>
+    <string name="role_name_table_row_column">Ligne et colonne du tableau</string>
+</resources>

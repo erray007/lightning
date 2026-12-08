@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="html_input_to_desc_values">
+        <item>دکمه</item>
+        <item>کادر انتخاب</item>
+        <item>انتخاب کننده رنگ</item>
+        <item>کنترل تاریخ و زمان</item>
+        <item>کنترل تاریخ و زمان</item>
+        <item>کنترل تاریخ</item>
+        <item>زمینه وارد کردن آدرس ایمیل</item>
+        <item>انتخابگر فایل</item>
+        <item></item>
+        <item>دکمه</item>
+        <item>کنترل ماه</item>
+        <item>زمینه وارد کردن عدد</item>
+        <item>زمینه وارد کردن رمز ورود</item>
+        <item>دکمه رادیو</item>
+        <item>اسلایدر</item>
+        <item>تنظیم مجدد</item>
+        <item>زمینه متن جستجو</item>
+        <item>دکمه</item>
+        <item>زمینه وارد کردن شماره تلفن</item>
+        <item>تصحيح متن</item>
+        <item>زمینه وارد کردن آدرس وب</item>
+        <item>دکمه کنترل هفته سال</item>
+    </string-array>
+    <string-array name="html_role_to_desc_values">
+        <item>هشدار</item>
+        <item>پنجره اطلاعات بازشو</item>
+        <item>دکمه</item>
+        <item>کادر انتخاب</item>
+        <item>منوی کشویی</item>
+        <item>پنجره تأیید بازشو</item>
+        <item>خانه جدول</item>
+        <item>پیوند</item>
+        <item>ثبت</item>
+        <item>متن متحرک</item>
+        <item>گزینه منو</item>
+        <item>کادر انتخاب</item>
+        <item>دکمه رادیویی گزینه منو</item>
+        <item>گزینه</item>
+        <item>نوار پیشرفت</item>
+        <item>دکمه رادیو</item>
+        <item>لیست دکمه‌های رادیویی</item>
+        <item>نوار پیمایش</item>
+        <item>اسلایدر</item>
+        <item>دکمه چرخشی</item>
+        <item>موقعیت</item>
+        <item>زبانه</item>
+        <item>پنل زبانه‌ها</item>
+        <item>کادر متن</item>
+        <item>زمان سنج</item>
+        <item>نوار ابزار</item>
+        <item>پنجره شناور</item>
+        <item>اجزای درخت مشخصات</item>
+    </string-array>
+    <string-array name="html_tag_to_desc_values">
+        <item>پیوند</item>
+        <item>سرعنوان اندازه یک</item>
+        <item>سرعنوان اندازه دو</item>
+        <item>سرعنوان اندازه سه</item>
+        <item>سرعنوان اندازه چهار</item>
+        <item>سرعنوان اندازه پنج</item>
+        <item>سرعنوان اندازه شش</item>
+        <item>دکمه</item>
+        <item>منوی کشویی</item>
+        <item>جدول</item>
+        <item>زمینه متن</item>
+    </string-array>
+    <string-array name="assistant_alarm_keywords">
+        <item>زنگ هشدار</item><item>آلارم</item>
+    </string-array>
+    <string-array name="assistant_battery_phrases">
+        <item>باتری</item><item>شارژ</item>
+    </string-array>
+    <string-array name="assistant_call_keywords">
+        <item>زنگ بزن</item><item>تماس بگیر</item><item>تماس با</item>
+    </string-array>
+    <string-array name="assistant_no_keywords">
+        <item>نه</item><item>خیر</item><item>لغو</item><item>بی خیال</item>
+    </string-array>
+    <string-array name="assistant_open_keywords">
+        <item>باز کن</item><item>اجرا کن</item><item>شروع کن</item>
+    </string-array>
+    <string-array name="assistant_time_phrases">
+        <item>ساعت چند</item><item>چه ساعتی است</item>
+    </string-array>
+    <string-array name="assistant_yes_keywords">
+        <item>بله</item><item>آره</item><item>تأیید</item><item>باشه</item>
+    </string-array>
+    <string-array name="pref_night_mode_entries">
+        <item>پیروی از سیستم</item>
+        <item>روشن</item>
+        <item>تیره</item>
+    </string-array>
+
+    <!-- VoIP cagri dugmesi arama anahtarlari (2026-10-18). Bunlar GORUNEN
+         metin degil, uygulamanin dugme etiketinde aranan parcalardir.
+         Ingilizce ogeler bilerek birlikte tasinir: bazi uygulamalar etiketi
+         cevirmiyor. Kisa/genel parca YAZILMAZ : Turkcede "ac" yazilsa
+         "Hoparloru ac" dugmesine takilirdi. -->
+    <string-array name="voip_metin_yanitla">
+        <item>پاسخ</item>
+        <item>پذیرفتن</item>
+        <item>قبول</item>
+        <item>answer</item>
+        <item>accept</item>
+        <item>pick up</item>
+    </string-array>
+    <string-array name="voip_metin_bitir">
+        <item>پایان تماس</item>
+        <item>قطع تماس</item>
+        <item>خروج از تماس</item>
+        <item>end call</item>
+        <item>hang up</item>
+        <item>leave call</item>
+        <item>disconnect</item>
+    </string-array>
+    <string-array name="voip_metin_reddet">
+        <item>رد تماس</item>
+        <item>نادیده</item>
+        <item>decline</item>
+        <item>reject</item>
+        <item>dismiss</item>
+        <item>ignore</item>
+    </string-array>
+<string-array name="pref_settings_layout_entries">
+<item>زبانه‌ای</item>
+<item>فهرست ساده</item>
+</string-array>
+</resources>

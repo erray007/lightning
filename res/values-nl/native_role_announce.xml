@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_pref_native_role_announce">Kondig rollen van niet-webelementen aan</string>
+    <string name="summary_pref_native_role_announce">Kies welke elementrollen worden aangekondigd wanneer de focus buiten webpagina\'s ligt</string>
+    <string name="role_name_checkbox">Selectievakje</string>
+    <string name="role_name_dropdown">Vervolgkeuzelijst</string>
+    <string name="role_name_edit_field">Tekstveld</string>
+    <string name="role_name_switch">Schakelaar</string>
+    <string name="role_name_slider">Schuifregelaar</string>
+    <string name="role_name_table_row_column">Tabelrij en -kolom</string>
+</resources>

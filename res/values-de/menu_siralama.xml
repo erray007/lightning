@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_action_move_up">Bewegen Sie sich nach oben</string>
+    <string name="menu_action_move_down">Bewegen Sie sich nach unten</string>
+    <string name="menu_item_moved_up">%1$s ist nach oben verschoben, Position %2$d von %3$d</string>
+    <string name="menu_item_moved_down">%1$s wurde nach unten verschoben, Position %2$d von %3$d</string>
+    <string name="menu_item_position">%1$s, Position %2$d von %3$d</string>
+    <string name="title_pref_rotor_items">Alle Elemente</string>
+    <string name="summary_pref_rotor_items">Wählen und bestellen Sie die Artikel, die der Rotor durchläuft. Enthält alles von der Lesesteuerung bis zum Schnellmenü. Wenn „Rotor-Navigation gruppieren“ aktiviert ist, ist diese Liste die Gruppe Alle Elemente; ist es deaktiviert, verwendet der Rotor immer diese Liste.</string>
+    <string name="summary_reorder_reading_controls">Schalten Sie Elemente ein oder aus und verwenden Sie „Nach oben“ bzw. „Nach unten verschieben“ in einer Zeile, um deren Reihenfolge zu ändern.</string>
+    <string name="summary_reorder_rotor">Schalten Sie Elemente ein oder aus und verwenden Sie „Nach oben“ bzw. „Nach unten verschieben“ in einer Zeile, um deren Reihenfolge zu ändern. Alles, was den Lesesteuerungen oder dem Schnellmenü hinzugefügt wird, wird hier eigenständig angezeigt.</string>
+    <string name="shortcut_rotor_next">Nächstes Rotorelement</string>
+    <string name="shortcut_rotor_previous">Vorheriger Rotorartikel</string>
+    <string name="menu_action_toggle">Einblenden oder ausblenden</string>
+    <string name="menu_item_shown">%1$s wird angezeigt</string>
+    <string name="menu_item_hidden">%1$s ist ausgeblendet</string>
+</resources>

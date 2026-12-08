@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_pref_native_role_announce">Anuncie funções de elementos não-web</string>
+    <string name="summary_pref_native_role_announce">Escolha quais funções de elemento serão anunciadas quando focadas fora das páginas da web</string>
+    <string name="role_name_checkbox">Caixa de seleção</string>
+    <string name="role_name_dropdown">Lista suspensa</string>
+    <string name="role_name_edit_field">Campo de texto</string>
+    <string name="role_name_switch">Trocar</string>
+    <string name="role_name_slider">Controle deslizante</string>
+    <string name="role_name_table_row_column">Linha e coluna da tabela</string>
+</resources>

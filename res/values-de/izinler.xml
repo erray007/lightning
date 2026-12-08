@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- General -> Set up permissions screen (IzinlerFragment). -->
+<resources>
+<string name="izinler_baslik">Berechtigungen einrichten</string>
+<string name="izinler_ozet">Sieh dir an, welche Berechtigungen die App nutzt und wofür, und erteile sie</string>
+<string name="izin_verildi">erteilt</string>
+<string name="izin_verilmedi">nicht erteilt</string>
+<string name="izin_bildirim_erisimi">Zugriff auf Benachrichtigungen</string>
+<string name="izin_bildirim_erisimi_amac">Um beim Einschalten des Bildschirms die Zahl wartender Benachrichtigungen anzusagen und um mit „Medien spulen“ im Schnellmenü in laufenden Medien zu spulen.</string>
+<string name="izin_mikrofon">Mikrofon</string>
+<string name="izin_mikrofon_amac">Für das Diktieren und Gespräche mit dem Assistenten.</string>
+<string name="izin_telefon">Telefon</string>
+<string name="izin_telefon_amac">Um Anrufe per Geste anzunehmen und zu beenden, sich während Anrufen richtig zu verhalten und den Mobilfunknetztyp (4G, 5G) in den Statusleisteninformationen anzusagen.</string>
+<string name="izin_bildirim_gosterme">Benachrichtigungen anzeigen</string>
+<string name="izin_bildirim_gosterme_amac">Um die Benachrichtigung anzuzeigen, mit der der Screenreader nach einer Pause fortgesetzt wird.</string>
+<string name="izin_rahatsiz_etmeyin">Zugriff auf „Bitte nicht stören“</string>
+<string name="izin_rahatsiz_etmeyin_amac">Um den Klingelmodus (lautlos, Vibration) über das Schnellmenü zu ändern.</string>
+<string name="izin_kesin_alarm">Wecker und Erinnerungen</string>
+<string name="izin_kesin_alarm_amac">Damit die sprechende Uhr die Stunde pünktlich ansagt (exakte Planung).</string>
+<string name="izin_sistem_ayarlari">Systemeinstellungen ändern</string>
+<string name="izin_sistem_ayarlari_amac">Um bei eingeschaltetem Bildschirmvorhang auch die Helligkeit zu verringern. Der Vorhang funktioniert auch ohne.</string>
+<string name="izin_pil">Von der Akkuoptimierung ausnehmen</string>
+<string name="izin_pil_amac">Damit das Telefon den Screenreader im Hintergrund nicht beendet. Empfohlen.</string>
+<string name="izin_guvenli_ayarlar">Sichere Einstellungen (nur vom Computer)</string>
+<string name="izin_guvenli_ayarlar_amac">Um einige Bedienungshilfen-Einstellungen des Systems direkt zu ändern. Kann nur vom Computer mit einem adb-Befehl erteilt werden; doppeltippen, um den Befehl zu kopieren. Die App funktioniert auch ohne.</string>
+<string name="izin_guvenli_ayarlar_kopyalandi">adb-Befehl in die Zwischenablage kopiert</string>
+<string name="izin_uygulama_bilgisinden">Diese Berechtigung wurde zuvor verweigert. Du kannst sie im Bereich Berechtigungen der App-Info erteilen.</string>
+<string name="izin_bildirim_erisimi_kisitli">Wenn der Schalter grau ist und sich nicht einschalten lässt: Öffne die App-Info, tippe oben rechts auf das Menü, wähle „Eingeschränkte Einstellungen zulassen“ und versuche es erneut.</string>
+</resources>

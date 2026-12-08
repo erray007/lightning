@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="template_containers">
+        <item quantity="other">%1$s 顯示 %2$d 個項目</item>
+        <item quantity="one">%1$s 顯示 %2$d 個項目</item>
+    </plurals>
+    <plurals name="timer_unit_hours">
+        <item quantity="other">%d 小時</item>
+    </plurals>
+    <plurals name="timer_unit_minutes">
+        <item quantity="other">%d 分鐘</item>
+    </plurals>
+    <plurals name="timer_unit_seconds">
+        <item quantity="other">%d 秒</item>
+    </plurals>
+    <plurals name="template_list_item_count">
+    <item quantity="one">共 %1$d 個項目，Talkback 將略過其中 %2$d 個</item>
+    <item quantity="other">共 %1$d 個項目，Talkback 將略過其中 %2$d 個</item>
+  </plurals>
+    <plurals name="template_list_row_count">
+    <item quantity="one">%1$d 個列</item>
+    <item quantity="other">%1$d 個列</item>
+  </plurals>
+    <plurals name="template_list_column_count">
+    <item quantity="one">%1$d 個欄</item>
+    <item quantity="other">%1$d 個欄</item>
+  </plurals>
+    <plurals name="template_list_total_count">
+    <item quantity="one">%1$d 個項目</item>
+    <item quantity="other">%1$d 個項目</item>
+  </plurals>
+<plurals name="bildirim_sayisi">
+<item quantity="other">%d 則通知</item>
+</plurals>
+<plurals name="store_results">
+<item quantity="other">%1$d 個外掛程式</item>
+</plurals>
+<plurals name="store_updating">
+<item quantity="other">正在更新 %1$d 個外掛程式</item>
+</plurals>
+<plurals name="store_updates_available">
+<item quantity="other">有 %d 個外掛程式更新</item>
+</plurals>
+<plurals name="store_updates_installed">
+<item quantity="other">已更新 %d 個外掛程式</item>
+</plurals>
+</resources>

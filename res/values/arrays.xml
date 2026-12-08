@@ -1,0 +1,1268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="html_input_to_desc_values">
+        <item>Button</item>
+        <item>Tick box</item>
+        <item>Colour picker</item>
+        <item>Date time and control</item>
+        <item>Date time and control</item>
+        <item>Date control</item>
+        <item>Email address text field</item>
+        <item>File selector</item>
+        <item></item>
+        <item>Button</item>
+        <item>Month control</item>
+        <item>Numeric text field</item>
+        <item>Password text field</item>
+        <item>Radio button</item>
+        <item>Slider</item>
+        <item>Reset</item>
+        <item>Search text field</item>
+        <item>Button</item>
+        <item>Phone number text field</item>
+        <item>Edit text</item>
+        <item>Web address text field</item>
+        <item>Week of the year control</item>
+    </string-array>
+    <string-array name="html_role_to_desc_values">
+        <item>Alert</item>
+        <item>Information pop-up</item>
+        <item>Button</item>
+        <item>Tick box</item>
+        <item>Dropdown menu</item>
+        <item>Confirmation pop-up</item>
+        <item>Grid cell</item>
+        <item>Link</item>
+        <item>Log</item>
+        <item>Marquee text</item>
+        <item>Menu item</item>
+        <item>Tickbox</item>
+        <item>Menu item radio button</item>
+        <item>Option</item>
+        <item>Progress bar</item>
+        <item>Radio button</item>
+        <item>Radio button list</item>
+        <item>Scroll bar</item>
+        <item>Slider</item>
+        <item>Spin button</item>
+        <item>Status</item>
+        <item>Tab</item>
+        <item>Tab panel</item>
+        <item>Text box</item>
+        <item>Timer</item>
+        <item>Tool bar</item>
+        <item>Tool tip</item>
+        <item>Tree item</item>
+    </string-array>
+    <string-array name="html_tag_to_desc_values">
+        <item>Link</item>
+        <item>Heading one</item>
+        <item>Heading two</item>
+        <item>Heading three</item>
+        <item>Heading four</item>
+        <item>Heading five</item>
+        <item>Heading six</item>
+        <item>Button</item>
+        <item>Dropdown menu</item>
+        <item>Table</item>
+        <item>Text field</item>
+    </string-array>
+    <string-array name="gesture_entries" translatable="false">
+        <item>pad_gesture_swipe_up</item>
+        <item>pad_gesture_swipe_down</item>
+        <item>pad_gesture_swipe_left</item>
+        <item>pad_gesture_swipe_right</item>
+        <item>pad_gesture_swipe_left_and_right</item>
+        <item>pad_gesture_swipe_right_and_left</item>
+        <item>pad_gesture_swipe_up_and_down</item>
+        <item>pad_gesture_swipe_down_and_up</item>
+        <item>pad_gesture_swipe_left_and_up</item>
+        <item>pad_gesture_swipe_left_and_down</item>
+        <item>pad_gesture_swipe_right_and_up</item>
+        <item>pad_gesture_swipe_right_and_down</item>
+        <item>pad_gesture_swipe_up_and_left</item>
+        <item>pad_gesture_swipe_up_and_right</item>
+        <item>pad_gesture_swipe_down_and_left</item>
+        <item>pad_gesture_swipe_down_and_right</item>
+        <item>pad_two_finger_gesture_swipe_up</item>
+        <item>pad_two_finger_gesture_swipe_down</item>
+        <item>pad_two_finger_gesture_swipe_left</item>
+        <item>pad_two_finger_gesture_swipe_right</item>
+        <item>pad_two_finger_gesture_swipe_left_and_right</item>
+        <item>pad_two_finger_gesture_swipe_right_and_left</item>
+        <item>pad_two_finger_gesture_swipe_up_and_down</item>
+        <item>pad_two_finger_gesture_swipe_down_and_up</item>
+        <item>pad_three_finger_gesture_swipe_up</item>
+        <item>pad_three_finger_gesture_swipe_down</item>
+        <item>pad_three_finger_gesture_swipe_left</item>
+        <item>pad_three_finger_gesture_swipe_right</item>
+        <item>pad_three_finger_gesture_swipe_left_and_right</item>
+        <item>pad_three_finger_gesture_swipe_right_and_left</item>
+        <item>pad_three_finger_gesture_swipe_up_and_down</item>
+        <item>pad_three_finger_gesture_swipe_down_and_up</item>
+        <item>pad_two_finger_tap</item>
+        <item>pad_three_finger_tap</item>
+        <item>pad_two_finger_double_tap</item>
+        <item>pad_three_finger_double_tap</item>
+        <item>pad_two_finger_double_tap_and_hold</item>
+        <item>pad_three_finger_double_tap_and_hold</item>
+        <item>pad_two_finger_triple_tap</item>
+        <item>pad_three_finger_triple_tap</item>
+        <item>pad_three_finger_tap_and_hold</item>
+        <item>pad_two_finger_triple_tap_and_hold</item>
+        <item>pad_three_finger_triple_tap_and_hold</item>
+        <item>pad_two_finger_quadruple_tap</item>
+        <item>pad_three_finger_quadruple_tap</item>
+        <item>pad_four_finger_tap</item>
+        <item>pad_four_finger_double_tap</item>
+        <item>pad_four_finger_triple_tap</item>
+    </string-array>
+    <string-array name="html_input_to_desc_keys" translatable="false">
+        <item>button</item>
+        <item>checkbox</item>
+        <item>color</item>
+        <item>datetime</item>
+        <item>datetime-local</item>
+        <item>date</item>
+        <item>email</item>
+        <item>file</item>
+        <item>hidden</item>
+        <item>image</item>
+        <item>month</item>
+        <item>number</item>
+        <item>password</item>
+        <item>radio</item>
+        <item>range</item>
+        <item>reset</item>
+        <item>search</item>
+        <item>submit</item>
+        <item>tel</item>
+        <item>text</item>
+        <item>url</item>
+        <item>week</item>
+    </string-array>
+    <string-array name="html_role_to_desc_keys" translatable="false">
+        <item>alert</item>
+        <item>alertdialog</item>
+        <item>button</item>
+        <item>checkbox</item>
+        <item>combobox</item>
+        <item>dialog</item>
+        <item>gridcell</item>
+        <item>link</item>
+        <item>log</item>
+        <item>marquee</item>
+        <item>menuitem</item>
+        <item>menuitemcheckbox</item>
+        <item>menuitemradio</item>
+        <item>option</item>
+        <item>progressbar</item>
+        <item>radio</item>
+        <item>radiogroup</item>
+        <item>scrollbar</item>
+        <item>slider</item>
+        <item>spinbutton</item>
+        <item>status</item>
+        <item>tab</item>
+        <item>tabpanel</item>
+        <item>textbox</item>
+        <item>timer</item>
+        <item>toolbar</item>
+        <item>tooltip</item>
+        <item>treeitem</item>
+    </string-array>
+    <string-array name="html_tag_to_desc_keys" translatable="false">
+        <item>a</item>
+        <item>h1</item>
+        <item>h2</item>
+        <item>h3</item>
+        <item>h4</item>
+        <item>h5</item>
+        <item>h6</item>
+        <item>button</item>
+        <item>select</item>
+        <item>table</item>
+        <item>textarea</item>
+    </string-array>
+    <string-array name="label_dialog_list" translatable="false">
+        <item>@string/label_dialog_item_edit</item>
+        <item>@string/label_dialog_item_remove</item>
+    </string-array>
+    <string-array name="pref_cursor_color_entries" translatable="false">
+        <item>@string/cursor_color_red</item>
+        <item>@string/cursor_color_orange</item>
+        <item>@string/cursor_color_yellow</item>
+        <item>@string/cursor_color_green</item>
+        <item>@string/cursor_color_blue</item>
+        <item>@string/cursor_color_gray</item>
+    </string-array>
+    <string-array name="pref_cursor_color_values" translatable="false">
+        <item>\#e5d50000</item>
+        <item>\#e5ff9800</item>
+        <item>\#e5ffeb3b</item>
+        <item>\#e52e7d32</item>
+        <item>\#e5004ce8</item>
+        <item>\#e5dcdcdc</item>
+    </string-array>
+    <string-array name="pref_keyboard_echo_entries" translatable="false">
+        <item>@string/value_keyboard_echo_always</item>
+        <item>@string/value_keyboard_echo_softkeys</item>
+        <item>@string/value_keyboard_echo_never</item>
+    </string-array>
+    <string-array name="pref_keyboard_echo_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="pref_log_level_entries" translatable="false">
+        <item>NONE</item>
+        <item>ASSERT</item>
+        <item>ERROR</item>
+        <item>WARN</item>
+        <item>INFO</item>
+        <item>DEBUG</item>
+        <item>VERBOSE</item>
+    </string-array>
+    <string-array name="pref_log_level_values" translatable="false">
+        <item>9</item>
+        <item>7</item>
+        <item>6</item>
+        <item>5</item>
+        <item>4</item>
+        <item>3</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="pref_shake_to_read_threshold_entries" translatable="false">
+        <item>@string/value_shake_to_read_disabled</item>
+        <item>@string/value_shake_to_read_threshold_very_light</item>
+        <item>@string/value_shake_to_read_threshold_light</item>
+        <item>@string/value_shake_to_read_threshold_medium</item>
+        <item>@string/value_shake_to_read_threshold_hard</item>
+        <item>@string/value_shake_to_read_threshold_very_hard</item>
+    </string-array>
+    <string-array name="pref_shake_to_read_threshold_values" translatable="false">
+        <item>-1</item>
+        <item>300</item>
+        <item>500</item>
+        <item>700</item>
+        <item>900</item>
+        <item>1100</item>
+    </string-array>
+    <string-array name="pref_shortcut_entries" translatable="false">
+        <item>@string/shortcut_unassigned</item>
+        <item>@string/shortcut_previous</item>
+        <item>@string/shortcut_next</item>
+        <item>@string/shortcut_first_in_screen</item>
+        <item>@string/shortcut_last_in_screen</item>
+        <item>@string/shortcut_scroll_back</item>
+        <item>@string/shortcut_scroll_forward</item>
+        <item>@string/shortcut_previous_granularity</item>
+        <item>@string/shortcut_next_granularity</item>
+        <item>@string/shortcut_rotor_previous</item>
+        <item>@string/shortcut_rotor_next</item>
+<item>@string/shortcut_rotor_group_previous</item>
+<item>@string/shortcut_rotor_group_next</item>
+        <item>@string/shortcut_back</item>
+        <item>@string/shortcut_home</item>
+        <item>@string/shortcut_overview</item>
+        <item>@string/shortcut_notifications</item>
+        <item>@string/shortcut_talkback_breakout</item>
+        <item>@string/shortcut_local_breakout</item>
+        <item>@string/shortcut_read_from_top</item>
+        <item>@string/shortcut_read_from_current</item>
+        <!-- Yeni zengin eylemler (2026-08-21) - values dizisiyle AYNI SIRADA -->
+        <item>@string/shortcut_quick_menu_previous</item>
+        <item>@string/shortcut_quick_menu_next</item>
+        <item>@string/shortcut_raw_scroll_forward</item>
+        <item>@string/shortcut_raw_scroll_backward</item>
+        <item>@string/shortcut_system_scroll</item>
+        <item>@string/shortcut_add_label</item>
+        <item>@string/shortcut_spell_last</item>
+        <!-- Yön fiskesi YUKARI/AŞAĞI birleşik eylemleri (2026-08-23) - values ile
+             AYNI SIRADA. SOL/SAĞ EKLENMEDİ: davranışları shortcut_value_previous/
+             next ile BİREBİR aynı (previousForStalkback DEFAULT), mükerrer olurdu. -->
+        <item>@string/shortcut_direction_up</item>
+        <item>@string/shortcut_direction_down</item>
+        <item>@string/title_edittext_breakout_start_selection_mode</item>
+        <item>@string/title_edittext_breakout_end_selection_mode</item>
+        <item>@string/shortcut_bildirim_temizle</item>
+        <!-- Kronometre ve zamanlayici (2026-09-03) - values ile AYNI SIRADA. -->
+        <item>@string/shortcut_start_stopwatch</item>
+        <item>@string/shortcut_stopwatch_pause_resume</item>
+        <item>@string/shortcut_start_timer</item>
+        <item>@string/shortcut_timer_pause_resume</item>
+        <item>@string/shortcut_speak_timer_status</item>
+        <!-- Ceviri (2026-09-05) - values ile AYNI SIRADA. -->
+        <item>@string/act_translate</item>
+        <item>@string/title_pref_translate_live</item>
+        <item>@string/act_swap_translation_languages</item>
+        <!-- OCR (2026-09-05) - values ile AYNI SIRADA. -->
+        <item>@string/act_ocr_screen</item>
+        <item>@string/act_ocr_focused</item>
+        <!-- Pano gecmisi (2026-09-05) - values ile AYNI SIRADA. -->
+        <item>@string/shortcut_clipboard_history</item>
+        <item>@string/shortcut_clear_clipboard_history</item>
+        <item>@string/ayrintili_metin_baslik</item>
+        <item>@string/shortcut_makro_kayit</item>
+        <item>@string/shortcut_son_soyleneni_kopyala</item>
+        <item>@string/shortcut_son_soyleneni_ekle</item>
+        <item>@string/shortcut_yapistir</item>
+        <!-- Betimleme / asistan / dikte (2026-09-05) - values ile AYNI SIRADA. -->
+        <item>@string/shortcut_describe_screen</item>
+        <item>@string/shortcut_describe_focused</item>
+        <item>@string/assistant_title</item>
+        <item>@string/shortcut_dictation</item>
+        <item>@string/shortcut_suspend_resume</item>
+        <item>@string/shortcut_quick_settings</item>
+        <item>@string/shortcut_text_select</item>
+        <item>@string/shortcut_text_select_cancel</item>
+        <!-- Medya ve cagri (2026-09-14) - values ile AYNI SIRADA. -->
+        <item>@string/shortcut_media_call</item>
+        <item>@string/shortcut_media_previous</item>
+        <item>@string/shortcut_media_next</item>
+<item>@string/shortcut_media_fast_forward</item>
+<item>@string/shortcut_media_rewind</item>
+<item>@string/shortcut_call_answer</item>
+<item>@string/shortcut_call_end</item>
+<item>@string/shortcut_game_mode</item>
+        <!-- Duzenleme kipi (2026-09-23): otomatik gecis KAPALIYKEN metin kutusunda
+             duzenleme hareketlerine elle girmek icin. -->
+        <item>@string/shortcut_duzenleme_moduna_gir</item>
+        <!-- Dim screen and TTS engine switching (2026-10-20) - same order as values. -->
+        <item>@string/shortcut_dim_screen</item>
+<item>@string/shortcut_pause_resume_speech</item>
+        <item>@string/shortcut_tts_next_engine</item>
+        <item>@string/shortcut_tts_default_engine</item>
+        <!-- Lock screen (2026-10-22) - same order as values. -->
+        <item>@string/shortcut_lock_screen</item>
+        <item>@string/shortcut_braille_keyboard</item>
+        <item>@string/shortcut_language_menu</item>
+        <item>@string/shortcut_pass_through</item>
+<item>@string/shortcut_detailed_focus</item>
+<item>@string/shortcut_next_profile</item>
+        <!-- Status bar information (2026-10-26): was fixed to two-finger triple tap. -->
+        <item>@string/information_center_title</item>
+        <!-- 🔴 "Uygulama baslat" BU LISTEDEN CIKARILDI (2026-10-03 kullanici karari:
+             "eylemler arasinda uygulama baslat var ama boyle olmamali, bir hareket
+             secince uygulama mi islev mi diye sormali"). Artik jeste dokununca ONCE
+             tur soruluyor (BasicGesturesFragment.kaynakTuruSor); uygulama yolu o
+             sorudan gider, bu liste yalniz ISLEVLERI tasir.
+             Kaydedilen gercek deger yine "launch_app:<paket>" bicimindedir. -->
+    </string-array>
+    <string-array name="pref_shortcut_values" translatable="false">
+        <item>@string/shortcut_value_unassigned</item>
+        <item>@string/shortcut_value_previous</item>
+        <item>@string/shortcut_value_next</item>
+        <item>@string/shortcut_value_first_in_screen</item>
+        <item>@string/shortcut_value_last_in_screen</item>
+        <item>@string/shortcut_value_scroll_back</item>
+        <item>@string/shortcut_value_scroll_forward</item>
+        <item>@string/shortcut_value_previous_granularity</item>
+        <item>@string/shortcut_value_next_granularity</item>
+        <item>@string/shortcut_value_rotor_previous</item>
+        <item>@string/shortcut_value_rotor_next</item>
+<item>@string/shortcut_value_rotor_group_previous</item>
+<item>@string/shortcut_value_rotor_group_next</item>
+        <item>@string/shortcut_value_back</item>
+        <item>@string/shortcut_value_home</item>
+        <item>@string/shortcut_value_overview</item>
+        <item>@string/shortcut_value_notifications</item>
+        <item>@string/shortcut_value_talkback_breakout</item>
+        <item>@string/shortcut_value_local_breakout</item>
+        <item>@string/shortcut_value_read_from_top</item>
+        <item>@string/shortcut_value_read_from_current</item>
+        <!-- Yeni zengin eylemler (2026-08-21) - entries dizisiyle AYNI SIRADA -->
+        <item>@string/shortcut_value_quick_menu_previous</item>
+        <item>@string/shortcut_value_quick_menu_next</item>
+        <item>@string/shortcut_value_raw_scroll_forward</item>
+        <item>@string/shortcut_value_raw_scroll_backward</item>
+        <item>@string/shortcut_value_system_scroll</item>
+        <item>@string/shortcut_value_add_label</item>
+        <item>@string/shortcut_value_spell_last</item>
+        <!-- Yön fiskesi YUKARI/AŞAĞI (2026-08-23) - entries ile AYNI SIRADA. -->
+        <item>@string/value_direction_up</item>
+        <item>@string/value_direction_down</item>
+        <item>@string/shortcut_value_secim_modu_baslat</item>
+        <item>@string/shortcut_value_secim_modu_bitir</item>
+        <item>@string/shortcut_value_bildirim_temizle</item>
+        <!-- Kronometre ve zamanlayici (2026-09-03) - entries ile AYNI SIRADA. -->
+        <item>@string/shortcut_value_start_stopwatch</item>
+        <item>@string/shortcut_value_stopwatch_pause_resume</item>
+        <item>@string/shortcut_value_start_timer</item>
+        <item>@string/shortcut_value_timer_pause_resume</item>
+        <item>@string/shortcut_value_speak_timer_status</item>
+        <!-- Ceviri (2026-09-05) - entries ile AYNI SIRADA. -->
+        <item>@string/shortcut_value_translate</item>
+        <item>@string/shortcut_value_translate_live</item>
+        <item>@string/shortcut_value_translate_swap</item>
+        <!-- OCR (2026-09-05) - entries ile AYNI SIRADA. -->
+        <item>@string/shortcut_value_ocr_screen</item>
+        <item>@string/shortcut_value_ocr_focused</item>
+        <!-- Pano gecmisi (2026-09-05) - entries ile AYNI SIRADA. -->
+        <item>@string/shortcut_value_clipboard_history</item>
+        <item>@string/shortcut_value_clear_clipboard_history</item>
+        <item>@string/shortcut_value_ayrintili_metin</item>
+        <item>@string/shortcut_value_makro_kayit</item>
+        <item>@string/shortcut_value_son_soyleneni_kopyala</item>
+        <item>@string/shortcut_value_son_soyleneni_ekle</item>
+        <item>@string/shortcut_value_yapistir</item>
+        <!-- Betimleme / asistan / dikte (2026-09-05) - entries ile AYNI SIRADA. -->
+        <item>@string/shortcut_value_describe_screen</item>
+        <item>@string/shortcut_value_describe_focused</item>
+        <item>@string/shortcut_value_assistant</item>
+        <item>@string/shortcut_value_dictation</item>
+        <item>@string/shortcut_value_suspend_resume</item>
+        <item>@string/shortcut_value_quick_settings</item>
+        <item>@string/shortcut_value_text_select</item>
+        <item>@string/shortcut_value_text_select_cancel</item>
+        <!-- Medya ve cagri (2026-09-14) - entries ile AYNI SIRADA. -->
+        <item>@string/shortcut_value_media_call</item>
+        <item>@string/shortcut_value_media_previous</item>
+        <item>@string/shortcut_value_media_next</item>
+<item>@string/shortcut_value_media_fast_forward</item>
+<item>@string/shortcut_value_media_rewind</item>
+<item>@string/shortcut_value_call_answer</item>
+<item>@string/shortcut_value_call_end</item>
+<item>@string/shortcut_value_game_mode</item>
+        <!-- entries ile AYNI SIRADA. -->
+        <item>@string/shortcut_value_duzenleme_moduna_gir</item>
+        <!-- Same order as entries. -->
+        <item>@string/shortcut_value_dim_screen</item>
+<item>@string/shortcut_value_pause_resume_speech</item>
+        <item>@string/shortcut_value_tts_next_engine</item>
+        <item>@string/shortcut_value_tts_default_engine</item>
+        <item>@string/shortcut_value_lock_screen</item>
+        <item>@string/shortcut_value_braille_keyboard</item>
+        <item>@string/shortcut_value_language_menu</item>
+        <item>@string/shortcut_value_pass_through</item>
+<item>@string/shortcut_value_detailed_focus</item>
+<item>@string/shortcut_value_next_profile</item>
+        <item>@string/shortcut_value_status_info</item>
+        <!-- shortcut_value_launch_app BURADAN DA CIKARILDI: entries ile deger
+             dizisi birebir ayni sirada olmak zorunda, biri degisirse oteki de. -->
+    </string-array>
+    <!--
+      🔴 ORİJİNALDE BOŞTU (`<array name="pref_speech_rate_entries" />`) —
+      apktool çıktısında da öyle, bizim temizliğimiz değil. Ama kod bunu
+      `tts_rate_values` ile AYNI uzunlukta varsayıp indeksliyordu:
+          FailoverTextToSpeech.updateTtsRate -> TtsRateEntries[i]
+          ArrayIndexOutOfBoundsException: length=0; index=5
+      Samsung'da bu metoda hiç ulaşılmadığı için fark edilmemiş.
+      tts_rate_values ile BİREBİR aynı sırada dolduruldu (aşağıya bakınız).
+    -->
+    <!-- Hizli fiske kipi. 🔴 entries ile values AYNI SIRADA kalmali. -->
+    <string-array name="hizli_fiske_entries" translatable="false">
+        <item>@string/hizli_fiske_kapali</item>
+        <item>@string/hizli_fiske_akilli</item>
+        <item>@string/hizli_fiske_hep</item>
+    </string-array>
+    <string-array name="hizli_fiske_values" translatable="false">
+        <item>kapali</item>
+        <item>akilli</item>
+        <item>hep</item>
+    </string-array>
+    <string-array name="pref_speech_rate_entries" translatable="false">
+        <item>%400</item>
+        <item>%350</item>
+        <item>%300</item>
+        <item>%250</item>
+        <item>%200</item>
+        <item>%150</item>
+        <item>%100</item>
+        <item>%80</item>
+        <item>%60</item>
+    </string-array>
+    <string-array name="pref_speech_rate_values" translatable="false">
+        <item>400</item>
+        <item>350</item>
+        <item>300</item>
+        <item>250</item>
+        <item>200</item>
+        <item>150</item>
+        <item>100</item>
+        <item>80</item>
+        <item>60</item>
+    </string-array>
+    <string-array name="pref_speech_volume_values" translatable="false">
+        <item>100</item>
+        <item>75</item>
+        <item>50</item>
+        <item>25</item>
+    </string-array>
+    <string-array name="pref_tap_sensitivity_entries" translatable="false">
+        <item>@string/tap_sensitivity_high</item>
+        <item>@string/tap_sensitivity_medium</item>
+        <item>@string/tap_sensitivity_low</item>
+        <item>@string/tap_sensitivity_lowest</item>
+    </string-array>
+    <string-array name="pref_tap_sensitivity_values" translatable="false">
+        <item>@string/tap_sensitivity_value_high</item>
+        <item>@string/tap_sensitivity_value_medium</item>
+        <item>@string/tap_sensitivity_value_low</item>
+        <item>@string/tap_sensitivity_value_lowest</item>
+    </string-array>
+    <!-- Vibration intensity (2026-10-22): index into FeedbackControllerApp's level tables. -->
+    <string-array name="pref_vibration_intensity_entries" translatable="false">
+        <item>@string/vibration_intensity_light</item>
+        <item>@string/vibration_intensity_normal</item>
+        <item>@string/vibration_intensity_strong</item>
+        <item>@string/vibration_intensity_strongest</item>
+    </string-array>
+    <string-array name="pref_vibration_intensity_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </string-array>
+<!-- Braille display typing path: TypingMode.VALUE_AUTO / VALUE_KEYBOARD. -->
+<string-array name="pref_braille_display_typing_entries" translatable="false">
+<item>@string/braille_display_typing_auto</item>
+<item>@string/braille_display_typing_keyboard</item>
+</string-array>
+<string-array name="pref_braille_display_typing_values" translatable="false">
+<item>auto</item>
+<item>keyboard</item>
+</string-array>
+    <!-- Progress bar announcements (2026-10-22): ProgressBarFormatter MODE_* values. -->
+    <string-array name="pref_progress_mode_entries" translatable="false">
+        <item>@string/progress_mode_automatic</item>
+        <item>@string/progress_mode_sound_only</item>
+        <item>@string/progress_mode_sound_and_speech</item>
+        <item>@string/progress_mode_speech_only</item>
+        <item>@string/progress_mode_off</item>
+    </string-array>
+    <string-array name="pref_progress_mode_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+    </string-array>
+    <!-- Element description order (2026-10-23): DescriptionParts ORDER_* values. -->
+    <string-array name="pref_node_desc_order_entries" translatable="false">
+        <item>@string/node_desc_order_default</item>
+        <item>@string/node_desc_order_name_type_state</item>
+        <item>@string/node_desc_order_type_name_state</item>
+        <item>@string/node_desc_order_state_name_type</item>
+    </string-array>
+    <string-array name="pref_node_desc_order_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </string-array>
+    <!-- Punctuation pauses (2026-10-23): PunctuationPause MODE_* values. -->
+    <string-array name="pref_punctuation_pause_entries" translatable="false">
+        <item>@string/punctuation_pause_natural</item>
+        <item>@string/punctuation_pause_short</item>
+        <item>@string/punctuation_pause_none</item>
+    </string-array>
+    <string-array name="pref_punctuation_pause_values" translatable="false">
+        <item>2</item>
+        <item>1</item>
+        <item>0</item>
+    </string-array>
+    <!-- Time format (2026-10-22): values are the strings DateTimeUtils already parses. -->
+    <string-array name="pref_time_feedback_format_entries" translatable="false">
+        <item>@string/pref_time_feedback_format_system</item>
+        <item>@string/pref_time_feedback_format_12_hour</item>
+        <item>@string/pref_time_feedback_format_24_hour</item>
+    </string-array>
+    <string-array name="pref_time_feedback_format_values" translatable="false">
+        <item>@string/pref_time_feedback_format_values_undefined</item>
+        <item>@string/pref_time_feedback_format_values_12_hour</item>
+        <item>@string/pref_time_feedback_format_values_24_hour</item>
+    </string-array>
+    <integer-array name="tts_rate_values">
+        <item>400</item>
+        <item>350</item>
+        <item>300</item>
+        <item>250</item>
+        <item>200</item>
+        <item>150</item>
+        <item>100</item>
+        <item>80</item>
+        <item>60</item>
+    </integer-array>
+
+    <!-- Genel bölümü (F6b, 2026-08-25): gece kipi seçenekleri. -->
+    <string-array name="pref_night_mode_entries">
+        <item>Follow system</item>
+        <item>Light</item>
+        <item>Dark</item>
+    </string-array>
+    <string-array name="pref_night_mode_values" translatable="false">
+        <item>system</item>
+        <item>light</item>
+        <item>dark</item>
+    </string-array>
+
+    <!-- Okuma kontrolleri (Görev 4, 2026-08-27): web dışı granülerlik seçimi.
+         🔴 values/defaults translatable="false": CursorGranularity enum
+         adlarıyla .equals() karşılaştırılıyor. -->
+    <string-array name="pref_okuma_kontrolleri_entries" translatable="false">
+        <item>@string/granularity_character</item>
+        <item>@string/granularity_word</item>
+        <item>@string/granularity_line</item>
+        <item>@string/granularity_paragraph</item>
+        <item>@string/granularity_page</item>
+        <item>@string/act_translate</item>
+        <item>@string/reading_stop_clipboard</item>
+        <item>@string/reading_stop_clipboard_history</item>
+        <item>@string/granularity_native_heading</item>
+        <item>@string/granularity_native_control</item>
+        <item>@string/granularity_native_link</item>
+        <item>@string/granularity_table_row</item>
+        <item>@string/granularity_table_column</item>
+    </string-array>
+    <!-- 🔴 entries / values / defaults HİZALI kalmalı: aynı sıradaki üç dizi tek bir öğeyi
+         tarif eder. Yeni durak eklerken CursorGranularityManager.OKUMA_KONTROLU_SURUMU de
+         yükseltilmeli, yoksa kayıtlı seçimi olan kullanıcıda öğe SESSİZCE elenir. -->
+    <string-array name="pref_okuma_kontrolleri_values" translatable="false">
+        <item>CHARACTER</item>
+        <item>WORD</item>
+        <item>LINE</item>
+        <item>PARAGRAPH</item>
+        <item>PAGE</item>
+        <item>TRANSLATION</item>
+        <item>CLIPBOARD</item>
+        <item>CLIPBOARD_HISTORY</item>
+        <item>HEADING</item>
+        <item>CONTROL</item>
+        <item>LINK</item>
+        <item>ROW</item>
+        <item>COLUMN</item>
+    </string-array>
+    <string-array name="pref_okuma_kontrolleri_defaults" translatable="false">
+        <item>CHARACTER</item>
+        <item>WORD</item>
+        <item>LINE</item>
+        <item>PARAGRAPH</item>
+        <item>TRANSLATION</item>
+        <item>CLIPBOARD</item>
+        <item>CLIPBOARD_HISTORY</item>
+        <item>HEADING</item>
+        <item>CONTROL</item>
+        <item>LINK</item>
+        <item>ROW</item>
+        <item>COLUMN</item>
+    </string-array>
+
+    <!-- Genel menü (Görev 5, 2026-08-27): global_context_menu.xml'deki 7 gerçek
+         eylem (tıklama işleyicisi olanlar). quick_navigation menuden tamamen SOKULDU (2026-08-28):
+         bir menü eylemi değil, radyal menüde jog-dial alt menüsünü barındıran kap;
+         ContextMenuItemClickProcessor'da tıklama işleyicisi yok. -->
+    <string-array name="pref_genel_menu_entries" translatable="false">
+        <item>@string/shortcut_read_from_top</item>
+        <item>@string/shortcut_read_from_current</item>
+        <item>@string/shortcut_start_stopwatch</item>
+        <item>@string/shortcut_stopwatch_pause_resume</item>
+        <item>@string/shortcut_start_timer</item>
+        <item>@string/shortcut_timer_pause_resume</item>
+        <item>@string/shortcut_speak_timer_status</item>
+        <item>@string/global_menu_speak_time</item>
+        <item>@string/title_global_menu_edit_app_dictionary</item>
+        <item>@string/title_pref_translate_live</item>
+        <item>@string/shortcut_son_soyleneni_kopyala</item>
+        <item>@string/shortcut_son_soyleneni_ekle</item>
+        <item>@string/shortcut_clipboard_history</item>
+        <item>@string/ayrintili_metin_baslik</item>
+        <item>@string/shortcut_makro_kayit</item>
+        <item>@string/assistant_title</item>
+        <item>@string/title_pref_eklentiler</item>
+        <item>@string/shortcut_dim_screen</item>
+        <item>@string/shortcut_lock_screen</item>
+        <item>@string/shortcut_repeat_last_utterance</item>
+        <item>@string/shortcut_spell_last_utterance</item>
+        <item>@string/shortcut_pause_feedback</item>
+        <item>@string/talkback_preferences_title</item>
+        <item>@string/tts_preferences_title</item>
+    </string-array>
+    <string-array name="pref_genel_menu_values" translatable="false">
+        <item>read_from_top</item>
+        <item>read_from_current</item>
+        <item>stopwatch</item>
+        <item>stopwatch_pause</item>
+        <item>timer</item>
+        <item>timer_pause</item>
+        <item>timer_status</item>
+        <item>speak_time</item>
+        <item>sozluk</item>
+        <item>translate_live</item>
+        <item>kopyala</item>
+        <item>ek_kopyala</item>
+        <item>clipboard_history</item>
+        <item>ayrintili_metin</item>
+        <item>makro_kayit</item>
+        <item>assistant</item>
+        <item>eklentiler</item>
+        <item>dim_screen</item>
+        <item>lock_screen</item>
+        <item>repeat_last_utterance</item>
+        <item>spell_last_utterance</item>
+        <item>pause_feedback</item>
+        <item>talkback_settings</item>
+        <item>tts_settings</item>
+    </string-array>
+    <string-array name="pref_genel_menu_defaults" translatable="false">
+        <item>read_from_top</item>
+        <item>read_from_current</item>
+        <item>stopwatch</item>
+        <item>stopwatch_pause</item>
+        <item>timer</item>
+        <item>timer_pause</item>
+        <item>timer_status</item>
+        <item>speak_time</item>
+        <item>sozluk</item>
+        <item>translate_live</item>
+        <item>kopyala</item>
+        <item>ek_kopyala</item>
+        <item>clipboard_history</item>
+        <item>ayrintili_metin</item>
+        <item>makro_kayit</item>
+        <item>assistant</item>
+        <item>eklentiler</item>
+        <item>dim_screen</item>
+        <item>lock_screen</item>
+        <item>repeat_last_utterance</item>
+        <item>spell_last_utterance</item>
+        <item>pause_feedback</item>
+        <item>talkback_settings</item>
+        <item>tts_settings</item>
+    </string-array>
+    <string-array name="pref_konusma_kanali_entries" translatable="false">
+        <item>@string/value_stream_accessibility</item>
+        <item>@string/value_stream_notification</item>
+        <item>@string/value_stream_ring</item>
+        <item>@string/value_stream_system</item>
+        <item>@string/value_stream_music</item>
+    </string-array>
+    <string-array name="pref_konusma_kanali_values" translatable="false">
+        <item>ERISILEBILIRLIK</item>
+        <item>BILDIRIM</item>
+        <item>ZIL</item>
+        <item>SISTEM</item>
+        <item>MEDYA</item>
+    </string-array>
+
+    <string-array name="pref_metin_shortcut_entries" translatable="false">
+        <item>@string/shortcut_unassigned</item>
+        <item>@string/title_edittext_gesture_cut</item>
+        <item>@string/title_edittext_gesture_copy</item>
+        <item>@string/title_edittext_gesture_paste</item>
+        <item>@string/shortcut_metin_tumunu_sec</item>
+        <item>@string/title_edittext_breakout_move_to_beginning</item>
+        <item>@string/title_edittext_breakout_move_to_end</item>
+        <item>@string/shortcut_metin_onceki_kelime</item>
+        <item>@string/shortcut_metin_sonraki_kelime</item>
+        <item>@string/shortcut_metin_onceki_cumle</item>
+        <item>@string/shortcut_metin_sonraki_cumle</item>
+        <item>@string/shortcut_metin_onceki_paragraf</item>
+        <item>@string/shortcut_metin_sonraki_paragraf</item>
+        <item>@string/shortcut_metin_imlec_karakter</item>
+        <item>@string/shortcut_metin_imlec_kelime</item>
+        <item>@string/shortcut_metin_tumunu_kopyala</item>
+        <item>@string/shortcut_metin_ek_kopyala</item>
+        <item>@string/shortcut_direction_up</item>
+        <item>@string/shortcut_direction_down</item>
+        <item>@string/shortcut_metin_onceki_karakter</item>
+        <item>@string/shortcut_metin_sonraki_karakter</item>
+        <item>@string/shortcut_metin_satir_basi</item>
+        <item>@string/shortcut_metin_satir_sonu</item>
+        <item>@string/shortcut_dictation</item>
+        <item>@string/shortcut_clear_edit_text</item>
+        <item>@string/shortcut_duzenleme_modundan_cik</item>
+        <!-- Selection mode on/off: the old fixed action of two-finger double tap and hold,
+             a text-field action, so it belongs in this list (2026-10-26). -->
+        <item>@string/braille_act_selection_mode</item>
+        <!-- Ceviri ve klavye (kullanici istegi 2026-11-02): yazarken de erisilsin diye
+             duzenleme hareketlerine atanabilir. Ceviri eylemleri genel dagiticida
+             (GestureControllerApp.performAction) zaten taniniyor. -->
+        <item>@string/act_translate</item>
+        <item>@string/title_pref_translate_live</item>
+        <item>@string/act_swap_translation_languages</item>
+        <item>@string/braille_act_close_keyboard</item>
+<!-- Back (2026-11-25): default of two-finger up then down here too. Same order as values. -->
+<item>@string/shortcut_back</item>
+    </string-array>
+
+    <string-array name="pref_metin_shortcut_values" translatable="false">
+        <item>@string/shortcut_value_unassigned</item>
+        <item>@string/shortcut_value_metin_kes</item>
+        <item>@string/shortcut_value_metin_kopyala</item>
+        <item>@string/shortcut_value_metin_yapistir</item>
+        <item>@string/shortcut_value_metin_tumunu_sec</item>
+        <item>@string/shortcut_value_metin_basa_git</item>
+        <item>@string/shortcut_value_metin_sona_git</item>
+        <item>@string/shortcut_value_metin_onceki_kelime</item>
+        <item>@string/shortcut_value_metin_sonraki_kelime</item>
+        <item>@string/shortcut_value_metin_onceki_cumle</item>
+        <item>@string/shortcut_value_metin_sonraki_cumle</item>
+        <item>@string/shortcut_value_metin_onceki_paragraf</item>
+        <item>@string/shortcut_value_metin_sonraki_paragraf</item>
+        <item>@string/shortcut_value_metin_imlec_karakter</item>
+        <item>@string/shortcut_value_metin_imlec_kelime</item>
+        <item>@string/shortcut_value_metin_tumunu_kopyala</item>
+        <item>@string/shortcut_value_metin_ek_kopyala</item>
+        <item>@string/value_direction_up</item>
+        <item>@string/value_direction_down</item>
+        <item>@string/shortcut_value_metin_onceki_karakter</item>
+        <item>@string/shortcut_value_metin_sonraki_karakter</item>
+        <item>@string/shortcut_value_metin_satir_basi</item>
+        <item>@string/shortcut_value_metin_satir_sonu</item>
+        <item>@string/shortcut_value_metin_dikte</item>
+        <item>@string/shortcut_value_clear_edit_text</item>
+        <item>@string/shortcut_value_duzenleme_modundan_cik</item>
+        <item>@string/shortcut_value_selection_mode</item>
+        <item>@string/shortcut_value_translate</item>
+        <item>@string/shortcut_value_translate_live</item>
+        <item>@string/shortcut_value_translate_swap</item>
+        <item>@string/shortcut_value_metin_klavyeyi_kapat</item>
+<item>@string/shortcut_value_back</item>
+    </string-array>
+
+    <string-array name="pref_bildirim_hiz_entries" translatable="false">
+        <item>0.5x</item><item>0.75x</item><item>1.0x</item><item>1.25x</item>
+        <item>1.5x</item><item>2.0x</item><item>3.0x</item><item>4.0x</item>
+    </string-array>
+    <string-array name="pref_bildirim_hiz_values" translatable="false">
+        <item>0.5</item><item>0.75</item><item>1.0</item><item>1.25</item>
+        <item>1.5</item><item>2.0</item><item>3.0</item><item>4.0</item>
+    </string-array>
+
+    <string-array name="pref_bildirim_perde_entries" translatable="false">
+        <item>0.5x</item><item>0.75x</item><item>1.0x</item><item>1.25x</item>
+        <item>1.5x</item><item>2.0x</item>
+    </string-array>
+    <string-array name="pref_bildirim_perde_values" translatable="false">
+        <item>0.5</item><item>0.75</item><item>1.0</item><item>1.25</item>
+        <item>1.5</item><item>2.0</item>
+    </string-array>
+
+    <string-array name="pref_bildirim_kanal_entries" translatable="false">
+        <item>@string/bildirim_kanal_varsayilan</item>
+        <item>@string/value_stream_accessibility</item>
+        <item>@string/value_stream_notification</item>
+        <item>@string/value_stream_ring</item>
+        <item>@string/value_stream_system</item>
+        <item>@string/value_stream_music</item>
+    </string-array>
+    <string-array name="pref_bildirim_kanal_values" translatable="false">
+        <item>-1</item><item>10</item><item>5</item><item>2</item><item>1</item><item>3</item>
+    </string-array>
+    <string-array name="pref_notification_stream_entries" translatable="false">
+    <item>@string/notification_stream_default</item>
+    <item>@string/audio_stream_accessibility</item>
+    <item>@string/audio_stream_music</item>
+    <item>@string/audio_stream_ring</item>
+    <item>@string/audio_stream_notification</item>
+  </string-array>
+    <string-array name="pref_notification_stream_values" translatable="false">
+    <item>-1</item>
+    <item>10</item>
+    <item>3</item>
+    <item>2</item>
+    <item>5</item>
+  </string-array>
+    <string-array name="pref_talking_clock_greeting_mode_entries" translatable="false">
+        <item>@string/talking_clock_greeting_mode_segment</item>
+        <item>@string/talking_clock_greeting_mode_firstdaily</item>
+        <item>@string/talking_clock_greeting_mode_both</item>
+    </string-array>
+    <string-array name="pref_talking_clock_greeting_mode_values" translatable="false">
+    <item>segment</item>
+    <item>firstdaily</item>
+    <item>both</item>
+  </string-array>
+    <string-array name="pref_talking_clock_interval_entries" translatable="false">
+        <item>@string/talking_clock_interval_off</item>
+        <item>@string/talking_clock_interval_15</item>
+        <item>@string/talking_clock_interval_30</item>
+        <item>@string/talking_clock_interval_60</item>
+        <item>@string/talking_clock_interval_120</item>
+    </string-array>
+    <string-array name="pref_talking_clock_interval_values" translatable="false">
+    <item>0</item>
+    <item>15</item>
+    <item>30</item>
+    <item>60</item>
+    <item>120</item>
+  </string-array>
+    <string-array name="pref_stopwatch_interval_entries" translatable="false">
+        <item>@string/timer_interval_off</item>
+        <item>@string/timer_interval_1s</item>
+        <item>@string/timer_interval_10s</item>
+        <item>@string/timer_interval_15s</item>
+        <item>@string/timer_interval_30s</item>
+        <item>@string/timer_interval_1m</item>
+        <item>@string/timer_interval_5m</item>
+        <item>@string/timer_interval_15m</item>
+    </string-array>
+    <string-array name="pref_stopwatch_interval_values" translatable="false">
+    <item>0</item>
+    <item>1000</item>
+    <item>10000</item>
+    <item>15000</item>
+    <item>30000</item>
+    <item>60000</item>
+    <item>300000</item>
+    <item>900000</item>
+  </string-array>
+    <string-array name="pref_timer_countdown_window_entries" translatable="false">
+        <item>@string/timer_countdown_off</item>
+        <item>@string/timer_countdown_5s</item>
+        <item>@string/timer_countdown_10s</item>
+        <item>@string/timer_countdown_15s</item>
+    </string-array>
+    <string-array name="pref_timer_countdown_window_values" translatable="false">
+    <item>0</item>
+    <item>5000</item>
+    <item>10000</item>
+    <item>15000</item>
+  </string-array>
+    <string-array name="pref_timer_duration_entries" translatable="false">
+        <item>@string/timer_duration_1m</item>
+        <item>@string/timer_duration_3m</item>
+        <item>@string/timer_duration_5m</item>
+        <item>@string/timer_duration_10m</item>
+        <item>@string/timer_duration_15m</item>
+        <item>@string/timer_duration_30m</item>
+        <item>@string/timer_duration_1h</item>
+        <item>@string/timer_duration_custom</item>
+    </string-array>
+    <string-array name="pref_timer_duration_values" translatable="false">
+    <item>60000</item>
+    <item>180000</item>
+    <item>300000</item>
+    <item>600000</item>
+    <item>900000</item>
+    <item>1800000</item>
+    <item>3600000</item>
+    <item>-1</item>
+  </string-array>
+    <string-array name="pref_timer_interval_entries" translatable="false">
+        <item>@string/timer_interval_off</item>
+        <item>@string/timer_interval_30s</item>
+        <item>@string/timer_interval_1m</item>
+        <item>@string/timer_interval_5m</item>
+    </string-array>
+    <string-array name="pref_timer_interval_values" translatable="false">
+    <item>0</item>
+    <item>30000</item>
+    <item>60000</item>
+    <item>300000</item>
+  </string-array>
+    <string-array name="pref_stream_reading_queue_mode_entries" translatable="false">
+        <item>@string/stream_reading_queue_add</item>
+        <item>@string/stream_reading_queue_flush</item>
+        <item>@string/stream_reading_queue_limited</item>
+    </string-array>
+    <string-array translatable="false" name="pref_stream_reading_queue_mode_values">
+        <item>add</item>
+        <item>flush</item>
+        <item>limited</item>
+    </string-array>
+    <string-array name="pref_punctuation_entries" translatable="false">
+        <item>@string/punctuation_all</item>
+        <item>@string/punctuation_most</item>
+        <item>@string/punctuation_some</item>
+    </string-array>
+    <string-array name="pref_punctuation_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="pref_translate_engine_entries" translatable="false">
+        <item>@string/translate_engine_yandex</item>
+        <item>@string/translate_engine_google</item>
+        <item>@string/translate_engine_offline</item>
+    </string-array>
+    <string-array name="pref_translate_engine_values" translatable="false">
+        <item>yandex</item>
+        <item>google</item>
+        <item>offline</item>
+    </string-array>
+    <string-array name="ocr_engine_entries" translatable="false">
+        <item>@string/ocr_engine_ml_kit</item>
+        <item>@string/ocr_engine_tesseract</item>
+    </string-array>
+    <string-array name="ocr_engine_values" translatable="false">
+        <item>ml_kit</item>
+        <item>tesseract</item>
+    </string-array>
+    <string-array name="assistant_alarm_keywords">
+        <item>alarm</item>
+    </string-array>
+    <string-array name="assistant_battery_phrases">
+        <item>battery</item><item>charge level</item>
+    </string-array>
+    <string-array name="assistant_call_keywords">
+        <item>call</item><item>dial</item>
+    </string-array>
+    <string-array name="assistant_no_keywords">
+        <item>no</item><item>cancel</item>
+    </string-array>
+    <string-array name="assistant_open_keywords">
+        <item>open</item><item>start</item><item>launch</item>
+    </string-array>
+    <string-array name="assistant_time_phrases">
+        <item>what time</item><item>time is it</item>
+    </string-array>
+    <string-array name="assistant_yes_keywords">
+        <item>yes</item><item>confirm</item><item>ok</item>
+    </string-array>
+    <string-array name="ai_engine_entries" translatable="false">
+        <item>@string/pref_ai_engine_gemini</item>
+        <item>@string/pref_ai_engine_gemma</item>
+    </string-array>
+    <string-array name="ai_engine_values" translatable="false">
+        <item>gemini</item>
+        <item>gemma</item>
+    </string-array>
+    <string-array name="gemma_backend_entries" translatable="false">
+        <item>@string/pref_gemma_backend_cpu</item>
+        <item>@string/pref_gemma_backend_gpu</item>
+    </string-array>
+    <string-array name="gemma_backend_values" translatable="false">
+        <item>cpu</item>
+        <item>gpu</item>
+    </string-array>
+    <string-array name="gemma_model_entries" translatable="false">
+        <item>@string/pref_gemma_model_e2b</item>
+        <item>@string/pref_gemma_model_e4b</item>
+    </string-array>
+    <string-array name="gemma_model_values" translatable="false">
+        <item>e2b</item>
+        <item>e4b</item>
+    </string-array>
+    <!-- Emoji reading mode (EmojiManager.MODE_*). Values are stored: never rename them. -->
+    <string-array name="pref_emoji_reading_mode_entries" translatable="false">
+        <item>@string/value_emoji_reading_dictionary</item>
+        <item>@string/value_emoji_reading_tts</item>
+        <item>@string/disabled</item>
+    </string-array>
+    <string-array name="pref_emoji_reading_mode_values" translatable="false">
+        <item>dictionary</item>
+        <item>tts</item>
+        <item>off</item>
+    </string-array>
+    <string-array name="pref_dictation_engine_entries" translatable="false">
+        <item>@string/dictation_engine_vosk</item>
+        <item>@string/dictation_engine_google</item>
+    </string-array>
+    <string-array name="pref_dictation_engine_values" translatable="false">
+        <item>vosk</item>
+        <item>google_ime</item>
+    </string-array>
+    <string-array name="pref_gemini_model_preset_entries" translatable="false">
+        <item>@string/pref_gemini_model_fast_label</item>
+        <item>@string/pref_gemini_model_balanced_label</item>
+        <item>@string/pref_gemini_model_quality_label</item>
+        <item>@string/pref_gemini_model_custom_label</item>
+    </string-array>
+    <string-array name="pref_gemini_model_preset_values" translatable="false">
+        <item>fast</item>
+        <item>balanced</item>
+        <item>quality</item>
+        <item>custom</item>
+    </string-array>
+    <string-array name="pref_nav_activation_entries" translatable="false">
+        <item>@string/nav_activation_double_tap</item>
+        <item>@string/nav_activation_lift</item>
+        <item>@string/nav_activation_direct</item>
+    </string-array>
+    <string-array name="pref_nav_activation_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+    </string-array>
+    <string-array name="pref_typing_types_entries" translatable="false">
+        <item>@string/value_type_confirmation_double_tap</item>
+        <item>@string/value_type_confirmation_lift_to_type</item>
+        <item>@string/value_type_confirmation_lift_to_type_for_any_key</item>
+        <item>@string/value_type_confirmation_direct_touch</item>
+    </string-array>
+    <string-array name="pref_typing_types_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </string-array>
+
+    <!-- BRAILLE KLAVYE (cpp_reader portu, 2026-09-14) -->
+    <string-array name="pref_braille_echo_entries" translatable="false">
+        <item>@string/braille_echo_off</item>
+        <item>@string/braille_echo_chars</item>
+        <item>@string/braille_echo_words</item>
+        <item>@string/braille_echo_both</item>
+    </string-array>
+    <string-array name="pref_braille_echo_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </string-array>
+    <string-array name="pref_braille_touchboard_type_entries" translatable="false">
+        <item>@string/braille_mode_automatic</item>
+        <item>@string/braille_mode_screen_away</item>
+        <item>@string/braille_mode_tabletop</item>
+    </string-array>
+    <string-array name="pref_braille_touchboard_type_values" translatable="false">
+        <item>2</item>
+        <item>0</item>
+        <item>1</item>
+    </string-array>
+
+    <!-- ===================================================================
+         VoIP CAGRI DUGMELERI (2026-10-18)
+
+         TelecomManager self-managed cagrilari gormez (WhatsApp, Telegram,
+         Signal...). O cagrilarda tek yol EKRANDAKI dugmeye basmaktir; bu
+         listeler onu bulur. Eslesme `contains` ile yapilir.
+
+         🔴 "end" GIBI KISA PARCA YAZILMAZ: "Send message" icinde de gecer ve
+         mesaj gonderme dugmesi cagri sonlandirma sanilir. Parcalar, baska bir
+         baglamda gecmeyecek kadar UZUN tutulur.
+         =================================================================== -->
+
+    <!-- Ekran taramasinin acilabilecegi paketler. Pakette gecen bir PARCA
+         yeterlidir: "com.whatsapp" hem com.whatsapp'i hem com.whatsapp.w4b'yi
+         yakalar. Yeni uygulama eklemek icin tek satir yeter. -->
+    <string-array name="voip_paketleri" translatable="false">
+        <item>com.whatsapp</item>
+        <item>org.telegram</item>
+        <item>org.thoughtcrime.securesms</item>
+        <item>com.facebook.orca</item>
+        <item>com.facebook.mlite</item>
+        <item>com.instagram.android</item>
+        <item>com.viber.voip</item>
+        <item>com.skype</item>
+        <item>com.microsoft.teams</item>
+        <item>com.google.android.apps.tachyon</item>
+        <item>us.zoom.videomeetings</item>
+        <item>com.discord</item>
+        <item>com.imo.android</item>
+        <item>im.thebot.messenger</item>
+        <item>jp.naver.line.android</item>
+        <item>com.tencent.mm</item>
+        <item>ru.ok.messages</item>
+        <item>com.bbm</item>
+    </string-array>
+
+    <!-- viewIdResourceName parcalari: DILDEN BAGIMSIZ, asil dayanak. -->
+    <string-array name="voip_id_yanitla" translatable="false">
+        <item>accept_call</item>
+        <item>call_accept</item>
+        <item>answer_call</item>
+        <item>call_answer</item>
+        <item>accept_incoming</item>
+        <item>incoming_accept</item>
+        <item>btn_accept</item>
+        <item>accept_btn</item>
+        <item>btn_answer</item>
+        <item>answer_btn</item>
+        <item>pickup</item>
+    </string-array>
+    <!-- Answer buttons that ignore ACTION_CLICK (it still reports true) but answer on a
+         real held touch. FULL view ids, matched exactly, so nothing else is affected.
+         com.whatsapp: device trace 2026-10-20, v405. -->
+    <string-array name="voip_id_uzun_bas" translatable="false">
+        <item>com.whatsapp:id/accept_incoming_call_view</item>
+    </string-array>
+    <string-array name="voip_id_bitir" translatable="false">
+        <item>end_call</item>
+        <item>call_end</item>
+        <item>hangup</item>
+        <item>hang_up</item>
+        <item>btn_end</item>
+        <item>end_btn</item>
+        <item>leave_call</item>
+        <item>call_leave</item>
+        <item>disconnect</item>
+    </string-array>
+    <!-- Reddetme YANITLAMAYI VETO EDER: gelen cagri ekraninda "geri cevir"
+         dugmesi de durur, karisirsa sihirli dokunus cagriyi keser. -->
+    <string-array name="voip_id_reddet" translatable="false">
+        <item>decline</item>
+        <item>reject</item>
+        <item>dismiss_call</item>
+        <item>ignore_call</item>
+    </string-array>
+
+    <!-- Icerik aciklamasi / metin anahtarlari: YEDEK yol. Kaynak adi bulunamazsa
+         kullanilir. Kullanicinin arayuz diliyle eslesmesi gerektigi icin cevrilir.
+         🔴 CEVIRIRKEN DIKKAT: bunlar gorunen metin DEGIL, ARAMA anahtaridir;
+         tam cumle degil, baska baglamda gecmeyecek en kisa ayirt edici parca
+         yazilir. Turkcede "ac" yazilamaz : "Hoparloru ac" dugmesine takilir. -->
+    <string-array name="voip_metin_yanitla">
+        <item>answer</item>
+        <item>accept</item>
+        <item>pick up</item>
+    </string-array>
+    <string-array name="voip_metin_bitir">
+        <item>end call</item>
+        <item>hang up</item>
+        <item>leave call</item>
+        <item>disconnect</item>
+    </string-array>
+    <string-array name="voip_metin_reddet">
+        <item>decline</item>
+        <item>reject</item>
+        <item>dismiss</item>
+        <item>ignore</item>
+    </string-array>
+    <!-- Pano ayarlari: gecmis boyutu (deger = gorunen sayi). -->
+    <string-array name="pano_gecmis_boyutu_values" translatable="false">
+        <item>50</item>
+        <item>100</item>
+        <item>200</item>
+        <item>500</item>
+        <item>1000</item>
+    </string-array>
+<string-array name="pref_settings_layout_entries">
+<item>Tabbed</item>
+<item>Flat list</item>
+</string-array>
+<string-array name="pref_settings_layout_values" translatable="false">
+<item>tabbed</item>
+<item>flat</item>
+</string-array>
+<string-array name="pref_phonetic_mode_entries" translatable="false">
+<item>@string/phonetic_mode_letter</item>
+<item>@string/phonetic_mode_phonetic</item>
+<item>@string/phonetic_mode_both</item>
+</string-array>
+<string-array name="pref_phonetic_mode_values" translatable="false">
+<item>off</item>
+<item>phonetic</item>
+<item>both</item>
+</string-array>
+<!-- AI actions quick menu / rotor item: same order as AiActions.CATALOG. -->
+<string-array name="pref_ai_actions_entries">
+<item>@string/shortcut_describe_screen</item>
+<item>@string/shortcut_describe_focused</item>
+<item>@string/assistant_title</item>
+<item>@string/act_ocr_screen</item>
+<item>@string/act_ocr_focused</item>
+</string-array>
+<string-array name="pref_ai_actions_values" translatable="false">
+<item>@string/shortcut_value_describe_screen</item>
+<item>@string/shortcut_value_describe_focused</item>
+<item>@string/shortcut_value_assistant</item>
+<item>@string/shortcut_value_ocr_screen</item>
+<item>@string/shortcut_value_ocr_focused</item>
+</string-array>
+<string-array name="pref_menu_gorunumu_entries" translatable="false">
+<item>@string/menu_gorunumu_liste</item>
+<item>@string/menu_gorunumu_tablo</item>
+</string-array>
+<string-array name="pref_menu_gorunumu_values" translatable="false">
+<item>list</item>
+<item>table</item>
+</string-array>
+<string-array name="pref_menu_sutun_values" translatable="false">
+<item>2</item>
+<item>3</item>
+<item>4</item>
+</string-array>
+</resources>

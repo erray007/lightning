@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="html_input_to_desc_values">
+        <item>Knefel</item>
+        <item>Pole zaznaczyniŏ</item>
+        <item>Ôbier farby</item>
+        <item>Sztalowanie daty i godziny</item>
+        <item>Sztalowanie daty i godziny</item>
+        <item>Sztalowanie daty</item>
+        <item>Pole tekstu adresy e-mail</item>
+        <item>Ôbranie plikōw</item>
+        <item></item>
+        <item>Knefel</item>
+        <item>Sztalowanie miesiōnca</item>
+        <item>Pole tekstu liczbowe</item>
+        <item>Pole tekstu hasła</item>
+        <item>Knefel ôd radia</item>
+        <item>Suwak</item>
+        <item>Nuluj</item>
+        <item>Pole tekstu sznupanio</item>
+        <item>Knefel</item>
+        <item>Pole tekstu nōmeru mobilniŏka</item>
+        <item>Edytuj tekst</item>
+        <item>Pole tekstu zajty WWW</item>
+        <item>Sztalowanie tydnia roku</item>
+    </string-array>
+    <string-array name="html_role_to_desc_values">
+        <item>Alarm</item>
+        <item>Ôkiynko pop-up informacyji</item>
+        <item>Knefel</item>
+        <item>Pole zaznaczyniŏ</item>
+        <item>Menu roswijane</item>
+        <item>Ôkiynko pop-up przituplowanio</item>
+        <item>Kōmōrka siatki</item>
+        <item>Link</item>
+        <item>Protokōł</item>
+        <item>Pływajōncy tekst</item>
+        <item>Dings menu</item>
+        <item>Pole do ôznaczniŏ</item>
+        <item>Knefel ôd radia dingsu menu</item>
+        <item>Ôpcyje</item>
+        <item>Posek z postympym</item>
+        <item>Knefel ôd radia</item>
+        <item>Lista knefli ôd radia</item>
+        <item>Pŏsek posuwaniŏ</item>
+        <item>Suwak</item>
+        <item>Knefel pokryntła</item>
+        <item>Status</item>
+        <item>Karta</item>
+        <item>Panel kart</item>
+        <item>Pole tekstowe</item>
+        <item>Czasomiyrz</item>
+        <item>Pŏsek werkcojgōw</item>
+        <item>Etyketka</item>
+        <item>Dings strōmu</item>
+    </string-array>
+    <string-array name="html_tag_to_desc_values">
+        <item>Link</item>
+        <item>Nogōwek jedyn</item>
+        <item>Nogōwek dwa</item>
+        <item>Nogōwek trzi</item>
+        <item>Nogōwek sztyry</item>
+        <item>Nogōwek piyńć</item>
+        <item>Nogōwek szejś</item>
+        <item>Knefel</item>
+        <item>Menu roswijane</item>
+        <item>Tabulka</item>
+        <item>Pole tekstowe</item>
+    </string-array>
+    <string-array name="pref_night_mode_entries">
+        <item>Zgodnie z systemem</item>
+        <item>Jasny</item>
+        <item>Ciemny</item>
+    </string-array>
+    <string-array name="assistant_alarm_keywords">
+        <item>budzik</item>
+        <item>alarm</item>
+    </string-array>
+    <string-array name="assistant_battery_phrases">
+        <item>bateria</item>
+        <item>poziom naładowania</item>
+    </string-array>
+    <string-array name="assistant_call_keywords">
+        <item>zadzwoń</item>
+        <item>wybierz numer</item>
+    </string-array>
+    <string-array name="assistant_no_keywords">
+        <item>nie</item>
+        <item>anuluj</item>
+    </string-array>
+    <string-array name="assistant_open_keywords">
+        <item>otwórz</item>
+        <item>uruchom</item>
+        <item>włącz</item>
+    </string-array>
+    <string-array name="assistant_time_phrases">
+        <item>która godzina</item>
+        <item>jaka godzina</item>
+    </string-array>
+    <string-array name="assistant_yes_keywords">
+        <item>tak</item>
+        <item>potwierdź</item>
+        <item>ok</item>
+    </string-array>
+
+    <!-- VoIP cagri dugmesi arama anahtarlari (2026-10-18). Bunlar GORUNEN
+         metin degil, uygulamanin dugme etiketinde aranan parcalardir.
+         Ingilizce ogeler bilerek birlikte tasinir: bazi uygulamalar etiketi
+         cevirmiyor. Kisa/genel parca YAZILMAZ : Turkcede "ac" yazilsa
+         "Hoparloru ac" dugmesine takilirdi. -->
+    <string-array name="voip_metin_yanitla">
+        <item>odbierz</item>
+        <item>odpowiedz</item>
+        <item>przyjmij</item>
+        <item>answer</item>
+        <item>accept</item>
+        <item>pick up</item>
+    </string-array>
+    <string-array name="voip_metin_bitir">
+        <item>zakończ połączenie</item>
+        <item>zakończ rozmowę</item>
+        <item>rozłącz</item>
+        <item>opuść połączenie</item>
+        <item>end call</item>
+        <item>hang up</item>
+        <item>leave call</item>
+        <item>disconnect</item>
+    </string-array>
+    <string-array name="voip_metin_reddet">
+        <item>odrzuć</item>
+        <item>zignoruj</item>
+        <item>decline</item>
+        <item>reject</item>
+        <item>dismiss</item>
+        <item>ignore</item>
+    </string-array>
+<string-array name="pref_settings_layout_entries">
+<item>Karty</item>
+<item>Jedna lista</item>
+</string-array>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_pref_native_role_announce">Oznamte role newebových prvků</string>
+    <string name="summary_pref_native_role_announce">Vyberte, které role prvku budou oznámeny, když je zaměřen mimo webové stránky</string>
+    <string name="role_name_checkbox">Zaškrtávací políčko</string>
+    <string name="role_name_dropdown">Rozbalovací seznam</string>
+    <string name="role_name_edit_field">Textové pole</string>
+    <string name="role_name_switch">Přepínač</string>
+    <string name="role_name_slider">Posuvník</string>
+    <string name="role_name_table_row_column">Řádek a sloupec tabulky</string>
+</resources>

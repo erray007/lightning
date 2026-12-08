@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Genel -> Izinleri ayarla ekrani (IzinlerFragment). -->
+<resources>
+    <string name="izinler_baslik">İcazələri tənzimlə</string>
+    <string name="izinler_ozet">Tətbiqin istifadə etdiyi icazələri gör, nə üçün lazım olduğunu öyrən və ver</string>
+    <string name="izin_verildi">verilib</string>
+    <string name="izin_verilmedi">verilməyib</string>
+    <string name="izin_bildirim_erisimi">Bildiriş girişi</string>
+    <string name="izin_bildirim_erisimi_amac">Ekran açılanda gözləyən bildiriş sayını demək və sürətli menyudakı “Media seek” ilə oxunan medianı irəli-geri çəkmək üçün.</string>
+    <string name="izin_mikrofon">Mikrofon</string>
+    <string name="izin_mikrofon_amac">Diktə və assistentlə səsli danışıq üçün.</string>
+    <string name="izin_telefon">Telefon</string>
+    <string name="izin_telefon_amac">Zəngi jestlə cavablamaq və bitirmək, zəng zamanı düzgün davranmaq və status paneli məlumatında mobil şəbəkə növünü (4G, 5G) demək üçün.</string>
+    <string name="izin_bildirim_gosterme">Bildiriş göstərmə</string>
+    <string name="izin_bildirim_gosterme_amac">Ekran oxuyucu dayandırılanda onu yenidən başladan bildirişi göstərmək üçün.</string>
+    <string name="izin_rahatsiz_etmeyin">Narahat etməyin girişi</string>
+    <string name="izin_rahatsiz_etmeyin_amac">Sürətli menyudan zəng rejimini (səssiz, vibrasiya) dəyişmək üçün.</string>
+    <string name="izin_kesin_alarm">Zəngli saat və xatırlatmalar</string>
+    <string name="izin_kesin_alarm_amac">Danışan saatın saatbaşı xəbərdarlıqları tam vaxtında etməsi üçün.</string>
+    <string name="izin_sistem_ayarlari">Sistem parametrlərini dəyişmək</string>
+    <string name="izin_sistem_ayarlari_amac">Ekran pərdəsi açılanda ekran parlaqlığını da ən aşağıya endirmək üçün. Verilməsə də pərdə işləyir.</string>
+    <string name="izin_pil">Batareya optimallaşdırmasından kənarda saxlamaq</string>
+    <string name="izin_pil_amac">Telefonun ekran oxuyucunu arxa planda bağlamaması üçün. Verilməsi tövsiyə olunur.</string>
+    <string name="izin_guvenli_ayarlar">Təhlükəsiz parametrlər (yalnız kompüterdən)</string>
+    <string name="izin_guvenli_ayarlar_amac">Bəzi sistem əlçatanlıq parametrlərini birbaşa dəyişmək üçün. Yalnız kompüterdən adb əmri ilə verilə bilər; iki dəfə toxunanda əmr buferə kopyalanır. Verilməsə də tətbiq işləyir.</string>
+    <string name="izin_guvenli_ayarlar_kopyalandi">adb əmri buferə kopyalandı</string>
+    <string name="izin_uygulama_bilgisinden">Bu icazə əvvəl rədd edilib. Tətbiq məlumatı ekranındakı İcazələr bölməsindən verə bilərsiniz.</string>
+    <string name="izin_bildirim_erisimi_kisitli">Açar boz rəngdədirsə və açılmırsa: Tətbiq məlumatını açın, yuxarı sağdakı menyudan “Məhdud parametrlərə icazə ver”i seçin, sonra yenidən cəhd edin.</string>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="template_containers">
+        <item quantity="other">%1$sに%2$d件のアイテムを表示</item>
+        <item quantity="one">%1$sに%2$d件のアイテムを表示</item>
+    </plurals>
+    <plurals name="timer_unit_hours">
+        <item quantity="other">%d 時間</item>
+    </plurals>
+    <plurals name="timer_unit_minutes">
+        <item quantity="other">%d 分</item>
+    </plurals>
+    <plurals name="timer_unit_seconds">
+        <item quantity="other">%d 秒</item>
+    </plurals>
+    <plurals name="template_list_item_count">
+    <item quantity="one">%1$d 個のアイテム（%2$d 個を無視）</item>
+    <item quantity="other">%1$d 個のアイテム（%2$d 個を無視）</item>
+  </plurals>
+    <plurals name="template_list_row_count">
+    <item quantity="one">%1$d行</item>
+    <item quantity="other">%1$d行</item>
+  </plurals>
+    <plurals name="template_list_column_count">
+    <item quantity="one">%1$d列</item>
+    <item quantity="other">%1$d列</item>
+  </plurals>
+    <plurals name="template_list_total_count">
+    <item quantity="one">%1$d個のアイテム</item>
+    <item quantity="other">%1$d個のアイテム</item>
+  </plurals>
+<plurals name="bildirim_sayisi">
+<item quantity="other">%d 件の通知</item>
+</plurals>
+<plurals name="store_results">
+<item quantity="other">%1$d 個のプラグイン</item>
+</plurals>
+<plurals name="store_updating">
+<item quantity="other">%1$d 個のプラグインを更新中</item>
+</plurals>
+<plurals name="store_updates_available">
+<item quantity="other">%d 件のプラグイン更新があります</item>
+</plurals>
+<plurals name="store_updates_installed">
+<item quantity="other">%d 個のプラグインを更新しました</item>
+</plurals>
+</resources>

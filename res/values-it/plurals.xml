@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="template_containers">
+        <item quantity="other">%1$s con %2$d elementi visualizzati</item>
+        <item quantity="one">%1$s con %2$d elementi visualizzati</item>
+    </plurals>
+    <plurals name="timer_unit_hours">
+        <item quantity="one">%d ora</item>
+        <item quantity="other">%d ore</item>
+    </plurals>
+    <plurals name="timer_unit_minutes">
+        <item quantity="one">%d minuto</item>
+        <item quantity="other">%d minuti</item>
+    </plurals>
+    <plurals name="timer_unit_seconds">
+        <item quantity="one">%d secondo</item>
+        <item quantity="other">%d secondi</item>
+    </plurals>
+    <plurals name="template_list_item_count">
+    <item quantity="one">%1$d elemento, %2$d ignorato</item>
+    <item quantity="other">%1$d elementi, %2$d ignorati</item>
+  </plurals>
+    <plurals name="template_list_row_count">
+    <item quantity="one">%1$d riga</item>
+    <item quantity="other">%1$d righe</item>
+  </plurals>
+    <plurals name="template_list_column_count">
+    <item quantity="one">%1$d colonna</item>
+    <item quantity="other">%1$d colonne</item>
+  </plurals>
+    <plurals name="template_list_total_count">
+    <item quantity="one">%1$d elemento</item>
+    <item quantity="other">%1$d elementi</item>
+  </plurals>
+<plurals name="bildirim_sayisi">
+<item quantity="one">%d notifica</item>
+<item quantity="many">%d notifiche</item>
+<item quantity="other">%d notifiche</item>
+</plurals>
+<plurals name="store_results">
+<item quantity="one">%1$d plugin</item>
+<item quantity="many">%1$d plugin</item>
+<item quantity="other">%1$d plugin</item>
+</plurals>
+<plurals name="store_updating">
+<item quantity="one">Aggiornamento di %1$d plugin</item>
+<item quantity="many">Aggiornamento di %1$d plugin</item>
+<item quantity="other">Aggiornamento di %1$d plugin</item>
+</plurals>
+<plurals name="store_updates_available">
+<item quantity="one">%d aggiornamento plugin disponibile</item>
+<item quantity="many">%d aggiornamenti plugin disponibili</item>
+<item quantity="other">%d aggiornamenti plugin disponibili</item>
+</plurals>
+<plurals name="store_updates_installed">
+<item quantity="one">%d plugin aggiornato</item>
+<item quantity="many">%d plugin aggiornati</item>
+<item quantity="other">%d plugin aggiornati</item>
+</plurals>
+</resources>

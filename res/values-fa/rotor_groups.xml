@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="title_pref_rotor_grouping">گروه‌بندی پیمایش روتور</string>
+<string name="summary_pref_rotor_grouping">با سه انگشت به چپ یا راست بکشید تا بین گروه‌های روشن روتور جابه‌جا شوید. کشیدن سه انگشت به بالا یا پایین و روتور بین موارد گروه انتخاب‌شده حرکت می‌کنند</string>
+<string name="rotor_group_quick_menu">موارد منوی سریع</string>
+<string name="rotor_group_reading_controls">کنترل‌های خواندن</string>
+<string name="rotor_group_all">همه موارد</string>
+<string name="whats_new_channel">تازه‌ها</string>
+<string name="title_pref_rotor_groups">گروه‌های روتور</string>
+<string name="summary_pref_rotor_groups">گروه‌های خودتان را بسازید و موارد آن‌ها را انتخاب کنید، گروه‌ها را روشن یا خاموش کنید و ترتیبشان را تغییر دهید</string>
+<string name="summary_reorder_rotor_groups">کشیدن سه انگشت به چپ یا راست به همین ترتیب بین گروه‌هایی که اینجا روشن هستند جابه‌جا می‌شود. برای تغییر ترتیب از \"حرکت به بالا\" / \"به پایین حرکت کنید\" روی هر ردیف و برای انتخاب محتوای گروه از \"ویرایش موارد\" استفاده کنید. با فشار طولانی روی ردیف هم همین گزینه‌ها نمایش داده می‌شوند.</string>
+<string name="summary_reorder_rotor_group_items">مواردی را که به این گروه تعلق دارند علامت بزنید و برای تغییر ترتیبشان از \"حرکت به بالا\" / \"به پایین حرکت کنید\" روی هر ردیف استفاده کنید. علامت زدن یک مورد در اینجا منوها یا گروه‌های دیگر را تغییر نمی‌دهد.</string>
+<string name="rotor_group_create">ایجاد گروه جدید</string>
+<string name="rotor_group_name_hint">نام گروه</string>
+<string name="rotor_group_default_name">گروه %1$d</string>
+<string name="rotor_group_edit_items">ویرایش موارد</string>
+<string name="rotor_group_rename">تغییر نام گروه</string>
+<string name="rotor_group_delete">حذف گروه</string>
+<string name="rotor_group_delete_confirm">گروه «%1$s» حذف شود؟ موارد آن در منوها و گروه‌های دیگر باقی می‌مانند.</string>
+<string name="rotor_group_deleted">%1$s حذف شد</string>
+<string name="rotor_group_last_enabled">دست‌کم یک گروه باید روشن بماند</string>
+</resources>

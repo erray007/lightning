@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="title_pref_rotor_grouping">ローターのナビゲーションをグループ化</string>
+<string name="summary_pref_rotor_grouping">3本指で左または右にスワイプすると、オンになっているローターのグループを切り替えます。3本指での上下スワイプとローターは、選択したグループの項目間を移動します</string>
+<string name="rotor_group_quick_menu">クイックメニューの項目</string>
+<string name="rotor_group_reading_controls">読み上げ操作</string>
+<string name="rotor_group_all">すべての項目</string>
+<string name="whats_new_channel">新機能</string>
+<string name="title_pref_rotor_groups">ローターのグループ</string>
+<string name="summary_pref_rotor_groups">独自のグループを作成して項目を選び、グループのオン／オフや順序を変更します</string>
+<string name="summary_reorder_rotor_groups">3本指で左右にスワイプすると、ここでオンになっているグループをこの順序で切り替えます。順序を変更するには行で「上に移動」/「下に移動」を、グループの内容を選ぶには「項目を編集」を使います。行を長押ししても同じオプションが表示されます。</string>
+<string name="summary_reorder_rotor_group_items">このグループに含める項目にチェックを付け、行で「上に移動」/「下に移動」を使って順序を変更します。ここで項目にチェックを付けても、他のメニューやグループは変わりません。</string>
+<string name="rotor_group_create">新しいグループを作成</string>
+<string name="rotor_group_name_hint">グループ名</string>
+<string name="rotor_group_default_name">グループ %1$d</string>
+<string name="rotor_group_edit_items">項目を編集</string>
+<string name="rotor_group_rename">グループ名を変更</string>
+<string name="rotor_group_delete">グループを削除</string>
+<string name="rotor_group_delete_confirm">グループ「%1$s」を削除しますか？項目は他のメニューやグループに残ります。</string>
+<string name="rotor_group_deleted">%1$s を削除しました</string>
+<string name="rotor_group_last_enabled">少なくとも 1 つのグループをオンにしておく必要があります</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_pref_native_role_announce">Объявить роли невеб-элементов</string>
+    <string name="summary_pref_native_role_announce">Выберите, какие роли элементов будут объявляться при фокусировке за пределами веб-страниц.</string>
+    <string name="role_name_checkbox">Флажок</string>
+    <string name="role_name_dropdown">Раскрывающийся список</string>
+    <string name="role_name_edit_field">Текстовое поле</string>
+    <string name="role_name_switch">Выключатель</string>
+    <string name="role_name_slider">Слайдер</string>
+    <string name="role_name_table_row_column">Строка и столбец таблицы</string>
+</resources>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="template_containers">
+        <item quantity="other">%1$s zeigt %2$d Elemente</item>
+        <item quantity="one">%1$s zeigt %2$d Elemente</item>
+    </plurals>
+    <plurals name="timer_unit_hours">
+        <item quantity="one">%d Stunde</item>
+        <item quantity="other">%d Stunden</item>
+    </plurals>
+    <plurals name="timer_unit_minutes">
+        <item quantity="one">%d Minute</item>
+        <item quantity="other">%d Minuten</item>
+    </plurals>
+    <plurals name="timer_unit_seconds">
+        <item quantity="one">%d Sekunde</item>
+        <item quantity="other">%d Sekunden</item>
+    </plurals>
+    <plurals name="template_list_item_count">
+    <item quantity="one">%1$d Element, %2$d ignoriert</item>
+    <item quantity="other">%1$d Elemente, %2$d ignoriert</item>
+  </plurals>
+    <plurals name="template_list_row_count">
+    <item quantity="one">%1$d Zeile</item>
+    <item quantity="other">%1$d Zeilen</item>
+  </plurals>
+    <plurals name="template_list_column_count">
+    <item quantity="one">%1$d Spalte</item>
+    <item quantity="other">%1$d Spalten</item>
+  </plurals>
+    <plurals name="template_list_total_count">
+    <item quantity="one">%1$d Eintrag</item>
+    <item quantity="other">%1$d Einträge</item>
+  </plurals>
+<plurals name="bildirim_sayisi">
+<item quantity="one">%d Benachrichtigung</item>
+<item quantity="other">%d Benachrichtigungen</item>
+</plurals>
+<plurals name="store_results">
+<item quantity="one">%1$d Plugin</item>
+<item quantity="other">%1$d Plugins</item>
+</plurals>
+<plurals name="store_updating">
+<item quantity="one">%1$d Plugin wird aktualisiert</item>
+<item quantity="other">%1$d Plugins werden aktualisiert</item>
+</plurals>
+<plurals name="store_updates_available">
+<item quantity="one">%d Plugin-Update verfügbar</item>
+<item quantity="other">%d Plugin-Updates verfügbar</item>
+</plurals>
+<plurals name="store_updates_installed">
+<item quantity="one">%d Plugin aktualisiert</item>
+<item quantity="other">%d Plugins aktualisiert</item>
+</plurals>
+</resources>

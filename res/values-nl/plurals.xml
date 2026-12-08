@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="template_containers">
+        <item quantity="other">%1$s geeft %2$d items weer</item>
+        <item quantity="one">%1$s geeft %2$d items weer</item>
+    </plurals>
+    <plurals name="timer_unit_hours">
+        <item quantity="one">%d uur</item>
+        <item quantity="other">%d uur</item>
+    </plurals>
+    <plurals name="timer_unit_minutes">
+        <item quantity="one">%d minuut</item>
+        <item quantity="other">%d minuten</item>
+    </plurals>
+    <plurals name="timer_unit_seconds">
+        <item quantity="one">%d seconde</item>
+        <item quantity="other">%d seconden</item>
+    </plurals>
+    <plurals name="template_list_item_count">
+    <item quantity="one">%1$d item, %2$d genegeerd</item>
+    <item quantity="other">%1$d items, %2$d genegeerd</item>
+  </plurals>
+    <plurals name="template_list_row_count">
+    <item quantity="one">%1$d rij</item>
+    <item quantity="other">%1$d rijen</item>
+  </plurals>
+    <plurals name="template_list_column_count">
+    <item quantity="one">%1$d kolom</item>
+    <item quantity="other">%1$d kolommen</item>
+  </plurals>
+    <plurals name="template_list_total_count">
+    <item quantity="one">%1$d item</item>
+    <item quantity="other">%1$d items</item>
+  </plurals>
+<plurals name="bildirim_sayisi">
+<item quantity="one">%d melding</item>
+<item quantity="other">%d meldingen</item>
+</plurals>
+<plurals name="store_results">
+<item quantity="one">%1$d plug-in</item>
+<item quantity="other">%1$d plug-ins</item>
+</plurals>
+<plurals name="store_updating">
+<item quantity="one">%1$d plug-in bijwerken</item>
+<item quantity="other">%1$d plug-ins bijwerken</item>
+</plurals>
+<plurals name="store_updates_available">
+<item quantity="one">%d plug-in-update beschikbaar</item>
+<item quantity="other">%d plug-in-updates beschikbaar</item>
+</plurals>
+<plurals name="store_updates_installed">
+<item quantity="one">%d plug-in bijgewerkt</item>
+<item quantity="other">%d plug-ins bijgewerkt</item>
+</plurals>
+</resources>

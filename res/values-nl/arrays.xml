@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="html_input_to_desc_values">
+        <item>Knop</item>
+        <item>Selectievakje</item>
+        <item>Kleurkiezer</item>
+        <item>Datum- en tijd-control</item>
+        <item>Datum- en tijd-control</item>
+        <item>Datum-control</item>
+        <item>Tekstveld e-mailadres</item>
+        <item>Bestandsselector</item>
+        <item></item>
+        <item>Knop</item>
+        <item>Maand-control</item>
+        <item>Numeriek tekstveld</item>
+        <item>Tekstveld wachtwoord</item>
+        <item>Keuzerondje</item>
+        <item>Schuifregelaar</item>
+        <item>Resetten</item>
+        <item>Veld zoektekst</item>
+        <item>Knop</item>
+        <item>Tekstveld telefoonnummer</item>
+        <item>Tekst bewerken</item>
+        <item>Tekstveld webadres</item>
+        <item>Week van het jaar-control</item>
+    </string-array>
+    <string-array name="html_role_to_desc_values">
+        <item>Waarschuwing</item>
+        <item>Informatiepop-up</item>
+        <item>Knop</item>
+        <item>Selectievakje</item>
+        <item>Vervolgkeuzemenu</item>
+        <item>Bevestigingspop-up</item>
+        <item>Rastercel</item>
+        <item>Koppeling</item>
+        <item>Log</item>
+        <item>Selectiekader tekst</item>
+        <item>Menu-item</item>
+        <item>Selectievakje</item>
+        <item>Keuzerondje menuoptie</item>
+        <item>Optie</item>
+        <item>Voortgangsbalk</item>
+        <item>Keuzerondje</item>
+        <item>Lijst keuzerondje</item>
+        <item>Schuifbalk</item>
+        <item>Schuifregelaar</item>
+        <item>Kringveldknop</item>
+        <item>Status</item>
+        <item>Tabblad</item>
+        <item>Tabblad venster</item>
+        <item>Tekstvak</item>
+        <item>Timer</item>
+        <item>Werkbalk</item>
+        <item>Knopinfo</item>
+        <item>Structuuronderdeel</item>
+    </string-array>
+    <string-array name="html_tag_to_desc_values">
+        <item>Koppeling</item>
+        <item>Kop één</item>
+        <item>Kop twee</item>
+        <item>Kop drie</item>
+        <item>Kop vier</item>
+        <item>Kop vijf</item>
+        <item>Kop zes</item>
+        <item>Knop</item>
+        <item>Vervolgkeuzemenu</item>
+        <item>Tabel</item>
+        <item>Tekstveld</item>
+    </string-array>
+    <string-array name="assistant_alarm_keywords">
+        <item>wekker</item><item>alarm</item>
+    </string-array>
+    <string-array name="assistant_battery_phrases">
+        <item>accu</item><item>batterij</item><item>accuniveau</item>
+    </string-array>
+    <string-array name="assistant_call_keywords">
+        <item>bel</item><item>bellen</item><item>opbellen</item>
+    </string-array>
+    <string-array name="assistant_no_keywords">
+        <item>nee</item><item>annuleer</item><item>stop</item>
+    </string-array>
+    <string-array name="assistant_open_keywords">
+        <item>open</item><item>start</item><item>openen</item>
+    </string-array>
+    <string-array name="assistant_time_phrases">
+        <item>hoe laat</item><item>hoe laat is het</item><item>tijd</item>
+    </string-array>
+    <string-array name="assistant_yes_keywords">
+        <item>ja</item><item>bevestig</item><item>oké</item>
+    </string-array>
+    <string-array name="pref_night_mode_entries">
+        <item>Systeem volgen</item>
+        <item>Licht</item>
+        <item>Donker</item>
+    </string-array>
+
+    <!-- VoIP cagri dugmesi arama anahtarlari (2026-10-18). Bunlar GORUNEN
+         metin degil, uygulamanin dugme etiketinde aranan parcalardir.
+         Ingilizce ogeler bilerek birlikte tasinir: bazi uygulamalar etiketi
+         cevirmiyor. Kisa/genel parca YAZILMAZ : Turkcede "ac" yazilsa
+         "Hoparloru ac" dugmesine takilirdi. -->
+    <string-array name="voip_metin_yanitla">
+        <item>opnemen</item>
+        <item>antwoorden</item>
+        <item>accepteren</item>
+        <item>answer</item>
+        <item>accept</item>
+        <item>pick up</item>
+    </string-array>
+    <string-array name="voip_metin_bitir">
+        <item>gesprek beëindigen</item>
+        <item>ophangen</item>
+        <item>gesprek verlaten</item>
+        <item>beëindigen</item>
+        <item>end call</item>
+        <item>hang up</item>
+        <item>leave call</item>
+        <item>disconnect</item>
+    </string-array>
+    <string-array name="voip_metin_reddet">
+        <item>weigeren</item>
+        <item>negeren</item>
+        <item>decline</item>
+        <item>reject</item>
+        <item>dismiss</item>
+        <item>ignore</item>
+    </string-array>
+<string-array name="pref_settings_layout_entries">
+<item>Met tabbladen</item>
+<item>Platte lijst</item>
+</string-array>
+</resources>

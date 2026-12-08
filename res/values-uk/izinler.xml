@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- General -> Set up permissions screen (IzinlerFragment). -->
+<resources>
+<string name="izinler_baslik">Налаштування дозволів</string>
+<string name="izinler_ozet">Перегляньте, які дозволи використовує застосунок і для чого потрібен кожен, та надайте їх</string>
+<string name="izin_verildi">надано</string>
+<string name="izin_verilmedi">не надано</string>
+<string name="izin_bildirim_erisimi">Доступ до сповіщень</string>
+<string name="izin_bildirim_erisimi_amac">Щоб називати кількість сповіщень, що очікують, коли вмикається екран, і перемотувати медіа, що відтворюється, за допомогою «Перемотування медіа» у швидкому меню.</string>
+<string name="izin_mikrofon">Мікрофон</string>
+<string name="izin_mikrofon_amac">Для диктування та розмови з асистентом.</string>
+<string name="izin_telefon">Телефон</string>
+<string name="izin_telefon_amac">Щоб відповідати на дзвінки й завершувати їх жестом, правильно працювати під час дзвінків і називати тип мобільної мережі (4G, 5G) в інформації рядка стану.</string>
+<string name="izin_bildirim_gosterme">Показ сповіщень</string>
+<string name="izin_bildirim_gosterme_amac">Щоб показувати сповіщення, яке відновлює програму зчитування з екрана після паузи.</string>
+<string name="izin_rahatsiz_etmeyin">Доступ до режиму «Не турбувати»</string>
+<string name="izin_rahatsiz_etmeyin_amac">Щоб змінювати режим дзвінка (без звуку, вібрація) зі швидкого меню.</string>
+<string name="izin_kesin_alarm">Будильники й нагадування</string>
+<string name="izin_kesin_alarm_amac">Щоб годинник, що говорить, оголошував годину точно вчасно (точне планування).</string>
+<string name="izin_sistem_ayarlari">Зміна системних налаштувань</string>
+<string name="izin_sistem_ayarlari_amac">Щоб за ввімкненої шторки екрана також зменшувати яскравість. Шторка працює і без цього.</string>
+<string name="izin_pil">Виключити з оптимізації батареї</string>
+<string name="izin_pil_amac">Щоб телефон не закривав програму зчитування з екрана у фоні. Рекомендовано.</string>
+<string name="izin_guvenli_ayarlar">Захищені налаштування (лише з комп\'ютера)</string>
+<string name="izin_guvenli_ayarlar_amac">Щоб напряму змінювати деякі системні налаштування спеціальних можливостей. Можна надати лише з комп\'ютера командою adb; двічі торкніться, щоб скопіювати команду. Застосунок працює і без цього.</string>
+<string name="izin_guvenli_ayarlar_kopyalandi">Команду adb скопійовано в буфер обміну</string>
+<string name="izin_uygulama_bilgisinden">Цей дозвіл раніше було відхилено. Його можна надати в розділі «Дозволи» на екрані інформації про застосунок.</string>
+<string name="izin_bildirim_erisimi_kisitli">Якщо перемикач сірий і не вмикається: відкрийте інформацію про застосунок, торкніться меню вгорі праворуч, виберіть «Дозволити обмежені налаштування» і спробуйте ще раз.</string>
+</resources>

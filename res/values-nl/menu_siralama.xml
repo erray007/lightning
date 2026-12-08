@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_action_move_up">Ga omhoog</string>
+    <string name="menu_action_move_down">Ga naar beneden</string>
+    <string name="menu_item_moved_up">%1$s is omhoog gegaan, positie %2$d van %3$d</string>
+    <string name="menu_item_moved_down">%1$s is naar beneden verplaatst, positie %2$d van %3$d</string>
+    <string name="menu_item_position">%1$s, positie %2$d van %3$d</string>
+    <string name="title_pref_rotor_items">Alle items</string>
+    <string name="summary_pref_rotor_items">Kies en bestel de items waar de rotor doorheen fietst. Bevat alles, van de leesbedieningen en het snelmenu. Als „Rotornavigatie groeperen” aan staat, is deze lijst de groep Alle items; staat het uit, dan gebruikt de rotor altijd deze lijst.</string>
+    <string name="summary_reorder_reading_controls">Schakel items in of uit en gebruik Omhoog/Omlaag in een rij om de volgorde te wijzigen.</string>
+    <string name="summary_reorder_rotor">Schakel items in of uit en gebruik Omhoog/Omlaag in een rij om de volgorde te wijzigen. Alles wat aan de leesbediening of het snelmenu is toegevoegd, wordt hier vanzelf weergegeven.</string>
+    <string name="shortcut_rotor_next">Volgende rotoritem</string>
+    <string name="shortcut_rotor_previous">Vorig rotoritem</string>
+    <string name="menu_action_toggle">Tonen of verbergen</string>
+    <string name="menu_item_shown">%1$s getoond</string>
+    <string name="menu_item_hidden">%1$s verborgen</string>
+</resources>

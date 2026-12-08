@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_action_move_up">Рухатися вгору</string>
+    <string name="menu_action_move_down">Рухатися вниз</string>
+    <string name="menu_item_moved_up">%1$s переміщено вгору, позиція %2$d з %3$d</string>
+    <string name="menu_item_moved_down">%1$s переміщено вниз, позиція %2$d з %3$d</string>
+    <string name="menu_item_position">%1$s, позиція %2$d з %3$d</string>
+    <string name="title_pref_rotor_items">Усі елементи</string>
+    <string name="summary_pref_rotor_items">Виберіть і замовте елементи, через які обертається ротор. Містить усе, починаючи від елементів керування читанням і швидкого меню. Коли «Групувати навігацію ротором» увімкнено, цей список — група «Усі елементи»; коли вимкнено, ротор завжди використовує цей список.</string>
+    <string name="summary_reorder_reading_controls">Увімкніть або вимкніть елементи та скористайтеся кнопкою Перемістити вгору / Перемістити вниз у рядку, щоб змінити порядок.</string>
+    <string name="summary_reorder_rotor">Увімкніть або вимкніть елементи та скористайтеся кнопкою Перемістити вгору / Перемістити вниз у рядку, щоб змінити порядок. Усе, що додано до елементів керування читанням або швидкого меню, відображається тут самостійно.</string>
+    <string name="shortcut_rotor_next">Наступний елемент ротора</string>
+    <string name="shortcut_rotor_previous">Попередній елемент ротора</string>
+    <string name="menu_action_toggle">Показати або приховати</string>
+    <string name="menu_item_shown">Показано %1$s</string>
+    <string name="menu_item_hidden">%1$s приховано</string>
+</resources>

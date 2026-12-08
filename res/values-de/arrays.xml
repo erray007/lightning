@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="html_input_to_desc_values">
+        <item>Taste</item>
+        <item>Kontrollkästchen</item>
+        <item>Farbauswahl</item>
+        <item>Datum- und Uhrzeiteinstellung</item>
+        <item>Datum- und Uhrzeiteinstellung</item>
+        <item>Datumeinstellung</item>
+        <item>Textfeld für E-Mail-Adressen</item>
+        <item>Dateiauswahl</item>
+        <item></item>
+        <item>Taste</item>
+        <item>Monatseinstellung</item>
+        <item>Numerisches Textfeld</item>
+        <item>Passworttextfeld</item>
+        <item>Optionsfeld</item>
+        <item>Slider</item>
+        <item>Zurücksetzen</item>
+        <item>Suchtextfeld</item>
+        <item>Taste</item>
+        <item>Telefonnummer-Textfeld</item>
+        <item>Text bearbeiten</item>
+        <item>Webadressen-Textfeld</item>
+        <item>Einstellung für Woche des Jahres</item>
+    </string-array>
+    <string-array name="html_role_to_desc_values">
+        <item>Warnung</item>
+        <item>Informations-Pop-up</item>
+        <item>Taste</item>
+        <item>Kontrollkästchen</item>
+        <item>Dropdown-Menü</item>
+        <item>Bestätigungs-Pop-up</item>
+        <item>Rasterzelle</item>
+        <item>Link</item>
+        <item>Protokoll</item>
+        <item>Laufschrifttext</item>
+        <item>Menüelement</item>
+        <item>Kontrollkästchen</item>
+        <item>Optionsfeld für Menüelement</item>
+        <item>Option</item>
+        <item>Fortschrittsanzeige</item>
+        <item>Optionsfeld</item>
+        <item>Optionsfeldliste</item>
+        <item>Scrollbar</item>
+        <item>Slider</item>
+        <item>Drehfeld</item>
+        <item>Status</item>
+        <item>Registerkarte</item>
+        <item>Registerkartenfeld</item>
+        <item>Textfeld</item>
+        <item>Timer</item>
+        <item>Symbolleiste</item>
+        <item>Quickinfo</item>
+        <item>Strukturelement</item>
+    </string-array>
+    <string-array name="html_tag_to_desc_values">
+        <item>Link</item>
+        <item>Überschrift eins</item>
+        <item>Überschrift zwei</item>
+        <item>Überschrift drei</item>
+        <item>Überschrift vier</item>
+        <item>Überschrift fünf</item>
+        <item>Überschrift sechs</item>
+        <item>Taste</item>
+        <item>Dropdown-Menü</item>
+        <item>Tabelle</item>
+        <item>Textfeld</item>
+    </string-array>
+    <string-array name="assistant_alarm_keywords">
+        <item>wecker</item><item>alarm</item>
+    </string-array>
+    <string-array name="assistant_battery_phrases">
+        <item>akku</item><item>batterie</item><item>ladestand</item>
+    </string-array>
+    <string-array name="assistant_call_keywords">
+        <item>rufe</item><item>ruf</item><item>anrufen</item>
+    </string-array>
+    <string-array name="assistant_no_keywords">
+        <item>nein</item><item>abbrechen</item><item>stopp</item>
+    </string-array>
+    <string-array name="assistant_open_keywords">
+        <item>öffne</item><item>starte</item><item>mach auf</item>
+    </string-array>
+    <string-array name="assistant_time_phrases">
+        <item>wie spät</item><item>wie viel uhr</item><item>uhrzeit</item>
+    </string-array>
+    <string-array name="assistant_yes_keywords">
+        <item>ja</item><item>bestätige</item><item>okay</item>
+    </string-array>
+    <string-array name="pref_night_mode_entries">
+        <item>Systemeinstellung folgen</item>
+        <item>Hell</item>
+        <item>Dunkel</item>
+    </string-array>
+
+    <!-- VoIP cagri dugmesi arama anahtarlari (2026-10-18). Bunlar GORUNEN
+         metin degil, uygulamanin dugme etiketinde aranan parcalardir.
+         Ingilizce ogeler bilerek birlikte tasinir: bazi uygulamalar etiketi
+         cevirmiyor. Kisa/genel parca YAZILMAZ : Turkcede "ac" yazilsa
+         "Hoparloru ac" dugmesine takilirdi. -->
+    <string-array name="voip_metin_yanitla">
+        <item>annehmen</item>
+        <item>antworten</item>
+        <item>answer</item>
+        <item>accept</item>
+        <item>pick up</item>
+    </string-array>
+    <string-array name="voip_metin_bitir">
+        <item>anruf beenden</item>
+        <item>auflegen</item>
+        <item>anruf verlassen</item>
+        <item>beenden</item>
+        <item>end call</item>
+        <item>hang up</item>
+        <item>leave call</item>
+        <item>disconnect</item>
+    </string-array>
+    <string-array name="voip_metin_reddet">
+        <item>ablehnen</item>
+        <item>ignorieren</item>
+        <item>decline</item>
+        <item>reject</item>
+        <item>dismiss</item>
+        <item>ignore</item>
+    </string-array>
+<string-array name="pref_settings_layout_entries">
+<item>Mit Reitern</item>
+<item>Flache Liste</item>
+</string-array>
+</resources>

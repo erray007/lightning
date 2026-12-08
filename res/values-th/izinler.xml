@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- General -> Set up permissions screen (IzinlerFragment). -->
+<resources>
+<string name="izinler_baslik">ตั้งค่าสิทธิ์</string>
+<string name="izinler_ozet">ดูสิทธิ์ที่แอปใช้และจุดประสงค์ของแต่ละสิทธิ์ แล้วให้สิทธิ์</string>
+<string name="izin_verildi">ให้สิทธิ์แล้ว</string>
+<string name="izin_verilmedi">ยังไม่ได้ให้สิทธิ์</string>
+<string name="izin_bildirim_erisimi">การเข้าถึงการแจ้งเตือน</string>
+<string name="izin_bildirim_erisimi_amac">เพื่อบอกจำนวนการแจ้งเตือนที่รออยู่เมื่อเปิดหน้าจอ และเพื่อเลื่อนตำแหน่งสื่อที่กำลังเล่นด้วย “เลื่อนตำแหน่งสื่อ” ในเมนูด่วน</string>
+<string name="izin_mikrofon">ไมโครโฟน</string>
+<string name="izin_mikrofon_amac">สำหรับการพิมพ์ด้วยเสียงและการพูดคุยกับผู้ช่วย</string>
+<string name="izin_telefon">โทรศัพท์</string>
+<string name="izin_telefon_amac">เพื่อรับสายและวางสายด้วยท่าทางสัมผัส ทำงานได้ถูกต้องระหว่างการโทร และบอกประเภทเครือข่ายมือถือ (4G, 5G) ในข้อมูลแถบสถานะ</string>
+<string name="izin_bildirim_gosterme">แสดงการแจ้งเตือน</string>
+<string name="izin_bildirim_gosterme_amac">เพื่อแสดงการแจ้งเตือนที่ใช้กลับมาเปิดโปรแกรมอ่านหน้าจอหลังจากหยุดชั่วคราว</string>
+<string name="izin_rahatsiz_etmeyin">การเข้าถึงโหมดห้ามรบกวน</string>
+<string name="izin_rahatsiz_etmeyin_amac">เพื่อเปลี่ยนโหมดเสียงเรียกเข้า (ปิดเสียง สั่น) จากเมนูด่วน</string>
+<string name="izin_kesin_alarm">การปลุกและการช่วยเตือน</string>
+<string name="izin_kesin_alarm_amac">เพื่อให้นาฬิกาพูดได้บอกเวลาตรงเวลาพอดี (การตั้งเวลาที่แม่นยำ)</string>
+<string name="izin_sistem_ayarlari">แก้ไขการตั้งค่าระบบ</string>
+<string name="izin_sistem_ayarlari_amac">เพื่อลดความสว่างหน้าจอด้วยเมื่อเปิดม่านหน้าจอ ม่านทำงานได้แม้ไม่มีสิทธิ์นี้</string>
+<string name="izin_pil">ยกเว้นจากการเพิ่มประสิทธิภาพแบตเตอรี่</string>
+<string name="izin_pil_amac">เพื่อไม่ให้โทรศัพท์ปิดโปรแกรมอ่านหน้าจอในเบื้องหลัง แนะนำ</string>
+<string name="izin_guvenli_ayarlar">การตั้งค่าที่ปลอดภัย (จากคอมพิวเตอร์เท่านั้น)</string>
+<string name="izin_guvenli_ayarlar_amac">เพื่อเปลี่ยนการตั้งค่าการช่วยเหลือพิเศษบางอย่างของระบบโดยตรง ให้สิทธิ์ได้จากคอมพิวเตอร์ด้วยคำสั่ง adb เท่านั้น แตะสองครั้งเพื่อคัดลอกคำสั่ง แอปทำงานได้แม้ไม่มีสิทธิ์นี้</string>
+<string name="izin_guvenli_ayarlar_kopyalandi">คัดลอกคำสั่ง adb ไปยังคลิปบอร์ดแล้ว</string>
+<string name="izin_uygulama_bilgisinden">สิทธิ์นี้เคยถูกปฏิเสธ คุณให้สิทธิ์ได้ในส่วนสิทธิ์ของหน้าจอข้อมูลแอป</string>
+<string name="izin_bildirim_erisimi_kisitli">หากสวิตช์เป็นสีเทาและเปิดไม่ได้: เปิดข้อมูลแอป แตะเมนูที่มุมขวาบน เลือก “อนุญาตการตั้งค่าที่จำกัด” แล้วลองอีกครั้ง</string>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- General -> Set up permissions screen (IzinlerFragment). -->
+<resources>
+<string name="izinler_baslik">Configura autorizzazioni</string>
+<string name="izinler_ozet">Vedi le autorizzazioni usate dall\'app, a cosa serve ciascuna, e concedile</string>
+<string name="izin_verildi">concessa</string>
+<string name="izin_verilmedi">non concessa</string>
+<string name="izin_bildirim_erisimi">Accesso alle notifiche</string>
+<string name="izin_bildirim_erisimi_amac">Per dire il numero di notifiche in attesa quando lo schermo si accende e per spostarsi nel contenuto multimediale in riproduzione con «Avanti e indietro nei media» nel menu rapido.</string>
+<string name="izin_mikrofon">Microfono</string>
+<string name="izin_mikrofon_amac">Per la dettatura e per parlare con l\'assistente.</string>
+<string name="izin_telefon">Telefono</string>
+<string name="izin_telefon_amac">Per rispondere e terminare le chiamate con un gesto, comportarsi correttamente durante le chiamate e dire il tipo di rete mobile (4G, 5G) nelle informazioni della barra di stato.</string>
+<string name="izin_bildirim_gosterme">Mostra notifiche</string>
+<string name="izin_bildirim_gosterme_amac">Per mostrare la notifica che riprende lo screen reader dopo la pausa.</string>
+<string name="izin_rahatsiz_etmeyin">Accesso a Non disturbare</string>
+<string name="izin_rahatsiz_etmeyin_amac">Per cambiare la modalità suoneria (silenzioso, vibrazione) dal menu rapido.</string>
+<string name="izin_kesin_alarm">Sveglie e promemoria</string>
+<string name="izin_kesin_alarm_amac">Perché l\'orologio parlante annunci l\'ora esattamente in orario (pianificazione esatta).</string>
+<string name="izin_sistem_ayarlari">Modifica impostazioni di sistema</string>
+<string name="izin_sistem_ayarlari_amac">Per abbassare anche la luminosità quando la tenda dello schermo è attiva. La tenda funziona anche senza.</string>
+<string name="izin_pil">Escludi dall\'ottimizzazione della batteria</string>
+<string name="izin_pil_amac">Perché il telefono non chiuda lo screen reader in background. Consigliato.</string>
+<string name="izin_guvenli_ayarlar">Impostazioni protette (solo da computer)</string>
+<string name="izin_guvenli_ayarlar_amac">Per modificare direttamente alcune impostazioni di accessibilità del sistema. Si può concedere solo da un computer con un comando adb; tocca due volte per copiare il comando. L\'app funziona anche senza.</string>
+<string name="izin_guvenli_ayarlar_kopyalandi">Comando adb copiato negli appunti</string>
+<string name="izin_uygulama_bilgisinden">Questa autorizzazione è stata negata in precedenza. Puoi concederla nella sezione Autorizzazioni della schermata delle informazioni sull\'app.</string>
+<string name="izin_bildirim_erisimi_kisitli">Se l\'interruttore è grigio e non si attiva: apri Informazioni app, tocca il menu in alto a destra, scegli «Consenti impostazioni con limitazioni» e riprova.</string>
+</resources>

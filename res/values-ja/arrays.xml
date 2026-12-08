@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="html_input_to_desc_values">
+        <item>ボタン</item>
+        <item>チェックボックス</item>
+        <item>カラーピッカー</item>
+        <item>日付と時刻を調節</item>
+        <item>日付と時刻を調節</item>
+        <item>日付を調節</item>
+        <item>Eメールアドレス入力欄</item>
+        <item>ファイルを選択</item>
+        <item></item>
+        <item>ボタン</item>
+        <item>つきを調節</item>
+        <item>数字入力欄</item>
+        <item>パスワード入力欄</item>
+        <item>ラジオボタン</item>
+        <item>スライダー</item>
+        <item>リセット</item>
+        <item>検索テキスト入力欄</item>
+        <item>ボタン</item>
+        <item>電話番号入力欄</item>
+        <item>テキスト編集</item>
+        <item>ウェブアドレス入力欄</item>
+        <item>週を調節</item>
+    </string-array>
+    <string-array name="html_role_to_desc_values">
+        <item>通知</item>
+        <item>情報ポップアップ</item>
+        <item>ボタン</item>
+        <item>チェックボックス</item>
+        <item>ドロップダウンメニュー</item>
+        <item>確認ポップアップ</item>
+        <item>グリッドセル</item>
+        <item>リンク</item>
+        <item>履歴</item>
+        <item>テキスト領域を選択</item>
+        <item>メニュー項目</item>
+        <item>チェックボックス</item>
+        <item>メニュー項目のラジオボタン</item>
+        <item>オプション</item>
+        <item>プログレスバー</item>
+        <item>ラジオボタン</item>
+        <item>ラジオボタンのリスト</item>
+        <item>スクロールバー</item>
+        <item>スライダー</item>
+        <item>スピンボタン</item>
+        <item>ステータス</item>
+        <item>タブ</item>
+        <item>タブパネル</item>
+        <item>テキストボックス</item>
+        <item>タイマー</item>
+        <item>ツールバー</item>
+        <item>ツールチップ</item>
+        <item>ツリー項目</item>
+    </string-array>
+    <string-array name="html_tag_to_desc_values">
+        <item>リンク</item>
+        <item>見出し1</item>
+        <item>見出し2</item>
+        <item>見出し3</item>
+        <item>見出し4</item>
+        <item>見出し5</item>
+        <item>見出し6</item>
+        <item>ボタン</item>
+        <item>ドロップダウンメニュー</item>
+        <item>表</item>
+        <item>テキスト入力欄</item>
+    </string-array>
+    <string-array name="pref_night_mode_entries">
+        <item>システムに従う</item>
+        <item>ライト</item>
+        <item>ダーク</item>
+    </string-array>
+    <string-array name="assistant_alarm_keywords">
+        <item>アラーム</item>
+    </string-array>
+    <string-array name="assistant_battery_phrases">
+        <item>バッテリー</item>
+        <item>電池残量</item>
+    </string-array>
+    <string-array name="assistant_call_keywords">
+        <item>電話</item>
+        <item>発信</item>
+    </string-array>
+    <string-array name="assistant_no_keywords">
+        <item>いいえ</item>
+        <item>キャンセル</item>
+    </string-array>
+    <string-array name="assistant_open_keywords">
+        <item>開いて</item>
+        <item>起動</item>
+        <item>開く</item>
+    </string-array>
+    <string-array name="assistant_time_phrases">
+        <item>何時</item>
+        <item>時刻</item>
+    </string-array>
+    <string-array name="assistant_yes_keywords">
+        <item>はい</item>
+        <item>確認</item>
+        <item>オーケー</item>
+    </string-array>
+
+    <!-- VoIP cagri dugmesi arama anahtarlari (2026-10-18). Bunlar GORUNEN
+         metin degil, uygulamanin dugme etiketinde aranan parcalardir.
+         Ingilizce ogeler bilerek birlikte tasinir: bazi uygulamalar etiketi
+         cevirmiyor. Kisa/genel parca YAZILMAZ : Turkcede "ac" yazilsa
+         "Hoparloru ac" dugmesine takilirdi. -->
+    <string-array name="voip_metin_yanitla">
+        <item>応答</item>
+        <item>通話に出る</item>
+        <item>受ける</item>
+        <item>answer</item>
+        <item>accept</item>
+        <item>pick up</item>
+    </string-array>
+    <string-array name="voip_metin_bitir">
+        <item>通話を終了</item>
+        <item>通話から退出</item>
+        <item>終了</item>
+        <item>end call</item>
+        <item>hang up</item>
+        <item>leave call</item>
+        <item>disconnect</item>
+    </string-array>
+    <string-array name="voip_metin_reddet">
+        <item>拒否</item>
+        <item>無視</item>
+        <item>decline</item>
+        <item>reject</item>
+        <item>dismiss</item>
+        <item>ignore</item>
+    </string-array>
+<string-array name="pref_settings_layout_entries">
+<item>タブ</item>
+<item>一覧</item>
+</string-array>
+</resources>

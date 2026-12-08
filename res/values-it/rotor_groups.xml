@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="title_pref_rotor_grouping">Raggruppa la navigazione del rotore</string>
+<string name="summary_pref_rotor_grouping">Scorri a sinistra o a destra con tre dita per passare tra i gruppi del rotore attivati. Lo scorrimento con tre dita verso l\'alto o il basso e il rotore percorrono gli elementi del gruppo selezionato</string>
+<string name="rotor_group_quick_menu">Elementi del menu rapido</string>
+<string name="rotor_group_reading_controls">Controlli di lettura</string>
+<string name="rotor_group_all">Tutti gli elementi</string>
+<string name="whats_new_channel">Novità</string>
+<string name="title_pref_rotor_groups">Gruppi del rotore</string>
+<string name="summary_pref_rotor_groups">Crea i tuoi gruppi e scegli i loro elementi, attiva o disattiva i gruppi e cambiane l\'ordine</string>
+<string name="summary_reorder_rotor_groups">Scorrendo a sinistra o a destra con tre dita passi tra i gruppi attivati qui, in questo ordine. Usa \"Vai su\" / \"Spostati giù\" su una riga per cambiare l\'ordine e \"Modifica elementi\" per scegliere cosa contiene un gruppo. Tieni premuta una riga per le stesse opzioni.</string>
+<string name="summary_reorder_rotor_group_items">Seleziona gli elementi che fanno parte di questo gruppo e usa \"Vai su\" / \"Spostati giù\" su una riga per cambiarne l\'ordine. Selezionare un elemento qui non modifica gli altri menu o gruppi.</string>
+<string name="rotor_group_create">Crea nuovo gruppo</string>
+<string name="rotor_group_name_hint">Nome del gruppo</string>
+<string name="rotor_group_default_name">Gruppo %1$d</string>
+<string name="rotor_group_edit_items">Modifica elementi</string>
+<string name="rotor_group_rename">Rinomina gruppo</string>
+<string name="rotor_group_delete">Elimina gruppo</string>
+<string name="rotor_group_delete_confirm">Eliminare il gruppo «%1$s»? I suoi elementi restano negli altri menu e gruppi.</string>
+<string name="rotor_group_deleted">%1$s eliminato</string>
+<string name="rotor_group_last_enabled">Almeno un gruppo deve restare attivo</string>
+</resources>

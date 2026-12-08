@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- General -> Set up permissions screen (IzinlerFragment). -->
+<resources>
+<string name="izinler_baslik">設定權限</string>
+<string name="izinler_ozet">查看應用程式使用的權限及各項權限的用途，並授予這些權限</string>
+<string name="izin_verildi">已授予</string>
+<string name="izin_verilmedi">未授予</string>
+<string name="izin_bildirim_erisimi">通知存取權</string>
+<string name="izin_bildirim_erisimi_amac">用於在螢幕開啟時讀出待處理通知的數量，以及透過快速選單中的「媒體快轉倒轉」調整正在播放的媒體進度。</string>
+<string name="izin_mikrofon">麥克風</string>
+<string name="izin_mikrofon_amac">用於語音輸入和與助理對話。</string>
+<string name="izin_telefon">電話</string>
+<string name="izin_telefon_amac">用於透過手勢接聽及結束通話、在通話期間正確運作，以及在狀態列資訊中讀出行動網路類型（4G、5G）。</string>
+<string name="izin_bildirim_gosterme">顯示通知</string>
+<string name="izin_bildirim_gosterme_amac">用於顯示在暫停後恢復螢幕閱讀器的通知。</string>
+<string name="izin_rahatsiz_etmeyin">零打擾存取權</string>
+<string name="izin_rahatsiz_etmeyin_amac">用於從快速選單變更鈴聲模式（靜音、震動）。</string>
+<string name="izin_kesin_alarm">鬧鐘與提醒</string>
+<string name="izin_kesin_alarm_amac">讓報時鐘準時報時（精確排程）。</string>
+<string name="izin_sistem_ayarlari">修改系統設定</string>
+<string name="izin_sistem_ayarlari_amac">用於在開啟螢幕簾幕時同時調低螢幕亮度。沒有此權限簾幕也能使用。</string>
+<string name="izin_pil">不受電池最佳化限制</string>
+<string name="izin_pil_amac">讓手機不會在背景關閉螢幕閱讀器。建議使用。</string>
+<string name="izin_guvenli_ayarlar">安全設定（僅限電腦）</string>
+<string name="izin_guvenli_ayarlar_amac">用於直接變更部分系統無障礙設定。只能透過電腦使用 adb 指令授予；輕觸兩下即可複製指令。沒有此權限應用程式也能使用。</string>
+<string name="izin_guvenli_ayarlar_kopyalandi">已將 adb 指令複製到剪貼簿</string>
+<string name="izin_uygulama_bilgisinden">此權限先前已遭拒絕。您可以在應用程式資訊畫面的「權限」部分授予。</string>
+<string name="izin_bildirim_erisimi_kisitli">如果開關呈灰色且無法開啟：開啟應用程式資訊，輕觸右上角的選單並選擇「允許受限設定」，然後再試一次。</string>
+</resources>

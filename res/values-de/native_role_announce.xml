@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_pref_native_role_announce">Kündigen Sie Rollen von Nicht-Web-Elementen an</string>
+    <string name="summary_pref_native_role_announce">Wählen Sie aus, welche Elementrollen bekannt gegeben werden, wenn der Fokus außerhalb von Webseiten liegt</string>
+    <string name="role_name_checkbox">Kontrollkästchen</string>
+    <string name="role_name_dropdown">Dropdown-Liste</string>
+    <string name="role_name_edit_field">Textfeld</string>
+    <string name="role_name_switch">Schalten</string>
+    <string name="role_name_slider">Schieberegler</string>
+    <string name="role_name_table_row_column">Tabellenzeile und -spalte</string>
+</resources>

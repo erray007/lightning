@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Non-web (native) role announcement toggles.
+
+     The web counterpart already exists (pref_web_role_announce); this mirrors it
+     for native screens so both settings feel the same.
+
+     Entry labels intentionally match WHAT THE USER HEARS, not the generic
+     display_name_* wording: the native templates say "text field" where the web
+     list says "edit field", and so on. Reusing a label that differs from the
+     spoken word would make the setting unreadable for the person using it.
+     Labels that already match exactly are reused (button/radio/heading/link) so
+     no extra translation is needed for them. -->
+<resources>
+    <string name="pref_native_role_announce_key" translatable="false">pref_native_role_announce</string>
+    <string name="title_pref_native_role_announce">Announce roles of non-web elements</string>
+    <string name="summary_pref_native_role_announce">Choose which element roles are announced when focused outside web pages</string>
+
+    <string name="role_name_checkbox">Checkbox</string>
+    <string name="role_name_dropdown">Drop-down list</string>
+    <string name="role_name_edit_field">Text field</string>
+    <string name="role_name_switch">Switch</string>
+    <string name="role_name_slider">Slider</string>
+    <string name="role_name_table_row_column">Table row and column</string>
+
+    <string-array name="pref_native_role_announce_entries">
+        <item>@string/display_name_button</item>
+        <item>@string/role_name_checkbox</item>
+        <item>@string/display_name_radio</item>
+        <item>@string/role_name_switch</item>
+        <item>@string/role_name_dropdown</item>
+        <item>@string/role_name_edit_field</item>
+        <item>@string/role_name_slider</item>
+        <item>@string/display_name_heading</item>
+        <item>@string/display_name_link</item>
+        <item>@string/role_name_table_row_column</item>
+    </string-array>
+    <string-array name="pref_native_role_announce_values" translatable="false">
+        <item>BUTTON</item>
+        <item>CHECKBOX</item>
+        <item>RADIO</item>
+        <item>SWITCH</item>
+        <item>DROPDOWN</item>
+        <item>EDIT_FIELD</item>
+        <item>SLIDER</item>
+        <item>HEADING</item>
+        <item>LINK</item>
+        <item>TABLE</item>
+    </string-array>
+    <string-array name="pref_native_role_announce_default" translatable="false">
+        <item>BUTTON</item>
+        <item>CHECKBOX</item>
+        <item>RADIO</item>
+        <item>SWITCH</item>
+        <item>DROPDOWN</item>
+        <item>EDIT_FIELD</item>
+        <item>SLIDER</item>
+        <item>HEADING</item>
+        <item>LINK</item>
+        <item>TABLE</item>
+    </string-array>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- General -> Set up permissions screen (IzinlerFragment). -->
+<resources>
+<string name="izinler_baslik">إعداد الأذونات</string>
+<string name="izinler_ozet">اطّلع على الأذونات التي يستخدمها التطبيق والغرض من كل منها، وامنحها</string>
+<string name="izin_verildi">ممنوح</string>
+<string name="izin_verilmedi">غير ممنوح</string>
+<string name="izin_bildirim_erisimi">الوصول إلى الإشعارات</string>
+<string name="izin_bildirim_erisimi_amac">لقول عدد الإشعارات المنتظرة عند تشغيل الشاشة، وللتنقل في الوسائط التي يتم تشغيلها باستخدام «التقديم والترجيع في الوسائط» في القائمة السريعة.</string>
+<string name="izin_mikrofon">الميكروفون</string>
+<string name="izin_mikrofon_amac">للإملاء والتحدث إلى المساعد.</string>
+<string name="izin_telefon">الهاتف</string>
+<string name="izin_telefon_amac">للرد على المكالمات وإنهائها بإيماءة، وللتصرف بشكل صحيح أثناء المكالمات، ولقول نوع شبكة الجوال (4G، 5G) في معلومات شريط الحالة.</string>
+<string name="izin_bildirim_gosterme">عرض الإشعارات</string>
+<string name="izin_bildirim_gosterme_amac">لعرض الإشعار الذي يستأنف قارئ الشاشة بعد إيقافه مؤقتًا.</string>
+<string name="izin_rahatsiz_etmeyin">الوصول إلى «عدم الإزعاج»</string>
+<string name="izin_rahatsiz_etmeyin_amac">لتغيير وضع الرنين (صامت، اهتزاز) من القائمة السريعة.</string>
+<string name="izin_kesin_alarm">المنبّهات والتذكيرات</string>
+<string name="izin_kesin_alarm_amac">لكي تعلن الساعة الناطقة الوقت في موعده تمامًا (الجدولة الدقيقة).</string>
+<string name="izin_sistem_ayarlari">تعديل إعدادات النظام</string>
+<string name="izin_sistem_ayarlari_amac">لخفض سطوع الشاشة أيضًا عند تشغيل ستارة الشاشة. تعمل الستارة بدونه.</string>
+<string name="izin_pil">الاستثناء من تحسين البطارية</string>
+<string name="izin_pil_amac">لكي لا يغلق الهاتف قارئ الشاشة في الخلفية. يُنصح به.</string>
+<string name="izin_guvenli_ayarlar">الإعدادات الآمنة (من الكمبيوتر فقط)</string>
+<string name="izin_guvenli_ayarlar_amac">لتغيير بعض إعدادات إمكانية الوصول في النظام مباشرةً. لا يمكن منحه إلا من كمبيوتر بأمر adb؛ انقر مرتين لنسخ الأمر. يعمل التطبيق بدونه.</string>
+<string name="izin_guvenli_ayarlar_kopyalandi">تم نسخ أمر adb إلى الحافظة</string>
+<string name="izin_uygulama_bilgisinden">تم رفض هذا الإذن من قبل. يمكنك منحه من قسم الأذونات في شاشة معلومات التطبيق.</string>
+<string name="izin_bildirim_erisimi_kisitli">إذا كان المفتاح رماديًا ولا يتم تشغيله: افتح معلومات التطبيق، وانقر على القائمة في أعلى اليمين واختر «السماح بالإعدادات المحظورة»، ثم حاول مرة أخرى.</string>
+</resources>

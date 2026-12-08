@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="title_pref_rotor_grouping">Kelompokkan navigasi rotor</string>
+<string name="summary_pref_rotor_grouping">Geser ke kiri atau kanan dengan tiga jari untuk berpindah antara grup rotor yang aktif. Geser ke atas atau bawah dengan tiga jari dan rotor menelusuri item dalam grup yang dipilih</string>
+<string name="rotor_group_quick_menu">Item menu cepat</string>
+<string name="rotor_group_reading_controls">Kontrol bacaan</string>
+<string name="rotor_group_all">Semua item</string>
+<string name="whats_new_channel">Yang baru</string>
+<string name="title_pref_rotor_groups">Grup rotor</string>
+<string name="summary_pref_rotor_groups">Buat grup sendiri dan pilih itemnya, aktifkan atau nonaktifkan grup, dan ubah urutannya</string>
+<string name="summary_reorder_rotor_groups">Geser ke kiri atau kanan dengan tiga jari untuk berpindah antara grup yang aktif di sini, sesuai urutan ini. Gunakan \"Naik\" / \"Pindah ke bawah\" pada baris untuk mengubah urutan dan \"Edit item\" untuk memilih isi grup. Tekan lama baris untuk membuka opsi yang sama.</string>
+<string name="summary_reorder_rotor_group_items">Centang item yang termasuk dalam grup ini, dan gunakan \"Naik\" / \"Pindah ke bawah\" pada baris untuk mengubah urutannya. Mencentang item di sini tidak mengubah menu atau grup lain.</string>
+<string name="rotor_group_create">Buat grup baru</string>
+<string name="rotor_group_name_hint">Nama grup</string>
+<string name="rotor_group_default_name">Grup %1$d</string>
+<string name="rotor_group_edit_items">Edit item</string>
+<string name="rotor_group_rename">Ganti nama grup</string>
+<string name="rotor_group_delete">Hapus grup</string>
+<string name="rotor_group_delete_confirm">Hapus grup “%1$s”? Item di dalamnya tetap ada di menu dan grup lain.</string>
+<string name="rotor_group_deleted">%1$s dihapus</string>
+<string name="rotor_group_last_enabled">Minimal satu grup harus tetap aktif</string>
+</resources>

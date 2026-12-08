@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="html_input_to_desc_values">
+        <item>Кнопка</item>
+        <item>Флажок</item>
+        <item>Выбор цвета</item>
+        <item>Управление датой и временем</item>
+        <item>Управление датой и временем</item>
+        <item>Управление датой</item>
+        <item>Поле для ввода адреса эл. почты</item>
+        <item>Селектор файлов</item>
+        <item></item>
+        <item>Кнопка</item>
+        <item>Управление месяцем</item>
+        <item>Текстовое поле числового ввода</item>
+        <item>Текстовое поле для пароля</item>
+        <item>Кнопка-переключатель</item>
+        <item>Ползунок</item>
+        <item>Сброс</item>
+        <item>Текстовое поле поиска</item>
+        <item>Кнопка</item>
+        <item>Текстовое поле номера телефона</item>
+        <item>Изменить текст</item>
+        <item>Текстовое поле веб-адреса</item>
+        <item>Управление неделей года</item>
+    </string-array>
+    <string-array name="html_role_to_desc_values">
+        <item>Сигнал</item>
+        <item>Всплывающее информационное окно</item>
+        <item>Кнопка</item>
+        <item>Флажок</item>
+        <item>Раскрывающееся меню</item>
+        <item>Всплывающее окно подтверждения</item>
+        <item>Ячейка таблицы</item>
+        <item>Ссылка</item>
+        <item>Журнал</item>
+        <item>Выделяемый текст</item>
+        <item>Пункт меню</item>
+        <item>Флажок</item>
+        <item>Переключатель элемента меню</item>
+        <item>Опции</item>
+        <item>Строка выполнения</item>
+        <item>Кнопка-переключатель</item>
+        <item>Список переключателей</item>
+        <item>Полоса прокрутки</item>
+        <item>Ползунок</item>
+        <item>Счетчик</item>
+        <item>Состояние</item>
+        <item>Вкладка</item>
+        <item>Панель вкладок</item>
+        <item>Текстовое поле</item>
+        <item>Таймер</item>
+        <item>Панель инструментов</item>
+        <item>Всплывающая подсказка</item>
+        <item>Элемент дерева</item>
+    </string-array>
+    <string-array name="html_tag_to_desc_values">
+        <item>Ссылка</item>
+        <item>Заголовок один</item>
+        <item>Заголовок два</item>
+        <item>Заголовок три</item>
+        <item>Заголовок четыре</item>
+        <item>Заголовок пять</item>
+        <item>Заголовок шесть</item>
+        <item>Кнопка</item>
+        <item>Раскрывающееся меню</item>
+        <item>Таблица</item>
+        <item>Текстовое поле</item>
+    </string-array>
+    <string-array name="assistant_alarm_keywords">
+        <item>будильник</item>
+    </string-array>
+    <string-array name="assistant_battery_phrases">
+        <item>батарея</item><item>заряд</item><item>аккумулятор</item>
+    </string-array>
+    <string-array name="assistant_call_keywords">
+        <item>позвони</item><item>набери</item><item>звонок</item>
+    </string-array>
+    <string-array name="assistant_no_keywords">
+        <item>нет</item><item>отмена</item><item>отмени</item>
+    </string-array>
+    <string-array name="assistant_open_keywords">
+        <item>открой</item><item>запусти</item><item>включи</item>
+    </string-array>
+    <string-array name="assistant_time_phrases">
+        <item>который час</item><item>сколько времени</item><item>время</item>
+    </string-array>
+    <string-array name="assistant_yes_keywords">
+        <item>да</item><item>подтверждаю</item><item>хорошо</item>
+    </string-array>
+    <string-array name="pref_night_mode_entries">
+        <item>Как в системе</item>
+        <item>Светлая</item>
+        <item>Тёмная</item>
+    </string-array>
+
+    <!-- VoIP cagri dugmesi arama anahtarlari (2026-10-18). Bunlar GORUNEN
+         metin degil, uygulamanin dugme etiketinde aranan parcalardir.
+         Ingilizce ogeler bilerek birlikte tasinir: bazi uygulamalar etiketi
+         cevirmiyor. Kisa/genel parca YAZILMAZ : Turkcede "ac" yazilsa
+         "Hoparloru ac" dugmesine takilirdi. -->
+    <string-array name="voip_metin_yanitla">
+        <item>ответить</item>
+        <item>принять</item>
+        <item>answer</item>
+        <item>accept</item>
+        <item>pick up</item>
+    </string-array>
+    <string-array name="voip_metin_bitir">
+        <item>завершить вызов</item>
+        <item>завершить звонок</item>
+        <item>покинуть вызов</item>
+        <item>завершить</item>
+        <item>end call</item>
+        <item>hang up</item>
+        <item>leave call</item>
+        <item>disconnect</item>
+    </string-array>
+    <string-array name="voip_metin_reddet">
+        <item>отклонить</item>
+        <item>игнорировать</item>
+        <item>decline</item>
+        <item>reject</item>
+        <item>dismiss</item>
+        <item>ignore</item>
+    </string-array>
+<string-array name="pref_settings_layout_entries">
+<item>Вкладки</item>
+<item>Единый список</item>
+</string-array>
+</resources>

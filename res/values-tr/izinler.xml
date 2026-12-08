@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Genel -> Izinleri ayarla ekrani (IzinlerFragment). -->
+<resources>
+    <string name="izinler_baslik">İzinleri ayarla</string>
+    <string name="izinler_ozet">Uygulamanın kullandığı izinleri gör, ne için gerektiğini öğren ve ver</string>
+    <string name="izin_verildi">verildi</string>
+    <string name="izin_verilmedi">verilmedi</string>
+    <string name="izin_bildirim_erisimi">Bildirim erişimi</string>
+    <string name="izin_bildirim_erisimi_amac">Ekran açılınca bekleyen bildirim sayısını söylemek ve hızlı menüdeki “Medya sarma” ile çalan medyayı sarmak için.</string>
+    <string name="izin_mikrofon">Mikrofon</string>
+    <string name="izin_mikrofon_amac">Dikte ve asistanla sesli konuşma için.</string>
+    <string name="izin_telefon">Telefon</string>
+    <string name="izin_telefon_amac">Çağrıyı hareketle yanıtlayıp sonlandırmak, çağrı sırasında doğru davranmak ve durum çubuğu bilgisinde mobil ağ türünü (4G, 5G) söylemek için.</string>
+    <string name="izin_bildirim_gosterme">Bildirim gösterme</string>
+    <string name="izin_bildirim_gosterme_amac">Ekran okuyucu duraklatıldığında yeniden başlatma bildirimini göstermek için.</string>
+    <string name="izin_rahatsiz_etmeyin">Rahatsız etmeyin erişimi</string>
+    <string name="izin_rahatsiz_etmeyin_amac">Hızlı menüden zil kipini (sessiz, titreşim) değiştirmek için.</string>
+    <string name="izin_kesin_alarm">Alarm ve hatırlatıcılar</string>
+    <string name="izin_kesin_alarm_amac">Konuşan saatin saat başı uyarılarını tam zamanında yapması (Kesin zamanlama) için.</string>
+    <string name="izin_sistem_ayarlari">Sistem ayarlarını değiştirme</string>
+    <string name="izin_sistem_ayarlari_amac">Ekran perdesi açılırken ekran parlaklığını da en düşüğe çekmek için. Verilmese de perde çalışır.</string>
+    <string name="izin_pil">Pil optimizasyonu dışında tutma</string>
+    <string name="izin_pil_amac">Telefonun ekran okuyucuyu arka planda kapatmaması için. Verilmesi önerilir.</string>
+    <string name="izin_guvenli_ayarlar">Güvenli ayarlar (yalnız bilgisayardan)</string>
+    <string name="izin_guvenli_ayarlar_amac">Bazı sistem erişilebilirlik ayarlarını doğrudan değiştirmek için. Yalnız bilgisayardan adb komutuyla verilebilir; çift dokununca komut panoya kopyalanır. Verilmese de uygulama çalışır.</string>
+    <string name="izin_guvenli_ayarlar_kopyalandi">adb komutu panoya kopyalandı</string>
+    <string name="izin_uygulama_bilgisinden">Bu izin daha önce reddedilmiş. Uygulama bilgisi ekranındaki İzinler bölümünden verebilirsiniz.</string>
+    <string name="izin_bildirim_erisimi_kisitli">Anahtar gri ve açılmıyorsa: Uygulama bilgisini açın, sağ üstteki menüden “Kısıtlanmış ayarlara izin ver”i seçin, sonra tekrar deneyin.</string>
+</resources>

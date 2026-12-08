@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="template_containers">
+        <item quantity="other">%1$s 显示 %2$d 个</item>
+        <item quantity="one">%1$s 显示 %2$d 个</item>
+    </plurals>
+    <plurals name="timer_unit_hours">
+    <item quantity="other">%d 小时</item>
+  </plurals>
+    <plurals name="timer_unit_minutes">
+    <item quantity="other">%d 分钟</item>
+  </plurals>
+    <plurals name="timer_unit_seconds">
+    <item quantity="other">%d 秒</item>
+  </plurals>
+    <plurals name="template_list_item_count">
+    <item quantity="one">共 %1$d 项内容，其中 %2$d 项将会被忽略</item>
+    <item quantity="other">共 %1$d 项内容，其中 %2$d 项将会被忽略</item>
+  </plurals>
+    <plurals name="template_list_row_count">
+    <item quantity="one">%1$d 行</item>
+    <item quantity="other">%1$d 行</item>
+  </plurals>
+    <plurals name="template_list_column_count">
+    <item quantity="one">%1$d 列</item>
+    <item quantity="other">%1$d 列</item>
+  </plurals>
+    <plurals name="template_list_total_count">
+    <item quantity="one">%1$d 项</item>
+    <item quantity="other">%1$d 项</item>
+  </plurals>
+<plurals name="bildirim_sayisi">
+<item quantity="other">%d 条通知</item>
+</plurals>
+<plurals name="store_results">
+<item quantity="other">%1$d 个插件</item>
+</plurals>
+<plurals name="store_updating">
+<item quantity="other">正在更新 %1$d 个插件</item>
+</plurals>
+<plurals name="store_updates_available">
+<item quantity="other">有 %d 个插件更新</item>
+</plurals>
+<plurals name="store_updates_installed">
+<item quantity="other">已更新 %d 个插件</item>
+</plurals>
+</resources>

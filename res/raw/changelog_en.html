@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>What's new in version 2.8</title>
+<style>
+body { font-family: sans-serif; line-height: 1.5; margin: 16px; }
+@media (prefers-color-scheme: dark) { body { background: #121212; color: #e8e8e8; } }
+</style>
+</head>
+<body>
+<h1>What's new in version 2.8</h1>
+<ul>
+<li>Braille keyboard sounds: six built-in themes, and your own themes to create and edit, with a sound for each event (typing a character, space, delete, new line, capital letter, cursor moves and more) from any audio file on your phone, plus export and import. Separate from the screen reader's sounds. Hold dots 3 and 6 to switch to the next theme.</li>
+<li>Contracted Turkish braille: chained suffixes now follow vowel harmony (çevireceksin, gelmişsin), words that only begin with the letters of a two-letter contraction are written with dot 4 in front (klavye), and softened words and exceptions come out right (kitabı, harfleri, gerek).</li>
+<li>Menus as a table: under Edit menus, set Menu style to Table (and Table columns to 2, 3 or 4) to see the global and local menus in rows and columns. Swipe right or left for the next or previous row, up or down through the items of the row; the reader says the row and column.</li>
+<li>Calls of apps such as WhatsApp, Telegram and Signal from any screen: magic tap answers a ringing call through its call notification, and a second magic tap ends the call in progress, even after leaving the call screen (with notification access). New Answer call and End call actions can be assigned to gestures; End call declines a ringing call or ends the one in progress, and during a phone call it declines an app's ringing call first.</li>
+<li>Custom menus: under Edit menus > Custom menus, make menus of your own, name them and put in them anything a gesture can do (functions, apps, macros, plugins, other menus), also in folders. Assign a menu to any gesture or volume key with A menu; it opens as a list or a table, as the menu style says.</li>
+<li>Answer and decline calls with swipes: while a call rings, also from WhatsApp, Telegram or Signal, the reading control becomes Call; swipe down to answer and up to decline. A three-finger swipe up or down goes back to the reading controls, and the previous one comes back when the call stops ringing. Turn it off in Focus settings with Answer and decline calls with swipes.</li>
+<li>Menus and calls: in list style, Back or Cancel from a submenu brings back the menu above it on the row it was opened from; a menu opened while another one was closing could not be tapped, now it can. During a phone call, Answer call and magic tap answer an app's ringing call first, and End call declines it while the phone call goes on.</li>
+<li>Game mode: Choose the games made for blind players that you play with gestures. While one of them is in front, explore by touch stops and the whole screen goes to the game; the game's own window is not read, calls and notifications are. Press both volume keys together to bring explore by touch back.</li>
+<li>The gesture started and gesture ended sounds are gone; the vibration at the start of a gesture stays.</li>
+<li>WhatsApp while the other person is typing: the reader no longer freezes for up to half a second after each swipe. The sound that marks the first or last item of a list is now decided without scanning the whole screen, and touching the screen while the reader speaks no longer queries the app.</li>
+<li>New setting Pause touch exploration after a swipe (Touch settings, off by default, 100 to 1000 ms): right after a swipe a new touch is not read for a moment, so a quick next swipe does not move focus to the item under your finger.</li>
+<li>Keyboard: after typing a letter, swiping right or left continues from that key to the next one instead of leaving the keyboard. Gboard redraws its keys after each letter and focus used to drop to the text field.</li>
+<li>Plugin store: installed plugins are managed in the store's Installed tab, which now also offers Run script, Permissions, Global menu and Reload; the separate list on the Plugins screen is gone (it comes back only while the store is switched off). Store rows and details show how many times each plugin was downloaded.</li>
+<li>The app now runs on 64-bit phones only; phones that can only run 32-bit apps stay on the version they have and get no further updates.</li>
+<li>Control center on Xiaomi (MIUI): swiping now moves through its items (Wi-Fi, Bluetooth, brightness and the others); before, focus got stuck between the first items and only explore by touch worked. Swiping no longer gets stuck in other windows whose items do not report their parent either.</li>
+<li>Braille display support (Bluetooth): Freedom Scientific Focus, HumanWare Brailliant, HIMS, Baum, Handy Tech, Alva, Papenmeier, Seika, BrailleMemo, Voyager and similar displays can be connected. Turn it on in Settings > Tools > Use a braille display (off by default). The focused item is shown on the display with the braille table you choose, contracted Turkish included; use the display's keys to pan the line, the cursor routing keys to activate an item, move between items, and use the Home and Back commands. You can also type with the display's keys: on Android 13 and later the text goes straight into the focused field, below Android 13 NVMA's braille keyboard is used; choose the method in Typing from the braille display. USB connections are coming in later versions.</li>
+<li>Speech rate now goes up to TalkBack's highest rate: in the quick menu and in profiles you can go past 100% in 25% steps up to 600%. Your current rate does not change; the highest speed you actually hear depends on your speech engine.</li>
+<li>Page changes are announced: on screens that move page by page, like WhatsApp's photo viewer, changing the page now says "Page 2 of 5", as TalkBack does. Also, with Turn page when content ends off, reaching the end of the list on these screens no longer moves to the next page (for example the next photo).</li>
+<li>Magic tap in a text field: while you edit a text field, the magic tap starts or stops voice dictation, also with advanced text editing off.</li>
+<li>Opening an app or a window now plays the window sound and says its title once; the repeated window events while the screen settles stay silent, as in TalkBack.</li>
+<li>New setting Turn off animations (Focus settings, Android 13 and later, off by default): turns off window and transition animations on the whole phone, so new windows open and are read sooner. Animations come back when you turn it off or turn off the screen reader.</li>
+<li>Double tap is more reliable: after a quick tap the reader waits for the second tap from the moment your finger lifts, so double taps are no longer lost with a fast exploration speed. Touch exploration speed and Keyboard exploration speed now show the real wait in milliseconds (touch 70 to 350, keyboard 0 to 350). If the phone drops a tap while it is busy, the item under your finger is still read.</li>
+<li>WhatsApp: in the save contact window focus no longer keeps jumping to the drag handle and the Close button, small windows get short titles, and swiping through WhatsApp lists responds faster.</li>
+<li>New setting Time between taps (Touch settings, 150 to 500 ms, 250 by default): shorter reads a single tap sooner, longer helps if you tap slowly; slow double taps are no longer lost.</li>
+<li>Settings take effect right away again: sound feedback volume, sound feedback and vibration on or off, vibration strength, speech, Dim screen and emoji settings used to apply only after the screen reader was turned off and on.</li>
+<li>Spanish braille: dots 2-6 and 2-3-5 at the start of a word now type the opening marks ¿ and ¡, as in TalkBack; at the end of a word they stay ? and !.</li>
+</ul>
+<h1>What's new in version 2.7</h1>
+<ul>
+<li>In the settings with the side menu, pulling down in a long list now scrolls it up first; the side menu opens only once the list is at its top.</li>
+<li>New four- and five-finger rotors: turn the whole hand like a dial. By default four fingers go to the next or previous track and five fingers fast forward or rewind the media. Fast forward and rewind can also be assigned to any gesture.</li>
+<li>Gesture settings are now grouped in categories: open a category to see only its gestures. Two-finger back-and-forth, the two- and three-finger rotors and 3, 4 and 5 finger gestures each have an on/off switch, also per app. New three-finger rotor: keep one finger still in the middle and turn the other two around it. Both rotors turn like a dial: turn, come back and turn again without lifting your fingers, while a quick flick stays one step; the two-finger rotor moves between rotor groups by default. Reset is at the bottom of each gesture screen.</li>
+<li>New two-finger gestures: up then down, down then up, left then right and right then left in one movement. Two fingers up then down goes back; the others can be assigned in Basic gestures and Text editing gestures. Advanced gesture detection is now on by default on Android 13 and later.</li>
+<li>New "AI actions" item in the quick menu and rotor: swipe up or down to hear the actions (describe screen, describe focused item, assistant, recognize text) and double-tap to run the one you heard.</li>
+<li>Labelling unlabelled buttons is fixed: a new label is used at once without restarting the screen reader, and the same button no longer gets duplicate labels.</li>
+<li>Pausing speech with a two-finger tap is fixed: tap again with two fingers and speech continues from the word where it stopped, also during continuous reading.</li>
+<li>Plugins can show a read-only text box: give a text or number field <code>readOnly = true</code> (Turkish <code>saltOkunur</code>) in a window form or on a plugin screen. You can read it by character, word or line, select it and copy it, but no keyboard opens and it cannot be changed. The screen reader announces it as “Read only”.</li>
+<li>New plugin event <code>contentChanged</code> (Turkish <code>icerikDegisti</code>): a plugin is told when the screen content changes. Changes are combined and delivered at most four times a second together with how many happened since the last call, so a plugin can measure how busy a screen is without slowing the screen reader down.</li>
+<li>A plugin searching the screen for an element (by its text, description or ID) no longer holds up the screen reader. In WhatsApp, while the other person was typing, such a search could stall the screen reader for more than half a second.</li>
+</ul>
+<h1>What's new in version 2.6</h1>
+<ul>
+<li>You can now choose how the settings are laid out: General &gt; Settings layout. “Tabbed” shows the sections in tabs as before. “Flat list” puts every section, including General, one under another in a single list; tap a section to open its settings.</li>
+<li>Double tap now opens some items that could not be activated before, such as posts sent in Instagram direct messages. When an item does not accept activation, the surrounding message is no longer activated instead; a real tap is made on the item.</li>
+<li>Fixed double tap doing nothing on most items after the screen reader was paused and resumed.</li>
+<li>Stopwatch interval announcements are on time. With a 5-minute interval, “10 minutes” used to be announced at seven and a half minutes.</li>
+<li>“Speak time when screen unlocks” now also speaks when the screen turns on, not only after the lock is opened.</li>
+<li>New quick menu item “Previous / next track”: swipe up for the next track and down for the previous one. On the item you hear what is playing.</li>
+<li>New quick menu item “Media speed”: swipe up or down to change the playback speed in steps of 0.25, from 0.5 to 3. It works in players that allow it, such as podcast and audiobook apps; in apps that do not, the item says so.</li>
+<li>The “Phonetic alphabet” setting now has three choices: “Letter name only”, “Phonetic word only” and the new “Letter and phonetic word”, which reads the letter first and then its phonetic word. Your previous setting is kept.</li>
+<li>While you move your finger over the keyboard, punctuation and symbols are now read in the screen reader's language. Before, most were read with the keyboard's own English name, such as “period”.</li>
+</ul>
+<h1>What's new in version 2.5</h1>
+<ul>
+<li>New “Group rotor navigation” setting (Focus and controls &gt; Edit menus). When it is on, swipe left or right with three fingers to switch between the Quick menu items, Reading controls and All items groups, and swipe up or down with three fingers to move through the items of the selected group. The rotor also shows the items of the selected group. With the setting off, gestures work as before.</li>
+<li>After an update, the new changes are now shown as a notification when the changelog has changed; tap the notification to open the changelog.</li>
+<li>You can create your own rotor groups (Focus and controls &gt; Edit menus &gt; Rotor groups). Use “Create new group” to name a group, then add the reading controls and quick menu items you want and put them in order. Every group, including Quick menu items, Reading controls and All items, can be turned off or moved; swiping left or right with three fingers only switches between the groups that are on. Your own groups can be renamed and deleted. The “Rotor items” setting is now called “All items”.</li>
+<li>The app is now called Non Visual Mobile Access (NVMA). It appears as NVMA in the accessibility settings, in the shortcut and in the on and off messages.</li>
+<li>Plugins can now open their own screens with buttons, check boxes, text fields and lists. A plugin can declare the permissions it needs, and they are granted when you install it. There is also a new Dialer example plugin.</li>
+<li>The global context menu has a new Plugins item. It lists your enabled plugins: choose one to open it, and if it has several scripts, choose the one to run.</li>
+<li>Detailed focus mode can now be turned on or off with a gesture: assign “Detailed focus mode on or off” to a gesture or a volume key shortcut.</li>
+</ul>
+<h1>What's new in version 2.3</h1>
+<ul>
+<li>Plugins can now set timers and send notifications. A plugin can run its script at a set time, every day or at regular intervals, speak and show a notification. Tapping the notification or one of its buttons runs the plugin's script. Timers missed while the phone or the screen reader was off are reported afterwards. When a plugin is removed, disabled or updated, its timers follow. Details and an example Reminder plugin are in the plugin writing guide.</li>
+<li>Plugins can create objects from Java classes directly, as in AndroLua, e.g. <code>File(folder, "name")</code>. This spelling, common in AI-written plugins, used to fail with “attempt to call userdata”. The plugin writing guide now has examples of how to use Java classes.</li>
+<li>Fixed items not opening in Telegram and some other apps when “Activate” was chosen from the actions and double-tapped. The window showing the action name and the gesture animation no longer swallow touches, and the click no longer gets silently lost on some Samsung phones.</li>
+<li>With “Switch to actions automatically” on, touch exploration now switches too: touch an item that has actions and the reading control moves to its actions. Heading, link and control navigation still never switch.</li>
+<li>The action list is now refreshed on every swipe up or down, so if the app changes its actions while focus stays on the same item, you hear the current list. If the action you selected has disappeared meanwhile, no other action runs in its place; you hear “This action is no longer available”.</li>
+<li>When you go back to the previous screen with Back, focus now returns to where you were; before, it sometimes landed on the Back button in the navigation bar.</li>
+</ul>
+<h1>What's new in version 2.2</h1>
+<ul>
+<li>The plugin store has arrived: Tools &gt; Plugins &gt; Plugin store. Like NVDA's store, it has Installed, Updatable, Available and Incompatible tabs and a search field. Each plugin reads out its name, version, author and status; swipe up or down to reach actions such as Install, Update, Remove, Disable, Details and Source code.</li>
+<li>The first time you open the store, the risks of plugins are explained; the store does not open until you accept responsibility.</li>
+<li>NVMA checks for plugin updates once a day and tells you with a silent notification. If you like, plugins you installed from the store can also update themselves automatically (off by default).</li>
+<li>The fingerprint of every downloaded plugin is verified; a file that does not match is not installed. If an update is interrupted, the old version is kept untouched.</li>
+<li>Plugin authors can publish their plugins on GitHub and add them to the store with a form; first-time authors are approved, and later releases reach the store automatically. Details are in the “Publishing your plugin in the store” section of the plugin writing guide.</li>
+</ul>
+<h1>What's new in version 2.1</h1>
+<ul>
+<li>Plugins can now be translated into any language. A plugin package gets a “languages” folder with one translation file per language (for example de.json): the original sentence on the left, its translation on the right. You can translate and share a plugin without knowing how to code. A plugin uses the screen reader's language by default; with “Plugin language” in the plugin's Settings you can choose a language for each plugin. The plugin's name, description, scripts and settings also appear in that language on the Plugins screen, in gesture assignment and in the global context menu. (Tools &gt; Plugins)</li>
+<li>The example plugins (Weather, Be My Eyes, Reading Helper, Automation, Gesture Example) come with Turkish and English translations and can be used as a template for adding a new language. Your assigned gestures and saved settings keep working after the update.</li>
+<li>Tapping a .dgp plugin file in a file manager, in Downloads or in Telegram now opens NVMA and offers to install the plugin. For updates the install window also shows the old and new version, and it lists the languages inside the plugin.</li>
+<li>“Pack from folder” was added to the Plugins screen: pick a folder that contains manifest.json and main.lua, and NVMA checks it, makes a .dgp package and installs it right away if you want. You can prepare a plugin or add a translation on the phone without dealing with zip files.</li>
+<li>On some phones (Xiaomi, Oppo, OnePlus, Vivo, Huawei, Honor and others) the Back, Home and Recent apps keys did not work with slide-to-select and direct touch; this is fixed. Edge swipes starting from the wrong place on some phones were also fixed.</li>
+<li>A “Translating a plugin” section was added to the plugin writing guide.</li>
+</ul>
+<h1>What's new in version 2.0</h1>
+<ul>
+<li>Plugin support was added. Plugins are small Lua programs that add new features to the screen reader, for example sending the screen to Be My Eyes, reading the weather or reading abbreviations in full. Install a plugin (.dgp file) and assign its scripts to a gesture, a volume key or the global context menu. With “Save the plugin writing guide” you can save the guide and give it to an AI assistant to write your own plugin. (Tools &gt; Plugins)</li>
+<li>Emoji reading was fixed. Changing the emoji setting now takes effect immediately, without restarting the screen reader. Emojis are now also read by speech engines that report their language in a different form, such as MultiTTS, eSpeak and RHVoice. (Read emojis)</li>
+<li>After the phone restarts, the screen reader now starts on the lock screen, before you enter your password. Before, on some phones it only started after the phone was unlocked.</li>
+</ul>
+<h1>What's new in version 1.9</h1>
+<ul>
+<li>Macros (automatic click) were added: record the buttons you tap or long press once, then repeat them with a gesture. Go to Focus and controls &gt; Manage gestures &gt; Macros and choose “Record new macro”. You can start recording as default (the macro runs in whichever app is open) or open an app and start; the reader then follows your taps. To finish, use the notification, the global context menu or the “Start or finish macro recording” action. Assign a macro to a gesture in basic or app-specific gestures by choosing “A macro”. You can also create a macro by typing the button texts.</li>
+<li>The rotor now also works in text editing mode. When you enter edit mode the reading control becomes Character, single-finger up and down follow the selected reading control, and turning the rotor switches to another control. To get the new up and down behaviour you may need to use “Reset gestures to factory settings” once on the Focus and controls &gt; Manage gestures &gt; Text editing gestures screen.</li>
+<li>Detailed focus mode was added: turn it on in Focus and controls &gt; Focus settings &gt; Detailed focus mode. When it is on, each piece of text inside a row gets its own focus (for example the name, number and date in the call log) and text the app hides from screen readers is reached too. Double tap still opens the row.</li>
+<li>“Clipboard history” was added to the rotor and reading controls. Swipe up and down to move through the clipboard history. In a text field a double tap pastes the entry at the cursor without deleting the existing text; elsewhere it copies the entry. The clipboard history window now also says how many entries it holds.</li>
+<li>The clipboard reading control is now called “Copy and append”. “Copy last spoken” and “Append last spoken to clipboard” were added to the Global Context Menu; these and “Paste” can also be assigned to gestures and volume keys.</li>
+<li>Clipboard settings were added under Tools: choose how many entries the clipboard history keeps (50 to 1000) and whether Copy and Append also include notifications and pop-ups. By default only text read from the focus is copied, so a notification that arrives while you are on a text is not copied.</li>
+<li>“Reset gestures to factory settings” was added at the top of the Focus and controls &gt; Manage gestures &gt; Edit basic gestures, Text editing gestures and App-specific gestures screens. After you confirm, every gesture returns to its original action; on the app-specific gestures screens the assignments are removed.</li>
+<li>“Focus the first button in dialogs” was added to Focus and controls &gt; Focus settings. When it is on and an alert or dialog opens, focus goes straight to its first button (OK, Allow, Delete...) instead of its title or message. Swipe back to hear the message.</li>
+<li>The translation of the app was completed: texts that were missing in some languages were added to all languages.</li>
+</ul>
+<h1>What's new in version 1.7</h1>
+<ul>
+<li>Added “Set up permissions” to the general settings: it shows the permissions the app uses, what each one is for and whether it is granted; double-tap one to open the screen that grants it. If notification access cannot be turned on, it also explains what to do.</li>
+</ul>
+<h1>What's new in version 1.6</h1>
+<ul>
+<li>Double-press and triple-press assignments for volume key shortcuts did not work; this is fixed. A quick triple press being counted as a double press is also fixed, and the delay setting between presses is now applied.</li>
+<li>Fixed swipes left, right, up and down not working when the phone language was set to Azerbaijani.</li>
+<li>Fixed an issue in the rotor where going back one item from “Default” and returning to “Default” kept adjusting the previous item.</li>
+<li>“Media seek” was added to the quick menu (after “Media volume”) and the rotor. Swipe up to move the playing media 10 seconds forward, swipe down to move it 10 seconds back. The track does not change. Notification access is required.</li>
+<li>Added the “Detailed text” view. It splits the focused text into paragraphs, sentences, words or characters and lists the pieces one under another. Double-tap a piece to hear it spelled out; switching modes keeps your place, and selected pieces can be copied. It is in the Global Context Menu below “Clipboard history” and in the Local Context Menu, and it can also be assigned to a gesture in gesture settings.</li>
+<li>Navigating web pages by headings, links and similar elements is faster. On pages that load more content as you scroll, a swipe is no longer wasted: the page scrolls automatically and the search for the next element continues.</li>
+<li>At high speech rates, long texts start being read sooner.</li>
+<li>Web elements selected in “Web elements in navigation cycle”, such as buttons and text fields, were added to the rotor.</li>
+<li>The “Controls” reading control is now called “Form fields”: it moves between text fields, checkboxes, drop-down lists and buttons. On web pages, use “Button” for buttons only.</li>
+<li>Fixed buttons that did not respond to a double tap in some apps such as Zoom (for example, the mute button in Zoom).</li>
+<li>Status bar information now tells you the charging state, the 2G/3G/4G/5G network type and the connected Bluetooth audio device.</li>
+</ul>
+<h1>What's new in version 1.5</h1>
+<ul>
+<li>You can now edit app-specific gestures.</li>
+<li>Added app-specific speech settings profiles. They will be extended to more settings later.</li>
+<li>Automatic edit mode is now off by default.</li>
+<li>The text editing options in the reading controls now appear only in text fields.</li>
+<li>Translate text, live translation, swap translation languages and close keyboard can now be assigned to text editing gestures.</li>
+<li>Fixed a bug that made the reading control switch to custom actions on its own while navigating with reading controls such as headings, links and buttons. Switching to custom actions automatically now only happens when you swipe left or right between items.</li>
+<li>Added a “Default” option to the reading controls and the rotor: swipe up for the previous item, swipe down for the next.</li>
+<li>When the screen turns on, the number of waiting notifications can now be spoken after the time. Turn it on in the notification settings.</li>
+<li>When selecting text, only the newly selected or deselected part is now read.</li>
+<li>Fixed the “Copy” action in the image description chat.</li>
+<li>Fixed hourly announcements arriving late. Added an “Exact timing” option to the talking clock settings.</li>
+<li>Performance improvements.</li>
+</ul>
+<h1>What's new in version 1.4</h1>
+<ul>
+<li>Moving between items is faster, especially in lists.</li>
+<li>Two-finger text editing gestures (copy, cut, paste, select all) work again.</li>
+<li>Two new options in Focus settings: “Fast list end detection” and “Fast focus check”. They make moving through lists even faster. Turn them off if lists scroll at the wrong moment or items are skipped.</li>
+<li>Reading is smoother when speech dictionaries are used.</li>
+</ul>
+<h1>What's new in version 1.3</h1>
+<ul>
+<li>Crashes that occurred on some phones have been fixed.</li>
+<li>Multi-finger gestures for tapping 3, 4 and 5 times, and for tapping and holding, have been added.</li>
+<li>The Outlook app is now read correctly.</li>
+<li>Actions can now be assigned to more gestures.</li>
+</ul>
+<h1>What's new in version 1.2</h1>
+<ul>
+<li>Dictation can now also be stopped when Google's speech-to-text service is used.</li>
+<li>The actions for going to the top and bottom of the screen have been fixed. On sliders, these actions now move them to their lowest and highest value.</li>
+<li>An issue where some items did not appear in the rotor has been fixed.</li>
+<li>An issue that prevented the braille keyboard's settings menu from opening has been fixed.</li>
+<li>The braille keyboard can now be turned on automatically.</li>
+<li>Turning live translation on and off has been added to the quick menu.</li>
+<li>Sound feedback volume has been added to the quick menu and can now be set in 5% steps.</li>
+</ul>
+<h1>What's new in version 1.1</h1>
+<ul>
+<li>The TalkBack framework and its SDK have been dropped completely in this version.</li>
+<li>Performance and stability have been improved.</li>
+<li>With Gemma 4 models, offline image description and AI chat have been added on supported devices. They work without an internet connection.</li>
+<li>The description system has been improved.</li>
+<li>A TTS equalizer setting is now available.</li>
+<li>New text editing shortcuts have been added. For details, see Focus and controls &gt; Manage gestures &gt; Text editing gestures.</li>
+<li>A live stream feature has been added for apps such as TikTok, YouTube and QQ Chat.</li>
+<li>Dictation and OCR have received several improvements.</li>
+</ul>
+<h2>Removed or disabled features</h2>
+<ul>
+<li>OCR-based subtitle reading has been temporarily disabled because it was unstable.</li>
+<li>Answering calls with a gesture has been disabled because of some conflicts. For now, calls can be answered with a two-finger double tap.</li>
+</ul>
+</body>
+</html>

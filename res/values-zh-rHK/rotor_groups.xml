@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="title_pref_rotor_grouping">分組轉子導覽</string>
+<string name="summary_pref_rotor_grouping">用三指向左或向右滑動，可在已開啟的轉子群組之間切換。用三指向上或向下滑動以及轉子會在所選群組的項目之間移動</string>
+<string name="rotor_group_quick_menu">快速功能表項目</string>
+<string name="rotor_group_reading_controls">朗讀控制</string>
+<string name="rotor_group_all">全部項目</string>
+<string name="whats_new_channel">新功能</string>
+<string name="title_pref_rotor_groups">轉子群組</string>
+<string name="summary_pref_rotor_groups">建立自己的群組並選擇其中的項目，開啟或關閉群組，以及調整它們的次序</string>
+<string name="summary_reorder_rotor_groups">用三指向左或向右滑動時，會按此次序在此處已開啟的群組之間切換。在某一列上使用「向上移動」/「下移」可變更次序，使用「編輯項目」可選擇群組包含的內容。長按某一列亦會顯示相同的選項。</string>
+<string name="summary_reorder_rotor_group_items">勾選屬於此群組的項目，並在某一列上使用「向上移動」/「下移」變更它們的次序。在此勾選項目不會變更其他功能表或群組。</string>
+<string name="rotor_group_create">建立新群組</string>
+<string name="rotor_group_name_hint">群組名稱</string>
+<string name="rotor_group_default_name">群組 %1$d</string>
+<string name="rotor_group_edit_items">編輯項目</string>
+<string name="rotor_group_rename">重新命名群組</string>
+<string name="rotor_group_delete">刪除群組</string>
+<string name="rotor_group_delete_confirm">要刪除群組「%1$s」嗎？其中的項目仍會保留在其他功能表和群組中。</string>
+<string name="rotor_group_deleted">已刪除%1$s</string>
+<string name="rotor_group_last_enabled">必須最少開啟一個群組</string>
+</resources>

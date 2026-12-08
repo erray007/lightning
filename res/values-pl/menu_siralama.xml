@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_action_move_up">Podnieść</string>
+    <string name="menu_action_move_down">Opuszczać</string>
+    <string name="menu_item_moved_up">%1$s przesunęło się w górę, pozycja %2$d z %3$d</string>
+    <string name="menu_item_moved_down">%1$s przesunięto w dół, pozycja %2$d z %3$d</string>
+    <string name="menu_item_position">%1$s, pozycja %2$d z %3$d</string>
+    <string name="title_pref_rotor_items">Wszystkie elementy</string>
+    <string name="summary_pref_rotor_items">Wybierz i uporządkuj elementy, przez które przechodzi rotor. Zawiera wszystko, od elementów sterujących czytaniem i szybkiego menu. Gdy „Grupuj nawigację rotora” jest włączone, ta lista jest grupą Wszystkie elementy; gdy jest wyłączone, rotor zawsze używa tej listy.</string>
+    <string name="summary_reorder_reading_controls">Włącz lub wyłącz elementy i użyj opcji Przesuń w górę/Przesuń w dół w wierszu, aby zmienić jego kolejność.</string>
+    <string name="summary_reorder_rotor">Włącz lub wyłącz elementy i użyj opcji Przesuń w górę/Przesuń w dół w wierszu, aby zmienić jego kolejność. Wszystko, co zostało dodane do elementów sterujących czytaniem lub szybkiego menu, pojawia się tutaj samodzielnie.</string>
+    <string name="shortcut_rotor_next">Następny element rotora</string>
+    <string name="shortcut_rotor_previous">Poprzedni element rotora</string>
+    <string name="menu_action_toggle">Pokaż lub ukryj</string>
+    <string name="menu_item_shown">Wyświetlono %1$s</string>
+    <string name="menu_item_hidden">%1$s ukryte</string>
+</resources>

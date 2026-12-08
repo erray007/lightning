@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="html_input_to_desc_values">
+        <item>बटन</item>
+        <item>टिक बॉक्स</item>
+        <item>रंग पिकर</item>
+        <item>तिथि और समय नियंत्रण</item>
+        <item>तिथि और समय नियंत्रण</item>
+        <item>तिथि नियंत्रण</item>
+        <item>ईमेल पता टेक्स्ट फील्ड</item>
+        <item>फाइल चयनकर्ता</item>
+        <item></item>
+        <item>बटन</item>
+        <item>महीना नियंत्रण</item>
+        <item>अंकीय टेक्स्ट फील्ड</item>
+        <item>पासवर्ड टेक्‍स्‍ट फील्ड</item>
+        <item>रेडियो बटन</item>
+        <item>स्लाइडर</item>
+        <item>रीसेट</item>
+        <item>खोज टेक्स्ट फील्ड</item>
+        <item>बटन</item>
+        <item>फोन नंबर टेक्‍स्‍ट फील्ड</item>
+        <item>टेक्स्ट संपादित करें</item>
+        <item>वेब पता टेक्स्ट फील्ड</item>
+        <item>वर्ष का सप्ताह नियंत्रण</item>
+    </string-array>
+    <string-array name="html_role_to_desc_values">
+        <item>सतर्क</item>
+        <item>जानकारी पॉप-अप</item>
+        <item>बटन</item>
+        <item>टिक बॉक्स</item>
+        <item>ड्रॉपडाउन मेन्यू</item>
+        <item>पुष्टिकरण पॉप-अप</item>
+        <item>ग्रिड सेल</item>
+        <item>लिंक</item>
+        <item>लॉग</item>
+        <item>मार्की टेक्स्ट</item>
+        <item>मेन्यू मद</item>
+        <item>टिकबॉक्स</item>
+        <item>मेन्यू मद रेडियो बटन</item>
+        <item>विकल्प</item>
+        <item>प्रगति पट्टी</item>
+        <item>रेडियो बटन</item>
+        <item>रेडियो बटन सूची</item>
+        <item>स्क्रॉल बार</item>
+        <item>स्लाइडर</item>
+        <item>घुमाएँ बटन</item>
+        <item>स्थिति</item>
+        <item>टैब</item>
+        <item>टैब पैनल</item>
+        <item>टेक्‍स्‍ट बॉक्स</item>
+        <item>टाइमर</item>
+        <item>टूल बार</item>
+        <item>टूल टिप</item>
+        <item>ट्री मद</item>
+    </string-array>
+    <string-array name="html_tag_to_desc_values">
+        <item>लिंक</item>
+        <item>शीर्षक एक</item>
+        <item>शीर्षक दो</item>
+        <item>शीर्षक तीन</item>
+        <item>शीर्षक चार</item>
+        <item>शीर्षक पाँच</item>
+        <item>शीर्षक छः</item>
+        <item>बटन</item>
+        <item>ड्रॉपडाउन मेन्यू</item>
+        <item>तालिका</item>
+        <item>टेक्स्ट फील्ड</item>
+    </string-array>
+    <string-array name="pref_night_mode_entries">
+        <item>सिस्टम के अनुसार</item>
+        <item>लाइट</item>
+        <item>डार्क</item>
+    </string-array>
+    <string-array name="assistant_alarm_keywords">
+        <item>अलार्म</item>
+    </string-array>
+    <string-array name="assistant_battery_phrases">
+        <item>बैटरी</item>
+        <item>चार्ज</item>
+    </string-array>
+    <string-array name="assistant_call_keywords">
+        <item>कॉल</item>
+        <item>फ़ोन करो</item>
+    </string-array>
+    <string-array name="assistant_no_keywords">
+        <item>नहीं</item>
+        <item>रद्द</item>
+    </string-array>
+    <string-array name="assistant_open_keywords">
+        <item>खोलो</item>
+        <item>खोलें</item>
+        <item>चालू करो</item>
+    </string-array>
+    <string-array name="assistant_time_phrases">
+        <item>कितने बजे</item>
+        <item>समय क्या</item>
+    </string-array>
+    <string-array name="assistant_yes_keywords">
+        <item>हाँ</item>
+        <item>हां</item>
+        <item>ठीक है</item>
+    </string-array>
+
+    <!-- VoIP cagri dugmesi arama anahtarlari (2026-10-18). Bunlar GORUNEN
+         metin degil, uygulamanin dugme etiketinde aranan parcalardir.
+         Ingilizce ogeler bilerek birlikte tasinir: bazi uygulamalar etiketi
+         cevirmiyor. Kisa/genel parca YAZILMAZ : Turkcede "ac" yazilsa
+         "Hoparloru ac" dugmesine takilirdi. -->
+    <string-array name="voip_metin_yanitla">
+        <item>जवाब दें</item>
+        <item>उत्तर दें</item>
+        <item>स्वीकार</item>
+        <item>answer</item>
+        <item>accept</item>
+        <item>pick up</item>
+    </string-array>
+    <string-array name="voip_metin_bitir">
+        <item>कॉल समाप्त</item>
+        <item>कॉल खत्म</item>
+        <item>कॉल छोड़ें</item>
+        <item>end call</item>
+        <item>hang up</item>
+        <item>leave call</item>
+        <item>disconnect</item>
+    </string-array>
+    <string-array name="voip_metin_reddet">
+        <item>अस्वीकार</item>
+        <item>अनदेखा</item>
+        <item>decline</item>
+        <item>reject</item>
+        <item>dismiss</item>
+        <item>ignore</item>
+    </string-array>
+<string-array name="pref_settings_layout_entries">
+<item>टैब वाला</item>
+<item>सरल सूची</item>
+</string-array>
+</resources>

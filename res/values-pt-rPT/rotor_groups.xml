@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="title_pref_rotor_grouping">Agrupar a navegação do rotor</string>
+<string name="summary_pref_rotor_grouping">Deslize três dedos para a esquerda ou para a direita para alternar entre os grupos do rotor que estão ativados. Deslizar três dedos para cima ou para baixo e o rotor percorrem os itens do grupo selecionado</string>
+<string name="rotor_group_quick_menu">Itens do menu rápido</string>
+<string name="rotor_group_reading_controls">Controlos de leitura</string>
+<string name="rotor_group_all">Todos os itens</string>
+<string name="whats_new_channel">Novidades</string>
+<string name="title_pref_rotor_groups">Grupos do rotor</string>
+<string name="summary_pref_rotor_groups">Crie os seus próprios grupos e escolha os respetivos itens, ative ou desative grupos e altere a ordem</string>
+<string name="summary_reorder_rotor_groups">Deslizar três dedos para a esquerda ou para a direita alterna, por esta ordem, entre os grupos ativados aqui. Utilize \"Subir\" / \"Mover para baixo\" numa linha para alterar a ordem e \"Editar itens\" para escolher o que um grupo contém. Mantenha premida uma linha para ver as mesmas opções.</string>
+<string name="summary_reorder_rotor_group_items">Assinale os itens que pertencem a este grupo e utilize \"Subir\" / \"Mover para baixo\" numa linha para alterar a respetiva ordem. Assinalar um item aqui não altera os outros menus nem grupos.</string>
+<string name="rotor_group_create">Criar novo grupo</string>
+<string name="rotor_group_name_hint">Nome do grupo</string>
+<string name="rotor_group_default_name">Grupo %1$d</string>
+<string name="rotor_group_edit_items">Editar itens</string>
+<string name="rotor_group_rename">Mudar o nome do grupo</string>
+<string name="rotor_group_delete">Eliminar grupo</string>
+<string name="rotor_group_delete_confirm">Eliminar o grupo “%1$s”? Os respetivos itens continuam nos outros menus e grupos.</string>
+<string name="rotor_group_deleted">%1$s eliminado</string>
+<string name="rotor_group_last_enabled">Pelo menos um grupo tem de ficar ativado</string>
+</resources>

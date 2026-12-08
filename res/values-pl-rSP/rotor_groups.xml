@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="title_pref_rotor_grouping">Grupuj nawigacyjo rotora</string>
+<string name="summary_pref_rotor_grouping">Przeciōng trzyma palcami w lewo abo w prawo, coby przełōnczać miyndzy załōnczōnymi grupami rotora. Przeciōnganie trzyma palcami na wiyrch abo na dōł i rotor przechodzōm bez elymynty ôbranyj grupy</string>
+<string name="rotor_group_quick_menu">Elymynty Gibkigo menu</string>
+<string name="rotor_group_reading_controls">Sterowanie czytaniym</string>
+<string name="rotor_group_all">Wszyjske elymynty</string>
+<string name="whats_new_channel">Nowości</string>
+<string name="title_pref_rotor_groups">Grupy rotora</string>
+<string name="summary_pref_rotor_groups">Twōrz swoje grupy i ôbiyrej jejich elymynty, załōnczej abo wyłōnczej grupy i zmiyniej jejich porzōndek</string>
+<string name="summary_reorder_rotor_groups">Przeciōnganie trzyma palcami w lewo abo w prawo przełōncza w tym porzōndku miyndzy grupami załōnczōnymi sam. Użyj \"Podnieść\" / \"Opuszczać\" na rzyndzie, coby zmiynić porzōndek, i \"Edytuj elymynty\", coby ôbrać, co je w grupie. Te same ôpcyje pokazujōm sie po dugim przitrzimaniu rzyndu.</string>
+<string name="summary_reorder_rotor_group_items">Zaznacz elymynty, kere majōm być w tyj grupie, i użyj \"Podnieść\" / \"Opuszczać\" na rzyndzie, coby zmiynić jejich porzōndek. Zaznaczynie elymyntu sam niy zmiynio inszych menu ani grup.</string>
+<string name="rotor_group_create">Utwōrz nowo grupa</string>
+<string name="rotor_group_name_hint">Miano grupy</string>
+<string name="rotor_group_default_name">Grupa %1$d</string>
+<string name="rotor_group_edit_items">Edytuj elymynty</string>
+<string name="rotor_group_rename">Zmiyń miano grupy</string>
+<string name="rotor_group_delete">Wyciep grupa</string>
+<string name="rotor_group_delete_confirm">Wyciepnōńć grupa „%1$s”? Jeji elymynty ôstanōm we inszych menu i grupach.</string>
+<string name="rotor_group_deleted">Wyciepniynto: %1$s</string>
+<string name="rotor_group_last_enabled">Co nojmynij jedna grupa musi ôstać załōnczōno</string>
+</resources>

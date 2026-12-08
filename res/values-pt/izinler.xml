@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- General -> Set up permissions screen (IzinlerFragment). -->
+<resources>
+<string name="izinler_baslik">Configurar permissões</string>
+<string name="izinler_ozet">Veja as permissões que o app usa, para que serve cada uma e conceda-as</string>
+<string name="izin_verildi">concedida</string>
+<string name="izin_verilmedi">não concedida</string>
+<string name="izin_bildirim_erisimi">Acesso a notificações</string>
+<string name="izin_bildirim_erisimi_amac">Para dizer o número de notificações em espera quando a tela liga e para avançar e retroceder a mídia em reprodução com “Avanço e retrocesso de mídia” no menu rápido.</string>
+<string name="izin_mikrofon">Microfone</string>
+<string name="izin_mikrofon_amac">Para ditado e para falar com o assistente.</string>
+<string name="izin_telefon">Telefone</string>
+<string name="izin_telefon_amac">Para atender e encerrar chamadas com um gesto, funcionar corretamente durante chamadas e dizer o tipo de rede móvel (4G, 5G) nas informações da barra de status.</string>
+<string name="izin_bildirim_gosterme">Mostrar notificações</string>
+<string name="izin_bildirim_gosterme_amac">Para mostrar a notificação que retoma o leitor de tela depois de pausado.</string>
+<string name="izin_rahatsiz_etmeyin">Acesso ao Não perturbe</string>
+<string name="izin_rahatsiz_etmeyin_amac">Para mudar o modo de toque (silencioso, vibrar) pelo menu rápido.</string>
+<string name="izin_kesin_alarm">Alarmes e lembretes</string>
+<string name="izin_kesin_alarm_amac">Para que o relógio falante anuncie a hora exatamente no horário (programação exata).</string>
+<string name="izin_sistem_ayarlari">Modificar configurações do sistema</string>
+<string name="izin_sistem_ayarlari_amac">Para também diminuir o brilho da tela quando a cortina de tela está ativada. A cortina funciona sem isso.</string>
+<string name="izin_pil">Excluir da otimização de bateria</string>
+<string name="izin_pil_amac">Para que o telefone não feche o leitor de tela em segundo plano. Recomendado.</string>
+<string name="izin_guvenli_ayarlar">Configurações seguras (somente pelo computador)</string>
+<string name="izin_guvenli_ayarlar_amac">Para alterar diretamente algumas configurações de acessibilidade do sistema. Só pode ser concedida por um computador com um comando adb; toque duas vezes para copiar o comando. O app funciona sem isso.</string>
+<string name="izin_guvenli_ayarlar_kopyalandi">Comando adb copiado para a área de transferência</string>
+<string name="izin_uygulama_bilgisinden">Esta permissão foi negada antes. Você pode concedê-la na seção Permissões da tela de informações do app.</string>
+<string name="izin_bildirim_erisimi_kisitli">Se a chave estiver cinza e não ligar: abra as Informações do app, toque no menu no canto superior direito, escolha “Permitir configurações restritas” e tente novamente.</string>
+</resources>

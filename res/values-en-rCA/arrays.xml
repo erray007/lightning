@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="assistant_alarm_keywords">
+        <item>alarm</item>
+    </string-array>
+    <string-array name="assistant_battery_phrases">
+        <item>battery</item><item>charge level</item>
+    </string-array>
+    <string-array name="assistant_call_keywords">
+        <item>call</item><item>dial</item>
+    </string-array>
+    <string-array name="assistant_no_keywords">
+        <item>no</item><item>cancel</item>
+    </string-array>
+    <string-array name="assistant_open_keywords">
+        <item>open</item><item>start</item><item>launch</item>
+    </string-array>
+    <string-array name="assistant_time_phrases">
+        <item>what time</item><item>time is it</item>
+    </string-array>
+    <string-array name="assistant_yes_keywords">
+        <item>yes</item><item>confirm</item><item>ok</item>
+    </string-array>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_action_move_up">Naik</string>
+    <string name="menu_action_move_down">Pindah ke bawah</string>
+    <string name="menu_item_moved_up">%1$s naik, posisi %2$d dari %3$d</string>
+    <string name="menu_item_moved_down">%1$s turun, posisi %2$d dari %3$d</string>
+    <string name="menu_item_position">%1$s, posisi %2$d dari %3$d</string>
+    <string name="title_pref_rotor_items">Semua item</string>
+    <string name="summary_pref_rotor_items">Pilih dan urutkan item yang dilalui oleh rotor. Berisi segalanya mulai dari kontrol membaca dan menu cepat. Saat “Kelompokkan navigasi rotor” aktif, daftar ini adalah grup Semua item; saat nonaktif, rotor selalu memakai daftar ini.</string>
+    <string name="summary_reorder_reading_controls">Aktifkan atau nonaktifkan item, dan gunakan Pindah ke atas / Pindah ke bawah pada satu baris untuk mengubah urutannya.</string>
+    <string name="summary_reorder_rotor">Aktifkan atau nonaktifkan item, dan gunakan Pindah ke atas / Pindah ke bawah pada satu baris untuk mengubah urutannya. Apa pun yang ditambahkan ke kontrol membaca atau menu cepat akan muncul dengan sendirinya di sini.</string>
+    <string name="shortcut_rotor_next">Item rotor berikutnya</string>
+    <string name="shortcut_rotor_previous">Item rotor sebelumnya</string>
+    <string name="menu_action_toggle">Tampilkan atau sembunyikan</string>
+    <string name="menu_item_shown">%1$s ditampilkan</string>
+    <string name="menu_item_hidden">%1$s disembunyikan</string>
+</resources>

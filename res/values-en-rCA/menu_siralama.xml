@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_action_move_up">Move up</string>
+    <string name="menu_action_move_down">Move down</string>
+    <string name="menu_item_moved_up">%1$s moved up, position %2$d of %3$d</string>
+    <string name="menu_item_moved_down">%1$s moved down, position %2$d of %3$d</string>
+    <string name="menu_item_position">%1$s, position %2$d of %3$d</string>
+    <string name="title_pref_rotor_items">All items</string>
+    <string name="summary_pref_rotor_items">Choose and order the items the rotor cycles through. Contains everything from the reading controls and the quick menu. When “Group rotor navigation” is on, this list is the All items group; when it is off, the rotor always uses this list.</string>
+    <string name="summary_reorder_reading_controls">Turn items on or off, and use Move up / Move down on a row to change its order.</string>
+    <string name="summary_reorder_rotor">Turn items on or off, and use Move up / Move down on a row to change its order. Anything added to the reading controls or the quick menu shows up here on its own.</string>
+    <string name="shortcut_rotor_next">Next rotor item</string>
+    <string name="shortcut_rotor_previous">Previous rotor item</string>
+    <string name="menu_action_toggle">Show or hide</string>
+    <string name="menu_item_shown">%1$s shown</string>
+    <string name="menu_item_hidden">%1$s hidden</string>
+</resources>

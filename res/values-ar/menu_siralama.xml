@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_action_move_up">تحرك للأعلى</string>
+    <string name="menu_action_move_down">تحرك للأسفل</string>
+    <string name="menu_item_moved_up">تم نقل %1$s للأعلى، الموضع %2$d من %3$d</string>
+    <string name="menu_item_moved_down">انتقل %1$s إلى الأسفل، الموضع %2$d من %3$d</string>
+    <string name="menu_item_position">%1$s، الموضع %2$d من %3$d</string>
+    <string name="title_pref_rotor_items">كل العناصر</string>
+    <string name="summary_pref_rotor_items">اختر العناصر التي يدور الدوار خلالها ورتبها. يحتوي على كل شيء من عناصر التحكم في القراءة والقائمة السريعة. عند تشغيل «تجميع التنقل بالدوار» تكون هذه القائمة مجموعة «كل العناصر»، وعند إيقافه يستخدم الدوار هذه القائمة دائمًا.</string>
+    <string name="summary_reorder_reading_controls">قم بتشغيل العناصر أو إيقاف تشغيلها، واستخدم تحريك لأعلى / تحريك لأسفل في صف واحد لتغيير ترتيبه.</string>
+    <string name="summary_reorder_rotor">قم بتشغيل العناصر أو إيقاف تشغيلها، واستخدم تحريك لأعلى / تحريك لأسفل في صف واحد لتغيير ترتيبه. أي شيء يضاف إلى عناصر التحكم في القراءة أو القائمة السريعة يظهر هنا من تلقاء نفسه.</string>
+    <string name="shortcut_rotor_next">العنصر الدوار التالي</string>
+    <string name="shortcut_rotor_previous">العنصر الدوار السابق</string>
+    <string name="menu_action_toggle">إظهار أو إخفاء</string>
+    <string name="menu_item_shown">تم عرض %1$s</string>
+    <string name="menu_item_hidden">%1$s مخفي</string>
+</resources>

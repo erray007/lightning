@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_pref_native_role_announce">الإعلان عن أدوار العناصر غير التابعة للويب</string>
+    <string name="summary_pref_native_role_announce">اختر أدوار العناصر التي سيتم الإعلان عنها عند التركيز خارج صفحات الويب</string>
+    <string name="role_name_checkbox">خانة الاختيار</string>
+    <string name="role_name_dropdown">القائمة المنسدلة</string>
+    <string name="role_name_edit_field">حقل النص</string>
+    <string name="role_name_switch">يُحوّل</string>
+    <string name="role_name_slider">المنزلق</string>
+    <string name="role_name_table_row_column">صف الجدول والعمود</string>
+</resources>

@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="html_input_to_desc_values">
+        <item>버튼</item>
+        <item>체크박스</item>
+        <item>색상 선택</item>
+        <item>날짜 및 시간 조절</item>
+        <item>날짜 및 시간 조절</item>
+        <item>날짜 조절</item>
+        <item>이메일 주소 입력창</item>
+        <item>파일 선택</item>
+        <item></item>
+        <item>버튼</item>
+        <item>월 조절</item>
+        <item>숫자 입력창</item>
+        <item>비밀번호 입력창</item>
+        <item>라디오 버튼</item>
+        <item>슬라이더</item>
+        <item>초기화</item>
+        <item>검색창</item>
+        <item>버튼</item>
+        <item>전화번호 입력창</item>
+        <item>텍스트 편집</item>
+        <item>웹 주소 입력창</item>
+        <item>몇 번째 주인지 조절</item>
+    </string-array>
+    <string-array name="html_role_to_desc_values">
+        <item>알림</item>
+        <item>정보 팝업</item>
+        <item>버튼</item>
+        <item>체크박스</item>
+        <item>드롭다운 메뉴</item>
+        <item>확인 팝업</item>
+        <item>격자형 셀</item>
+        <item>링크</item>
+        <item>로그</item>
+        <item>마퀴 텍스트</item>
+        <item>메뉴 항목</item>
+        <item>체크박스</item>
+        <item>메뉴 항목 라디오 버튼</item>
+        <item>옵션</item>
+        <item>진행바</item>
+        <item>라디오 버튼</item>
+        <item>라디오 버튼 목록</item>
+        <item>스크롤 표시줄</item>
+        <item>슬라이더</item>
+        <item>스핀 버튼</item>
+        <item>상태</item>
+        <item>탭</item>
+        <item>탭 패널</item>
+        <item>텍스트 상자</item>
+        <item>타이머</item>
+        <item>툴바</item>
+        <item>도구 팁</item>
+        <item>트리 항목</item>
+    </string-array>
+    <string-array name="html_tag_to_desc_values">
+        <item>링크</item>
+        <item>제목1</item>
+        <item>제목2</item>
+        <item>제목3</item>
+        <item>제목4</item>
+        <item>제목5</item>
+        <item>제목6</item>
+        <item>버튼</item>
+        <item>드롭다운 메뉴</item>
+        <item>표</item>
+        <item>문자 입력창</item>
+    </string-array>
+    <string-array name="pref_night_mode_entries">
+        <item>시스템 설정 따르기</item>
+        <item>라이트</item>
+        <item>다크</item>
+    </string-array>
+    <string-array name="assistant_alarm_keywords">
+        <item>알람</item>
+    </string-array>
+    <string-array name="assistant_battery_phrases">
+        <item>배터리</item>
+        <item>충전 상태</item>
+    </string-array>
+    <string-array name="assistant_call_keywords">
+        <item>전화</item>
+        <item>통화</item>
+    </string-array>
+    <string-array name="assistant_no_keywords">
+        <item>아니요</item>
+        <item>취소</item>
+    </string-array>
+    <string-array name="assistant_open_keywords">
+        <item>열어</item>
+        <item>실행</item>
+        <item>켜</item>
+    </string-array>
+    <string-array name="assistant_time_phrases">
+        <item>몇 시</item>
+        <item>시간</item>
+    </string-array>
+    <string-array name="assistant_yes_keywords">
+        <item>예</item>
+        <item>확인</item>
+        <item>네</item>
+    </string-array>
+
+    <!-- VoIP cagri dugmesi arama anahtarlari (2026-10-18). Bunlar GORUNEN
+         metin degil, uygulamanin dugme etiketinde aranan parcalardir.
+         Ingilizce ogeler bilerek birlikte tasinir: bazi uygulamalar etiketi
+         cevirmiyor. Kisa/genel parca YAZILMAZ : Turkcede "ac" yazilsa
+         "Hoparloru ac" dugmesine takilirdi. -->
+    <string-array name="voip_metin_yanitla">
+        <item>응답</item>
+        <item>전화 받기</item>
+        <item>수락</item>
+        <item>answer</item>
+        <item>accept</item>
+        <item>pick up</item>
+    </string-array>
+    <string-array name="voip_metin_bitir">
+        <item>통화 종료</item>
+        <item>전화 끊기</item>
+        <item>통화 나가기</item>
+        <item>end call</item>
+        <item>hang up</item>
+        <item>leave call</item>
+        <item>disconnect</item>
+    </string-array>
+    <string-array name="voip_metin_reddet">
+        <item>거절</item>
+        <item>수신 거부</item>
+        <item>무시</item>
+        <item>decline</item>
+        <item>reject</item>
+        <item>dismiss</item>
+        <item>ignore</item>
+    </string-array>
+<string-array name="pref_settings_layout_entries">
+<item>탭</item>
+<item>단일 목록</item>
+</string-array>
+</resources>

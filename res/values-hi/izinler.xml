@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- General -> Set up permissions screen (IzinlerFragment). -->
+<resources>
+<string name="izinler_baslik">अनुमतियाँ सेट करें</string>
+<string name="izinler_ozet">देखें कि ऐप कौन-सी अनुमतियाँ इस्तेमाल करता है, हर एक किस लिए है, और उन्हें दें</string>
+<string name="izin_verildi">दी गई</string>
+<string name="izin_verilmedi">नहीं दी गई</string>
+<string name="izin_bildirim_erisimi">सूचना ऐक्सेस</string>
+<string name="izin_bildirim_erisimi_amac">स्क्रीन चालू होने पर प्रतीक्षा कर रही सूचनाओं की संख्या बताने के लिए, और क्विक मेनू में “मीडिया आगे-पीछे करें” से चल रहे मीडिया को आगे-पीछे करने के लिए।</string>
+<string name="izin_mikrofon">माइक्रोफ़ोन</string>
+<string name="izin_mikrofon_amac">डिक्टेशन और सहायक से बात करने के लिए।</string>
+<string name="izin_telefon">फ़ोन</string>
+<string name="izin_telefon_amac">जेस्चर से कॉल उठाने और खत्म करने, कॉल के दौरान सही ढंग से काम करने, और स्टेटस बार जानकारी में मोबाइल नेटवर्क का प्रकार (4G, 5G) बताने के लिए।</string>
+<string name="izin_bildirim_gosterme">सूचनाएँ दिखाएँ</string>
+<string name="izin_bildirim_gosterme_amac">रोके जाने के बाद स्क्रीन रीडर को फिर से शुरू करने वाली सूचना दिखाने के लिए।</string>
+<string name="izin_rahatsiz_etmeyin">परेशान न करें का ऐक्सेस</string>
+<string name="izin_rahatsiz_etmeyin_amac">क्विक मेनू से रिंगर मोड (साइलेंट, वाइब्रेट) बदलने के लिए।</string>
+<string name="izin_kesin_alarm">अलार्म और रिमाइंडर</string>
+<string name="izin_kesin_alarm_amac">ताकि बोलने वाली घड़ी ठीक समय पर घंटा बताए (सटीक शेड्यूलिंग)।</string>
+<string name="izin_sistem_ayarlari">सिस्टम सेटिंग बदलें</string>
+<string name="izin_sistem_ayarlari_amac">स्क्रीन पर्दा चालू होने पर स्क्रीन की चमक भी कम करने के लिए। पर्दा इसके बिना भी काम करता है।</string>
+<string name="izin_pil">बैटरी ऑप्टिमाइज़ेशन से बाहर रखें</string>
+<string name="izin_pil_amac">ताकि फ़ोन बैकग्राउंड में स्क्रीन रीडर बंद न करे। सुझाया गया।</string>
+<string name="izin_guvenli_ayarlar">सुरक्षित सेटिंग (सिर्फ़ कंप्यूटर से)</string>
+<string name="izin_guvenli_ayarlar_amac">सिस्टम की कुछ सुलभता सेटिंग सीधे बदलने के लिए। इसे सिर्फ़ कंप्यूटर से adb कमांड के ज़रिए दिया जा सकता है; कमांड कॉपी करने के लिए दो बार टैप करें। ऐप इसके बिना भी काम करता है।</string>
+<string name="izin_guvenli_ayarlar_kopyalandi">adb कमांड क्लिपबोर्ड पर कॉपी हो गया</string>
+<string name="izin_uygulama_bilgisinden">यह अनुमति पहले अस्वीकार की गई थी। आप इसे ऐप जानकारी स्क्रीन के अनुमतियाँ सेक्शन में दे सकते हैं।</string>
+<string name="izin_bildirim_erisimi_kisitli">अगर स्विच धूसर है और चालू नहीं होता: ऐप जानकारी खोलें, ऊपर दाईं ओर मेनू पर टैप करें और “प्रतिबंधित सेटिंग की अनुमति दें” चुनें, फिर दोबारा कोशिश करें।</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_action_move_up">เลื่อนขึ้น</string>
+    <string name="menu_action_move_down">เลื่อนลง</string>
+    <string name="menu_item_moved_up">%1$s ขยับขึ้น ตำแหน่ง %2$d จาก %3$d</string>
+    <string name="menu_item_moved_down">%1$s ย้ายลง ตำแหน่ง %2$d จาก %3$d</string>
+    <string name="menu_item_position">%1$s ตำแหน่ง %2$d จาก %3$d</string>
+    <string name="title_pref_rotor_items">รายการทั้งหมด</string>
+    <string name="summary_pref_rotor_items">เลือกและเรียงลำดับรายการที่โรเตอร์หมุนผ่าน มีทุกอย่างตั้งแต่ส่วนควบคุมการอ่านและเมนูด่วน เมื่อเปิด “จัดกลุ่มการนำทางด้วยโรเตอร์” รายการนี้คือกลุ่มรายการทั้งหมด เมื่อปิด โรเตอร์จะใช้รายการนี้เสมอ</string>
+    <string name="summary_reorder_reading_controls">เปิดหรือปิดรายการ และใช้เลื่อนขึ้น / เลื่อนลงบนแถวเพื่อเปลี่ยนลำดับ</string>
+    <string name="summary_reorder_rotor">เปิดหรือปิดรายการ และใช้เลื่อนขึ้น / เลื่อนลงบนแถวเพื่อเปลี่ยนลำดับ อะไรก็ตามที่เพิ่มลงในส่วนควบคุมการอ่านหรือเมนูด่วนจะแสดงที่นี่เพียงลำพัง</string>
+    <string name="shortcut_rotor_next">รายการโรเตอร์ถัดไป</string>
+    <string name="shortcut_rotor_previous">รายการโรเตอร์ก่อนหน้า</string>
+    <string name="menu_action_toggle">แสดงหรือซ่อน</string>
+    <string name="menu_item_shown">แสดง %1$s แล้ว</string>
+    <string name="menu_item_hidden">ซ่อน %1$s แล้ว</string>
+</resources>

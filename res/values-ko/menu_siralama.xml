@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_action_move_up">위로 이동</string>
+    <string name="menu_action_move_down">아래로 이동</string>
+    <string name="menu_item_moved_up">%1$s 위로 이동했습니다. %3$d 중 %2$d 위치입니다.</string>
+    <string name="menu_item_moved_down">%1$s이(가) 아래로 이동했습니다. %3$d 중 %2$d 위치입니다.</string>
+    <string name="menu_item_position">%1$s, %3$d 중 %2$d 위치</string>
+    <string name="title_pref_rotor_items">모든 항목</string>
+    <string name="summary_pref_rotor_items">로터가 순환하는 항목을 선택하고 주문하십시오. 읽기 제어 기능과 빠른 메뉴의 모든 것이 포함되어 있습니다. “로터 탐색 그룹화”이(가) 켜져 있으면 이 목록이 모든 항목 그룹이 되고, 꺼져 있으면 로터는 항상 이 목록을 사용합니다.</string>
+    <string name="summary_reorder_reading_controls">항목을 켜거나 끄고 행에서 위로 이동/아래로 이동을 사용하여 순서를 변경합니다.</string>
+    <string name="summary_reorder_rotor">항목을 켜거나 끄고 행에서 위로 이동/아래로 이동을 사용하여 순서를 변경합니다. 읽기 제어 기능이나 빠른 메뉴에 추가된 모든 항목은 여기에 자체적으로 표시됩니다.</string>
+    <string name="shortcut_rotor_next">다음 로터 항목</string>
+    <string name="shortcut_rotor_previous">이전 로터 품목</string>
+    <string name="menu_action_toggle">표시 또는 숨기기</string>
+    <string name="menu_item_shown">%1$s 표시됨</string>
+    <string name="menu_item_hidden">%1$s 숨김</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_action_move_up">Monter</string>
+    <string name="menu_action_move_down">Descendre</string>
+    <string name="menu_item_moved_up">%1$s a progressé, position %2$d sur %3$d</string>
+    <string name="menu_item_moved_down">%1$s a été déplacé vers le bas, position %2$d sur %3$d</string>
+    <string name="menu_item_position">%1$s, position %2$d sur %3$d</string>
+    <string name="title_pref_rotor_items">Tous les éléments</string>
+    <string name="summary_pref_rotor_items">Choisissez et commandez les articles parcourus par le rotor. Contient tout, depuis les commandes de lecture et le menu rapide. Lorsque « Grouper la navigation du rotor » est activé, cette liste correspond au groupe Tous les éléments ; lorsqu\'il est désactivé, le rotor utilise toujours cette liste.</string>
+    <string name="summary_reorder_reading_controls">Activez ou désactivez les éléments et utilisez Monter / Descendre sur une ligne pour modifier son ordre.</string>
+    <string name="summary_reorder_rotor">Activez ou désactivez les éléments et utilisez Monter / Descendre sur une ligne pour modifier son ordre. Tout ce qui est ajouté aux commandes de lecture ou au menu rapide apparaît ici seul.</string>
+    <string name="shortcut_rotor_next">Article suivant</string>
+    <string name="shortcut_rotor_previous">Article précédent du rotor</string>
+    <string name="menu_action_toggle">Afficher ou masquer</string>
+    <string name="menu_item_shown">%1$s affiché</string>
+    <string name="menu_item_hidden">%1$s masqué</string>
+</resources>

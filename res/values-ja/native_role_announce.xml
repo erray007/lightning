@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="title_pref_native_role_announce">非 Web 要素の役割を発表する</string>
+    <string name="summary_pref_native_role_announce">Web ページの外側にフォーカスしたときにどの要素の役割を発表するかを選択します</string>
+    <string name="role_name_checkbox">チェックボックス</string>
+    <string name="role_name_dropdown">ドロップダウンリスト</string>
+    <string name="role_name_edit_field">テキストフィールド</string>
+    <string name="role_name_switch">スイッチ</string>
+    <string name="role_name_slider">スライダー</string>
+    <string name="role_name_table_row_column">テーブルの行と列</string>
+</resources>

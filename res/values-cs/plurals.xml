@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="template_containers">
+        <item quantity="other">%1$s zobrazuje %2$d položek</item>
+        <item quantity="one">%1$s zobrazuje %2$d položek</item>
+    </plurals>
+    <plurals name="timer_unit_hours">
+        <item quantity="one">%d hodina</item>
+        <item quantity="few">%d hodiny</item>
+        <item quantity="many">%d hodiny</item>
+        <item quantity="other">%d hodin</item>
+    </plurals>
+    <plurals name="timer_unit_minutes">
+        <item quantity="one">%d minuta</item>
+        <item quantity="few">%d minuty</item>
+        <item quantity="many">%d minuty</item>
+        <item quantity="other">%d minut</item>
+    </plurals>
+    <plurals name="timer_unit_seconds">
+        <item quantity="one">%d sekunda</item>
+        <item quantity="few">%d sekundy</item>
+        <item quantity="many">%d sekundy</item>
+        <item quantity="other">%d sekund</item>
+    </plurals>
+    <plurals name="template_list_item_count">
+    <item quantity="one">%1$d položka, %2$d se ignoruje</item>
+    <item quantity="few">%1$d položky, %2$d se ignoruje</item>
+    <item quantity="many">%1$d položky, %2$d se ignoruje</item>
+    <item quantity="other">%1$d položek, %2$d se ignoruje</item>
+  </plurals>
+    <plurals name="template_list_row_count">
+    <item quantity="one">%1$d řádek</item>
+    <item quantity="few">%1$d řádky</item>
+    <item quantity="many">%1$d řádku</item>
+    <item quantity="other">%1$d řádků</item>
+  </plurals>
+    <plurals name="template_list_column_count">
+    <item quantity="one">%1$d sloupec</item>
+    <item quantity="few">%1$d sloupce</item>
+    <item quantity="many">%1$d sloupce</item>
+    <item quantity="other">%1$d sloupců</item>
+  </plurals>
+    <plurals name="template_list_total_count">
+    <item quantity="one">%1$d položka</item>
+    <item quantity="few">%1$d položky</item>
+    <item quantity="many">%1$d položky</item>
+    <item quantity="other">%1$d položek</item>
+  </plurals>
+<plurals name="bildirim_sayisi">
+<item quantity="one">%d oznámení</item>
+<item quantity="few">%d oznámení</item>
+<item quantity="many">%d oznámení</item>
+<item quantity="other">%d oznámení</item>
+</plurals>
+<plurals name="store_results">
+<item quantity="one">%1$d plugin</item>
+<item quantity="few">%1$d pluginy</item>
+<item quantity="many">%1$d pluginu</item>
+<item quantity="other">%1$d pluginů</item>
+</plurals>
+<plurals name="store_updating">
+<item quantity="one">Aktualizuje se %1$d plugin</item>
+<item quantity="few">Aktualizují se %1$d pluginy</item>
+<item quantity="many">Aktualizuje se %1$d pluginu</item>
+<item quantity="other">Aktualizuje se %1$d pluginů</item>
+</plurals>
+<plurals name="store_updates_available">
+<item quantity="one">K dispozici je %d aktualizace pluginu</item>
+<item quantity="few">K dispozici jsou %d aktualizace pluginů</item>
+<item quantity="many">K dispozici je %d aktualizace pluginů</item>
+<item quantity="other">K dispozici je %d aktualizací pluginů</item>
+</plurals>
+<plurals name="store_updates_installed">
+<item quantity="one">%d plugin aktualizován</item>
+<item quantity="few">%d pluginy aktualizovány</item>
+<item quantity="many">%d pluginu aktualizováno</item>
+<item quantity="other">%d pluginů aktualizováno</item>
+</plurals>
+</resources>

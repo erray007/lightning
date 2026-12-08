@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="title_pref_rotor_grouping">Grupuj nawigację rotora</string>
+<string name="summary_pref_rotor_grouping">Przesuń trzema palcami w lewo lub w prawo, aby przełączać między włączonymi grupami rotora. Przesuwanie trzema palcami w górę lub w dół oraz rotor przechodzą przez elementy wybranej grupy</string>
+<string name="rotor_group_quick_menu">Elementy skróconego menu</string>
+<string name="rotor_group_reading_controls">Sterowanie odczytem</string>
+<string name="rotor_group_all">Wszystkie elementy</string>
+<string name="whats_new_channel">Nowości</string>
+<string name="title_pref_rotor_groups">Grupy rotora</string>
+<string name="summary_pref_rotor_groups">Twórz własne grupy i wybieraj ich elementy, włączaj lub wyłączaj grupy i zmieniaj ich kolejność</string>
+<string name="summary_reorder_rotor_groups">Przesuwanie trzema palcami w lewo lub w prawo przełącza w tej kolejności między grupami włączonymi tutaj. Użyj akcji \"Podnieść\" / \"Opuszczać\" na wierszu, aby zmienić kolejność, i \"Edytuj elementy\", aby wybrać zawartość grupy. Te same opcje pojawiają się po przytrzymaniu wiersza.</string>
+<string name="summary_reorder_rotor_group_items">Zaznacz elementy, które mają należeć do tej grupy, i użyj akcji \"Podnieść\" / \"Opuszczać\" na wierszu, aby zmienić ich kolejność. Zaznaczenie elementu tutaj nie zmienia innych menu ani grup.</string>
+<string name="rotor_group_create">Utwórz nową grupę</string>
+<string name="rotor_group_name_hint">Nazwa grupy</string>
+<string name="rotor_group_default_name">Grupa %1$d</string>
+<string name="rotor_group_edit_items">Edytuj elementy</string>
+<string name="rotor_group_rename">Zmień nazwę grupy</string>
+<string name="rotor_group_delete">Usuń grupę</string>
+<string name="rotor_group_delete_confirm">Usunąć grupę „%1$s”? Jej elementy pozostaną w innych menu i grupach.</string>
+<string name="rotor_group_deleted">Usunięto: %1$s</string>
+<string name="rotor_group_last_enabled">Co najmniej jedna grupa musi pozostać włączona</string>
+</resources>

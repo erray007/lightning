@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="title_pref_rotor_grouping">Rotor-Navigation gruppieren</string>
+<string name="summary_pref_rotor_grouping">Wischen Sie mit drei Fingern nach links oder rechts, um zwischen den eingeschalteten Rotor-Gruppen zu wechseln. Wischen mit drei Fingern nach oben oder unten und der Rotor bewegen sich durch die Elemente der ausgewählten Gruppe</string>
+<string name="rotor_group_quick_menu">Schnellmenü-Elemente</string>
+<string name="rotor_group_reading_controls">Leseeinstellungen</string>
+<string name="rotor_group_all">Alle Elemente</string>
+<string name="whats_new_channel">Neuigkeiten</string>
+<string name="title_pref_rotor_groups">Rotor-Gruppen</string>
+<string name="summary_pref_rotor_groups">Eigene Gruppen erstellen und ihre Elemente auswählen, Gruppen ein- oder ausschalten und ihre Reihenfolge ändern</string>
+<string name="summary_reorder_rotor_groups">Wischen mit drei Fingern nach links oder rechts wechselt in dieser Reihenfolge zwischen den hier eingeschalteten Gruppen. Verwenden Sie in einer Zeile \"Bewegen Sie sich nach oben\" / \"Bewegen Sie sich nach unten\", um die Reihenfolge zu ändern, und \"Elemente bearbeiten\", um den Inhalt einer Gruppe auszuwählen. Langes Drücken auf eine Zeile bietet dieselben Optionen.</string>
+<string name="summary_reorder_rotor_group_items">Markieren Sie die Elemente, die zu dieser Gruppe gehören, und ändern Sie ihre Reihenfolge mit \"Bewegen Sie sich nach oben\" / \"Bewegen Sie sich nach unten\" in einer Zeile. Das Markieren eines Elements hier ändert die anderen Menüs und Gruppen nicht.</string>
+<string name="rotor_group_create">Neue Gruppe erstellen</string>
+<string name="rotor_group_name_hint">Gruppenname</string>
+<string name="rotor_group_default_name">Gruppe %1$d</string>
+<string name="rotor_group_edit_items">Elemente bearbeiten</string>
+<string name="rotor_group_rename">Gruppe umbenennen</string>
+<string name="rotor_group_delete">Gruppe löschen</string>
+<string name="rotor_group_delete_confirm">Gruppe „%1$s“ löschen? Ihre Elemente bleiben in den anderen Menüs und Gruppen erhalten.</string>
+<string name="rotor_group_deleted">%1$s gelöscht</string>
+<string name="rotor_group_last_enabled">Mindestens eine Gruppe muss eingeschaltet bleiben</string>
+</resources>

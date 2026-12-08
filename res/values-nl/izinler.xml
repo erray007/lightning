@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- General -> Set up permissions screen (IzinlerFragment). -->
+<resources>
+<string name="izinler_baslik">Machtigingen instellen</string>
+<string name="izinler_ozet">Bekijk welke machtigingen de app gebruikt, waarvoor elke machtiging dient, en verleen ze</string>
+<string name="izin_verildi">verleend</string>
+<string name="izin_verilmedi">niet verleend</string>
+<string name="izin_bildirim_erisimi">Toegang tot meldingen</string>
+<string name="izin_bildirim_erisimi_amac">Om bij het inschakelen van het scherm het aantal wachtende meldingen te noemen, en om met ‘Media spoelen’ in het snelmenu door de afspelende media te spoelen.</string>
+<string name="izin_mikrofon">Microfoon</string>
+<string name="izin_mikrofon_amac">Voor dicteren en praten met de assistent.</string>
+<string name="izin_telefon">Telefoon</string>
+<string name="izin_telefon_amac">Om gesprekken met een gebaar aan te nemen en te beëindigen, je tijdens gesprekken correct te gedragen en het type mobiel netwerk (4G, 5G) te noemen in de statusbalkinformatie.</string>
+<string name="izin_bildirim_gosterme">Meldingen tonen</string>
+<string name="izin_bildirim_gosterme_amac">Om de melding te tonen waarmee de schermlezer na een pauze wordt hervat.</string>
+<string name="izin_rahatsiz_etmeyin">Toegang tot Niet storen</string>
+<string name="izin_rahatsiz_etmeyin_amac">Om de belmodus (stil, trillen) te wijzigen vanuit het snelmenu.</string>
+<string name="izin_kesin_alarm">Wekkers en herinneringen</string>
+<string name="izin_kesin_alarm_amac">Zodat de sprekende klok het uur precies op tijd aankondigt (exacte planning).</string>
+<string name="izin_sistem_ayarlari">Systeeminstellingen wijzigen</string>
+<string name="izin_sistem_ayarlari_amac">Om ook de schermhelderheid te verlagen als het schermgordijn aan staat. Het gordijn werkt ook zonder.</string>
+<string name="izin_pil">Uitsluiten van batterijoptimalisatie</string>
+<string name="izin_pil_amac">Zodat de telefoon de schermlezer niet op de achtergrond sluit. Aanbevolen.</string>
+<string name="izin_guvenli_ayarlar">Beveiligde instellingen (alleen vanaf een computer)</string>
+<string name="izin_guvenli_ayarlar_amac">Om sommige toegankelijkheidsinstellingen van het systeem rechtstreeks te wijzigen. Kan alleen vanaf een computer worden verleend met een adb-opdracht; dubbeltik om de opdracht te kopiëren. De app werkt ook zonder.</string>
+<string name="izin_guvenli_ayarlar_kopyalandi">adb-opdracht naar klembord gekopieerd</string>
+<string name="izin_uygulama_bilgisinden">Deze machtiging is eerder geweigerd. Je kunt haar verlenen in het gedeelte Machtigingen van het scherm App-info.</string>
+<string name="izin_bildirim_erisimi_kisitli">Als de schakelaar grijs is en niet aangaat: open App-info, tik rechtsboven op het menu, kies ‘Beperkte instellingen toestaan’ en probeer het opnieuw.</string>
+</resources>

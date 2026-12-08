@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="title_pref_rotor_grouping">Групувати навігацію ротором</string>
+<string name="summary_pref_rotor_grouping">Проведіть трьома пальцями вліво або вправо, щоб перемикатися між увімкненими групами ротора. Проведення трьома пальцями вгору або вниз і ротор переміщують елементами вибраної групи</string>
+<string name="rotor_group_quick_menu">Елементи меню швидкого доступу</string>
+<string name="rotor_group_reading_controls">Керування читанням</string>
+<string name="rotor_group_all">Усі елементи</string>
+<string name="whats_new_channel">Що нового</string>
+<string name="title_pref_rotor_groups">Групи ротора</string>
+<string name="summary_pref_rotor_groups">Створюйте власні групи й вибирайте їхні елементи, вмикайте або вимикайте групи та змінюйте їхній порядок</string>
+<string name="summary_reorder_rotor_groups">Проведення трьома пальцями вліво або вправо перемикає між увімкненими тут групами в такому порядку. Використовуйте \"Рухатися вгору\" / \"Рухатися вниз\" у рядку, щоб змінити порядок, і \"Редагувати елементи\", щоб вибрати вміст групи. Ті самі параметри доступні після довгого натискання рядка.</string>
+<string name="summary_reorder_rotor_group_items">Позначте елементи, які мають бути в цій групі, і використовуйте \"Рухатися вгору\" / \"Рухатися вниз\" у рядку, щоб змінити їхній порядок. Позначення елемента тут не змінює інші меню та групи.</string>
+<string name="rotor_group_create">Створити нову групу</string>
+<string name="rotor_group_name_hint">Назва групи</string>
+<string name="rotor_group_default_name">Група %1$d</string>
+<string name="rotor_group_edit_items">Редагувати елементи</string>
+<string name="rotor_group_rename">Перейменувати групу</string>
+<string name="rotor_group_delete">Видалити групу</string>
+<string name="rotor_group_delete_confirm">Видалити групу «%1$s»? Її елементи залишаться в інших меню та групах.</string>
+<string name="rotor_group_deleted">Видалено: %1$s</string>
+<string name="rotor_group_last_enabled">Принаймні одна група має залишатися ввімкненою</string>
+</resources>

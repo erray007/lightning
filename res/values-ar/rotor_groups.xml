@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="title_pref_rotor_grouping">تجميع التنقل بالدوار</string>
+<string name="summary_pref_rotor_grouping">اسحب لليسار أو لليمين بثلاثة أصابع للتبديل بين مجموعات الدوار المفعّلة. يتنقل السحب للأعلى أو للأسفل بثلاثة أصابع والدوار بين عناصر المجموعة المحددة</string>
+<string name="rotor_group_quick_menu">عناصر القائمة السريعة</string>
+<string name="rotor_group_reading_controls">عناصر التحكم بالقراءة</string>
+<string name="rotor_group_all">كل العناصر</string>
+<string name="whats_new_channel">الجديد</string>
+<string name="title_pref_rotor_groups">مجموعات الدوار</string>
+<string name="summary_pref_rotor_groups">أنشئ مجموعاتك الخاصة واختر عناصرها، وفعّل المجموعات أو أوقفها وغيّر ترتيبها</string>
+<string name="summary_reorder_rotor_groups">ينقلك السحب لليسار أو لليمين بثلاثة أصابع بين المجموعات المفعّلة هنا بهذا الترتيب. استخدم \"تحرك للأعلى\" / \"تحرك للأسفل\" على أي صف لتغيير الترتيب و\"تعديل العناصر\" لاختيار محتوى المجموعة. اضغط مطولًا على الصف للحصول على الخيارات نفسها.</string>
+<string name="summary_reorder_rotor_group_items">حدّد العناصر التي تنتمي إلى هذه المجموعة، واستخدم \"تحرك للأعلى\" / \"تحرك للأسفل\" على أي صف لتغيير ترتيبها. تحديد عنصر هنا لا يغيّر القوائم أو المجموعات الأخرى.</string>
+<string name="rotor_group_create">إنشاء مجموعة جديدة</string>
+<string name="rotor_group_name_hint">اسم المجموعة</string>
+<string name="rotor_group_default_name">المجموعة %1$d</string>
+<string name="rotor_group_edit_items">تعديل العناصر</string>
+<string name="rotor_group_rename">إعادة تسمية المجموعة</string>
+<string name="rotor_group_delete">حذف المجموعة</string>
+<string name="rotor_group_delete_confirm">هل تريد حذف المجموعة «%1$s»؟ تبقى عناصرها في القوائم والمجموعات الأخرى.</string>
+<string name="rotor_group_deleted">تم حذف %1$s</string>
+<string name="rotor_group_last_enabled">يجب أن تبقى مجموعة واحدة على الأقل مفعّلة</string>
+</resources>
