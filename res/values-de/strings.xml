@@ -1468,7 +1468,7 @@
     <string name="title_quick_menu_ringer_mode">Klingelmodus</string>
     <string name="title_quick_menu_media_volume">Medienlautstärke</string>
     <string name="value_ringer_normal">Klingeln an</string>
-    <string name="ringer_mode_needs_dnd_access">Zum Stummschalten wird der Zugriff auf "Nicht stören" benötigt</string>
+    <string name="ringer_mode_needs_dnd_access">Zum Stummschalten wird der Zugriff auf \"Nicht stören\" benötigt</string>
     <string name="granularity_sentence">Satz</string>
     <string name="selection_mode_started">Auswahlmodus gestartet</string>
     <string name="selection_mode_cancelled">Auswahl abgebrochen</string>

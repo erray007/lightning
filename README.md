@@ -36,8 +36,9 @@ A missing text falls back to English, so a partial translation is fine.
 - Change only the text between `>` and `</string>`. Never change `name="..."`.
 - Keep the placeholders: `%1$s`, `%2$d`, `%d`, `%s`, `%1$.1f` are filled in by the app (a
   name, a number). You may move them inside the sentence, but not drop or add them.
-- Write an apostrophe as `\'` (`l\'écran`), and start a text with `\@` or `\?` if it begins
-  with `@` or `?`.
+- Write an apostrophe as `\'` (`l\'écran`) and a double quote as `\"` (`say \"2\"`): a bare
+  `"` is silently dropped by Android. Start a text with `\@` or `\?` if it begins with `@` or
+  `?`. On Weblate, just type the characters; it adds the backslashes for you.
 - Leave out strings marked `translatable="false"`; they are not shown to users.
 - Word lists are one text with the words separated by `|`: `assistant_yes_keywords` is
   `yes|confirm|ok`. They are the words the assistant listens for (`assistant_*`) and the words

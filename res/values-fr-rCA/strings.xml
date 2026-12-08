@@ -1579,7 +1579,7 @@
     <string name="resume_screen_keyguard">KEYGUARD</string>
     <string name="resume_screen_manual">MANUAL</string>
     <string name="resume_screen_on">SCREEN_ON</string>
-    <string name="ringer_mode_needs_dnd_access">L\'accès au mode "Ne pas déranger" est nécessaire pour couper la sonnerie</string>
+    <string name="ringer_mode_needs_dnd_access">L\'accès au mode \"Ne pas déranger\" est nécessaire pour couper la sonnerie</string>
     <string name="screen_brightness_restored">Luminosité de l\'écran rétablie</string>
     <string name="screen_dimmed">Écran assombri</string>
     <string name="screen_dimming_exit_instruction_line1">Le service d\'accessibilité TalkBack a assombri l\'écran.</string>
@@ -1919,7 +1919,7 @@
     <string name="pref_backup_title">Créer une sauvegarde</string>
     <string name="pref_gemini_api_key_summary">Votre clé API Gemini, utilisée pour envoyer des captures d\'écran pour la description. Stocké uniquement sur cet appareil.</string>
     <string name="pref_gemini_api_key_title">Clé API</string>
-    <string name="pref_gemini_custom_model_summary">Utilisé uniquement lorsque "Personnalisé" est sélectionné ci-dessus</string>
+    <string name="pref_gemini_custom_model_summary">Utilisé uniquement lorsque \"Personnalisé\" est sélectionné ci-dessus</string>
     <string name="pref_gemini_custom_model_title">ID de modèle personnalisé</string>
     <string name="pref_gemini_get_api_key_summary">Ouvrez Google AI Studio pour créer une clé API gratuite</string>
     <string name="pref_gemini_get_api_key_title">Obtenez une clé API</string>

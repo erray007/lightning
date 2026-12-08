@@ -1073,7 +1073,7 @@
     <string name="summary_pref_talking_clock_chime_none">Ses seçilmedi</string>
     <string name="summary_pref_talking_clock_greeting">Günün saatine göre günaydın / iyi akşamlar de</string>
     <string name="summary_pref_talking_clock_include_date">Bugünün tarihini de söyle</string>
-    <string name="summary_pref_talking_clock_omit_zero_minutes">Tam saatte "2:00" yerine "2" de</string>
+    <string name="summary_pref_talking_clock_omit_zero_minutes">Tam saatte \"2:00\" yerine \"2\" de</string>
     <string name="summary_pref_talking_clock_quiet_enabled">Aşağıdaki saatler arasında seslendirme</string>
     <string name="summary_pref_talking_clock_speak_enabled">Kapalıyken saat söylenmez, yalnızca bildirim sesi çalar</string>
     <string name="summary_pref_talking_clock_test">Mevcut ayarlarla saati hemen seslendir</string>

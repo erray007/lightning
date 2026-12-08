@@ -999,7 +999,7 @@
     <string name="summary_pref_talking_clock_chime_none">未选择音效</string>
     <string name="summary_pref_talking_clock_greeting">按时段说早上好/晚上好</string>
     <string name="summary_pref_talking_clock_include_date">同时播报今天的日期</string>
-    <string name="summary_pref_talking_clock_omit_zero_minutes">整点时说"2"而非"2:00"</string>
+    <string name="summary_pref_talking_clock_omit_zero_minutes">整点时说\"2\"而非\"2:00\"</string>
     <string name="summary_pref_talking_clock_quiet_enabled">在以下时间段内不播报</string>
     <string name="summary_pref_talking_clock_speak_enabled">关闭时，仅播放提示音，不朗读时间</string>
     <string name="summary_pref_talking_clock_test">使用当前设置立即播报时间</string>
@@ -1164,7 +1164,7 @@
     <string name="dictionary_delete_entry">删除条目</string>
     <string name="dictionary_deleted">词典已删除</string>
     <string name="dictionary_edit_entry">编辑条目</string>
-    <string name="dictionary_empty">词典为空，请使用"添加"按钮添加条目。</string>
+    <string name="dictionary_empty">词典为空，请使用\"添加\"按钮添加条目。</string>
     <string name="dictionary_export_file">导出词典</string>
     <string name="dictionary_export_success">词典已导出</string>
     <string name="dictionary_for_app">%s 词典</string>
@@ -1523,7 +1523,7 @@
     <string name="title_quick_menu_ringer_mode">响铃模式</string>
     <string name="title_quick_menu_media_volume">媒体音量</string>
     <string name="value_ringer_normal">响铃开启</string>
-    <string name="ringer_mode_needs_dnd_access">静音需要"勿扰模式"访问权限</string>
+    <string name="ringer_mode_needs_dnd_access">静音需要\"勿扰模式\"访问权限</string>
     <string name="granularity_sentence">句子</string>
     <string name="selection_mode_started">选择模式开始</string>
     <string name="selection_mode_cancelled">取消选择</string>

@@ -15,8 +15,8 @@
     <string name="pref_rotor_ogeleri_key" translatable="false">pref_rotor_ogeleri</string>
     <string name="title_pref_rotor_items">All items</string>
     <string name="summary_pref_rotor_items">Choose and order the items the rotor cycles through. Contains everything from the reading controls and the quick menu. When “Group rotor navigation” is on, this list is the All items group; when it is off, the rotor always uses this list.</string>
-    <string name="summary_reorder_reading_controls">Turn items on or off, and use "Move up" / "Move down" on a row to change its order.</string>
-    <string name="summary_reorder_rotor">Turn items on or off, and use "Move up" / "Move down" on a row to change its order. Anything added to the reading controls or the quick menu shows up here on its own.</string>
+    <string name="summary_reorder_reading_controls">Turn items on or off, and use \"Move up\" / \"Move down\" on a row to change its order.</string>
+    <string name="summary_reorder_rotor">Turn items on or off, and use \"Move up\" / \"Move down\" on a row to change its order. Anything added to the reading controls or the quick menu shows up here on its own.</string>
 
     <string name="shortcut_value_rotor_next" translatable="false">ROTOR_NEXT</string>
     <string name="shortcut_value_rotor_previous" translatable="false">ROTOR_PREVIOUS</string>

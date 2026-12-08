@@ -1569,7 +1569,7 @@
     <string name="resume_screen_keyguard">KEYGUARD</string>
     <string name="resume_screen_manual">MANUAL</string>
     <string name="resume_screen_on">SCREEN_ON</string>
-    <string name="ringer_mode_needs_dnd_access">Do wyciszenia potrzebny jest dostęp do trybu "Nie przeszkadzać"</string>
+    <string name="ringer_mode_needs_dnd_access">Do wyciszenia potrzebny jest dostęp do trybu \"Nie przeszkadzać\"</string>
     <string name="screen_brightness_restored">Przywrócono jasność ekranu</string>
     <string name="screen_dimmed">Ekran przyciemniony</string>
     <string name="screen_dimming_exit_instruction_line1">Usługa dostępności TalkBack przyciemniła ekran.</string>

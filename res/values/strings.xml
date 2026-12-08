@@ -1688,7 +1688,7 @@ You can change the actions performed by these gestures in TalkBack Settings."</s
     <string name="summary_pref_talking_clock_chime_none">No sound selected</string>
     <string name="summary_pref_talking_clock_greeting">Say good morning / good evening by time of day</string>
     <string name="summary_pref_talking_clock_include_date">Also say today\'s date</string>
-    <string name="summary_pref_talking_clock_omit_zero_minutes">On the hour, say "2" instead of "2:00"</string>
+    <string name="summary_pref_talking_clock_omit_zero_minutes">On the hour, say \"2\" instead of \"2:00\"</string>
     <string name="summary_pref_talking_clock_quiet_enabled">Don\'t announce between the times below</string>
     <string name="summary_pref_talking_clock_speak_enabled">When off, only the notification sound plays without speaking the time</string>
     <string name="summary_pref_talking_clock_test">Announce the time immediately with the current settings</string>
@@ -2849,7 +2849,7 @@ You can change the actions performed by these gestures in TalkBack Settings."</s
     <!-- Kaydirma konumu anonsu (2026-09-14) -->
     <string translatable="false" name="pref_scroll_position_key">pref_scroll_position</string>
     <string name="title_pref_scroll_position">Announce scroll position</string>
-    <string name="summary_pref_scroll_position">While scrolling a list, say which items are on screen, such as "Showing items 10 to 15 of 25".</string>
+    <string name="summary_pref_scroll_position">While scrolling a list, say which items are on screen, such as \"Showing items 10 to 15 of 25\".</string>
 
     <!-- Iyimser pivot (2026-09-15) -->
     <string translatable="false" name="pref_optimistic_pivot_key">pref_optimistic_pivot</string>
@@ -2961,7 +2961,7 @@ You can change the actions performed by these gestures in TalkBack Settings."</s
     <string name="pass_through_ended">Pass-through off</string>
     <string name="pref_otomatik_duzenleme_modu_key" translatable="false">pref_otomatik_duzenleme_modu</string>
     <string name="title_pref_otomatik_duzenleme_modu">Switch to editing gestures automatically</string>
-    <string name="summary_pref_otomatik_duzenleme_modu">When focus lands in a text box, gestures switch to the text editing set on their own. Turn off to stay on the basic gestures and enter editing yourself with the "Enter editing mode" gesture.</string>
+    <string name="summary_pref_otomatik_duzenleme_modu">When focus lands in a text box, gestures switch to the text editing set on their own. Turn off to stay on the basic gestures and enter editing yourself with the \"Enter editing mode\" gesture.</string>
     <string name="shortcut_value_duzenleme_moduna_gir" translatable="false">DUZENLEME_MODUNA_GIR</string>
     <string name="shortcut_value_duzenleme_modundan_cik" translatable="false">DUZENLEME_MODUNDAN_CIK</string>
     <string name="shortcut_duzenleme_moduna_gir">Enter editing mode</string>

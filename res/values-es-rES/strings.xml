@@ -1409,7 +1409,7 @@
     <string name="title_quick_menu_ringer_mode">Modo de sonido</string>
     <string name="title_quick_menu_media_volume">Volumen multimedia</string>
     <string name="value_ringer_normal">Sonido activado</string>
-    <string name="ringer_mode_needs_dnd_access">Para silenciar hace falta acceso a "No molestar"</string>
+    <string name="ringer_mode_needs_dnd_access">Para silenciar hace falta acceso a \"No molestar\"</string>
     <string name="granularity_sentence">Oración</string>
     <string name="selection_mode_started">Modo de selección iniciado</string>
     <string name="selection_mode_cancelled">Selección cancelada</string>
@@ -1948,7 +1948,7 @@
     <string name="summary_pref_talking_clock_chime_none">Ningún sonido seleccionado</string>
     <string name="summary_pref_talking_clock_greeting">Decir buenos días / buenas noches según la hora</string>
     <string name="summary_pref_talking_clock_include_date">Decir también la fecha de hoy</string>
-    <string name="summary_pref_talking_clock_omit_zero_minutes">En hora en punto, decir &quot;2&quot; en vez de &quot;2:00&quot;</string>
+    <string name="summary_pref_talking_clock_omit_zero_minutes">En hora en punto, decir \"2\" en vez de \"2:00\"</string>
     <string name="summary_pref_talking_clock_quiet_enabled">No anunciar entre las horas indicadas</string>
     <string name="summary_pref_talking_clock_speak_enabled">Cuando está desactivado, solo suena el sonido de notificación sin decir la hora</string>
     <string name="summary_pref_talking_clock_test">Anunciar la hora ahora con los ajustes actuales</string>

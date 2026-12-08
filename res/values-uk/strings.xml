@@ -1358,7 +1358,7 @@
     <string name="title_quick_menu_ringer_mode">Режим дзвінка</string>
     <string name="title_quick_menu_media_volume">Гучність мультимедіа</string>
     <string name="value_ringer_normal">Дзвінок увімкнено</string>
-    <string name="ringer_mode_needs_dnd_access">Щоб вимкнути дзвінок, потрібен доступ до режиму "Не турбувати"</string>
+    <string name="ringer_mode_needs_dnd_access">Щоб вимкнути дзвінок, потрібен доступ до режиму \"Не турбувати\"</string>
     <string name="granularity_sentence">Речення</string>
     <string name="selection_mode_started">Режим виділення увімкнено</string>
     <string name="selection_mode_cancelled">Виділення скасовано</string>
@@ -1926,7 +1926,7 @@
     <string name="pref_backup_title">Створити резервну копію</string>
     <string name="pref_gemini_api_key_summary">Ваш ключ API Gemini, який використовується для надсилання знімків екрана для опису. Зберігається лише на цьому пристрої.</string>
     <string name="pref_gemini_api_key_title">Ключ API</string>
-    <string name="pref_gemini_custom_model_summary">Використовується лише тоді, коли вище вибрано "Custom".</string>
+    <string name="pref_gemini_custom_model_summary">Використовується лише тоді, коли вище вибрано \"Custom\".</string>
     <string name="pref_gemini_custom_model_title">Спеціальний ідентифікатор моделі</string>
     <string name="pref_gemini_get_api_key_summary">Відкрийте Google AI Studio, щоб створити безкоштовний ключ API</string>
     <string name="pref_gemini_get_api_key_title">Отримайте ключ API</string>

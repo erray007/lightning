@@ -1428,7 +1428,7 @@ Pode alterar as ações efetuadas por estes gestos nas Definições do TalkBack.
     <string name="title_quick_menu_ringer_mode">Modo de toque</string>
     <string name="title_quick_menu_media_volume">Volume de multimédia</string>
     <string name="value_ringer_normal">Toque ativado</string>
-    <string name="ringer_mode_needs_dnd_access">Para silenciar é preciso acesso a "Não incomodar"</string>
+    <string name="ringer_mode_needs_dnd_access">Para silenciar é preciso acesso a \"Não incomodar\"</string>
     <string name="granularity_sentence">Frase</string>
     <string name="selection_mode_started">Modo de seleção iniciado</string>
     <string name="selection_mode_cancelled">Seleção cancelada</string>
@@ -1958,7 +1958,7 @@ Pode alterar as ações efetuadas por estes gestos nas Definições do TalkBack.
     <string name="summary_pref_talking_clock_chime_none">Nenhum som selecionado</string>
     <string name="summary_pref_talking_clock_greeting">Dizer bom dia / boa noite conforme a hora do dia</string>
     <string name="summary_pref_talking_clock_include_date">Também dizer a data de hoje</string>
-    <string name="summary_pref_talking_clock_omit_zero_minutes">Na hora exata, dizer "2" em vez de "2:00"</string>
+    <string name="summary_pref_talking_clock_omit_zero_minutes">Na hora exata, dizer \"2\" em vez de \"2:00\"</string>
     <string name="summary_pref_talking_clock_quiet_enabled">Não anunciar entre as horas abaixo</string>
     <string name="summary_pref_talking_clock_speak_enabled">Quando desativado, apenas o som de notificação toca, sem falar a hora</string>
     <string name="summary_pref_talking_clock_test">Anunciar a hora imediatamente com as definições atuais</string>

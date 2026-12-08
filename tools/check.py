@@ -14,6 +14,7 @@ Errors (aapt or a crash at run time would follow):
   - a placeholder (%1$s, %d ...) the source does not have: String.format throws
   - a placeholder of the source is missing (plural forms may drop it: "one notification")
   - an unescaped apostrophe outside a quoted string: aapt rejects it
+  - an unescaped double quote inside a string: aapt silently drops it
   - a value starting with @ or ? where the source has text: aapt looks up a resource
 Warnings: names the source no longer has.
 """
@@ -128,6 +129,9 @@ def check(res):
                 quoted = len(text) >= 2 and text[0] == '"' and text[-1] == '"'
                 if not quoted and re.search(r"(?<!\\)'", text):
                     errors.append("%s: %s has an apostrophe without a backslash (write \\')" % (where, key))
+                # aapt drops a bare " as a quoting toggle: 'say "2"' would be read as 'say 2'.
+                if not quoted and re.search(r'(?<!\\)"', text):
+                    errors.append('%s: %s has a double quote without a backslash (write \\")' % (where, key))
                 if text[:1] in "@?" and src[:1] not in "@?":
                     errors.append("%s: %s starts with %s (write \\%s)" % (where, key, text[:1], text[:1]))
     return errors, warnings

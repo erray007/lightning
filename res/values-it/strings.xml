@@ -1358,7 +1358,7 @@ Puoi modificare le azioni eseguite da questi gesti nelle Impostazioni di TalkBac
     <string name="title_quick_menu_ringer_mode">Modalità suoneria</string>
     <string name="title_quick_menu_media_volume">Volume multimediale</string>
     <string name="value_ringer_normal">Suoneria attiva</string>
-    <string name="ringer_mode_needs_dnd_access">Per silenziare la suoneria serve l\'accesso a "Non disturbare"</string>
+    <string name="ringer_mode_needs_dnd_access">Per silenziare la suoneria serve l\'accesso a \"Non disturbare\"</string>
     <string name="granularity_sentence">Frase</string>
     <string name="selection_mode_started">Modalità selezione avviata</string>
     <string name="selection_mode_cancelled">Selezione annullata</string>
@@ -1927,7 +1927,7 @@ Puoi modificare le azioni eseguite da questi gesti nelle Impostazioni di TalkBac
     <string name="pref_backup_title">Crea backup</string>
     <string name="pref_gemini_api_key_summary">La tua chiave API Gemini, utilizzata per inviare screenshot per la descrizione. Memorizzato solo su questo dispositivo.</string>
     <string name="pref_gemini_api_key_title">Chiave API</string>
-    <string name="pref_gemini_custom_model_summary">Utilizzato solo quando è selezionato "Personalizzato" sopra</string>
+    <string name="pref_gemini_custom_model_summary">Utilizzato solo quando è selezionato \"Personalizzato\" sopra</string>
     <string name="pref_gemini_custom_model_title">ID modello personalizzato</string>
     <string name="pref_gemini_get_api_key_summary">Apri Google AI Studio per creare una chiave API gratuita</string>
     <string name="pref_gemini_get_api_key_title">Ottieni una chiave API</string>
@@ -2032,7 +2032,7 @@ Puoi modificare le azioni eseguite da questi gesti nelle Impostazioni di TalkBac
     <string name="summary_pref_talking_clock_chime_none">Nessun suono selezionato</string>
     <string name="summary_pref_talking_clock_greeting">Di\' buongiorno/buonasera in base all\'ora del giorno</string>
     <string name="summary_pref_talking_clock_include_date">Di\' anche la data odierna</string>
-    <string name="summary_pref_talking_clock_omit_zero_minutes">Allo scoccare dell\'ora, pronuncia "2" invece di "2:00"</string>
+    <string name="summary_pref_talking_clock_omit_zero_minutes">Allo scoccare dell\'ora, pronuncia \"2\" invece di \"2:00\"</string>
     <string name="summary_pref_talking_clock_quiet_enabled">Non annunciare negli orari indicati di seguito</string>
     <string name="summary_pref_talking_clock_speak_enabled">Quando è disattivato, viene riprodotto solo il suono della notifica senza pronunciare l\'ora</string>
     <string name="summary_pref_talking_clock_test">Annuncia immediatamente l\'ora con le impostazioni attuali</string>

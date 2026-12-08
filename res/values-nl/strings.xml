@@ -1477,7 +1477,7 @@ Je kunt de acties die door deze gebaren worden uitgevoerd wijzigen in de TalkBac
     <string name="title_quick_menu_ringer_mode">Belmodus</string>
     <string name="title_quick_menu_media_volume">Mediavolume</string>
     <string name="value_ringer_normal">Bellen aan</string>
-    <string name="ringer_mode_needs_dnd_access">Voor stil zetten is toegang tot "Niet storen" nodig</string>
+    <string name="ringer_mode_needs_dnd_access">Voor stil zetten is toegang tot \"Niet storen\" nodig</string>
     <string name="granularity_sentence">Zin</string>
     <string name="selection_mode_started">Selectiemodus gestart</string>
     <string name="selection_mode_cancelled">Selectie geannuleerd</string>

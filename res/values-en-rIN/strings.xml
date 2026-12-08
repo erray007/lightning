@@ -122,7 +122,7 @@
     <string name="title_pref_bildirim_test">Test the notification voice</string>
     <string name="summary_pref_bildirim_test">Speak a sample with the current engine, language, rate and pitch.</string>
     <string name="bildirim_test_metni">Notification voice test. One, two, three.</string>
-    <string name="bildirim_test_kapali">Turn on "Use a separate voice" first.</string>
+    <string name="bildirim_test_kapali">Turn on \"Use a separate voice\" first.</string>
     <string name="bildirim_test_motor_yok">Select a notification speech engine first.</string>
     <string name="title_pref_bildirim_sustur_kategori">Silence while reading</string>
     <string name="title_pref_bildirim_sustur_dokunma">Silence on touch</string>

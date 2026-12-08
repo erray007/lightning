@@ -1007,7 +1007,7 @@ Anda dapat mengubah tindakan yang dilakukan oleh gerakan ini di Pengaturan TalkB
     <string name="summary_pref_talking_clock_chime_none">Tidak ada suara yang dipilih</string>
     <string name="summary_pref_talking_clock_greeting">Ucapkan selamat pagi / selamat malam berdasarkan waktu</string>
     <string name="summary_pref_talking_clock_include_date">Ucapkan juga tanggal hari ini\'</string>
-    <string name="summary_pref_talking_clock_omit_zero_minutes">Saat tepat jam, ucapkan "2" bukan "2:00"</string>
+    <string name="summary_pref_talking_clock_omit_zero_minutes">Saat tepat jam, ucapkan \"2\" bukan \"2:00\"</string>
     <string name="summary_pref_talking_clock_quiet_enabled">Jangan\'t umumkan di antara waktu di bawah ini</string>
     <string name="summary_pref_talking_clock_speak_enabled">Saat mati, hanya suara notifikasi yang diputar tanpa menyebutkan waktu</string>
     <string name="summary_pref_talking_clock_test">Umumkan waktu segera dengan pengaturan saat ini</string>
@@ -1413,7 +1413,7 @@ Anda dapat mengubah tindakan yang dilakukan oleh gerakan ini di Pengaturan TalkB
     <string name="title_quick_menu_ringer_mode">Mode dering</string>
     <string name="title_quick_menu_media_volume">Volume media</string>
     <string name="value_ringer_normal">Dering aktif</string>
-    <string name="ringer_mode_needs_dnd_access">Untuk menyenyapkan dering diperlukan akses "Jangan Ganggu"</string>
+    <string name="ringer_mode_needs_dnd_access">Untuk menyenyapkan dering diperlukan akses \"Jangan Ganggu\"</string>
     <string name="granularity_sentence">Kalimat</string>
     <string name="selection_mode_started">Mode pemilihan dimulai</string>
     <string name="selection_mode_cancelled">Pemilihan dibatalkan</string>
@@ -1977,7 +1977,7 @@ Anda dapat mengubah tindakan yang dilakukan oleh gerakan ini di Pengaturan TalkB
     <string name="pref_backup_title">Buat cadangan</string>
     <string name="pref_gemini_api_key_summary">Kunci API Gemini Anda, digunakan untuk mengirim tangkapan layar untuk dijelaskan. Hanya disimpan di perangkat ini.</string>
     <string name="pref_gemini_api_key_title">Kunci API</string>
-    <string name="pref_gemini_custom_model_summary">Hanya digunakan bila "Kustom" dipilih di atas</string>
+    <string name="pref_gemini_custom_model_summary">Hanya digunakan bila \"Kustom\" dipilih di atas</string>
     <string name="pref_gemini_custom_model_title">ID model khusus</string>
     <string name="pref_gemini_get_api_key_summary">Buka Google AI Studio untuk membuat kunci API gratis</string>
     <string name="pref_gemini_get_api_key_title">Dapatkan kunci API</string>

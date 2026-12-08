@@ -1674,7 +1674,7 @@
     <string name="logging_settings_quick_menu_event_vibration_feedback">4931</string>
     <string name="logging_settings_quick_menu_page">4922</string>
     <string name="message_pref_typing_method_postfix">İstənilən vaxt yazmaq üçün split-tapdan da istifadə edə bilərsiniz. Bunu etmək üçün hər hansı düyməni seçmək üçün bir barmağınızı saxlayın və ekrana toxunmaq üçün digər barmağınızdan istifadə edin.</string>
-    <string name="message_pref_typing_method_prefix">Yazarkən ən az gecikmə üçün "Hər hansı düyməni seçmək üçün barmağınızı saxlayın, sonra qaldırın" seçin</string>
+    <string name="message_pref_typing_method_prefix">Yazarkən ən az gecikmə üçün \"Hər hansı düyməni seçmək üçün barmağınızı saxlayın, sonra qaldırın\" seçin</string>
     <string name="message_resume_keyguard">Siz bildirişlər kölgəsindən və ya kilid ekranına qayıdaraq TalkBack-ni davam etdirə bilərsiniz.</string>
     <string name="message_resume_manual">TalkBack-i bildirişlər kölgəsindən davam etdirə bilərsiniz.</string>
     <string name="message_resume_screen_on">Siz bildirişlər kölgəsindən və ya ekranı yandırmaqla TalkBack-ni davam etdirə bilərsiniz.</string>
@@ -1723,7 +1723,7 @@
     <string name="resume_screen_keyguard">Klaviatura</string>
     <string name="resume_screen_manual">DƏLƏK</string>
     <string name="resume_screen_on">SCREEN_ON</string>
-    <string name="ringer_mode_needs_dnd_access">Zəngin səsini susdurmaq üçün "Narahat Etməyin" rejiminə giriş tələb olunur</string>
+    <string name="ringer_mode_needs_dnd_access">Zəngin səsini susdurmaq üçün \"Narahat Etməyin\" rejiminə giriş tələb olunur</string>
     <string name="screen_brightness_restored">Ekran parlaqlığı bərpa edildi</string>
     <string name="screen_dimmed">Ekran qaraldı</string>
     <string name="screen_dimming_exit_instruction_line1">TalkBack əlçatanlıq xidməti ekranı tutqunlaşdırdı.</string>
@@ -1912,7 +1912,7 @@
     <string name="summary_pref_talking_clock_chime_none">Səs seçilməyib</string>
     <string name="summary_pref_talking_clock_greeting">Günün vaxtına görə sabahınız xeyir / axşamınız xeyir deyin</string>
     <string name="summary_pref_talking_clock_include_date">Bu günün tarixini də deyin</string>
-    <string name="summary_pref_talking_clock_omit_zero_minutes">Saatda "2:00" əvəzinə "2" deyin</string>
+    <string name="summary_pref_talking_clock_omit_zero_minutes">Saatda \"2:00\" əvəzinə \"2\" deyin</string>
     <string name="summary_pref_talking_clock_quiet_enabled">Aşağıdakı vaxtlar arasında elan verməyin</string>
     <string name="summary_pref_talking_clock_speak_enabled">Söndürüldükdə yalnız bildiriş səsi vaxtı demədən çalır</string>
     <string name="summary_pref_talking_clock_test">Cari parametrlərlə vaxtı dərhal elan edin</string>

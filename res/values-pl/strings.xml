@@ -1358,7 +1358,7 @@ Działania wykonywane przez te gesty możesz zmienić w Ustawieniach TalkBack."<
     <string name="title_quick_menu_ringer_mode">Tryb dzwonka</string>
     <string name="title_quick_menu_media_volume">Głośność multimediów</string>
     <string name="value_ringer_normal">Dzwonek włączony</string>
-    <string name="ringer_mode_needs_dnd_access">Do wyciszenia potrzebny jest dostęp do trybu "Nie przeszkadzać"</string>
+    <string name="ringer_mode_needs_dnd_access">Do wyciszenia potrzebny jest dostęp do trybu \"Nie przeszkadzać\"</string>
     <string name="granularity_sentence">Zdanie</string>
     <string name="selection_mode_started">Tryb zaznaczania włączony</string>
     <string name="selection_mode_cancelled">Zaznaczanie anulowane</string>

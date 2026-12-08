@@ -1350,7 +1350,7 @@
     <string name="title_quick_menu_ringer_mode">रिंगर मोड</string>
     <string name="title_quick_menu_media_volume">मीडिया वॉल्यूम</string>
     <string name="value_ringer_normal">रिंगर चालू</string>
-    <string name="ringer_mode_needs_dnd_access">रिंगर बंद करने के लिए "परेशान न करें" की अनुमति चाहिए</string>
+    <string name="ringer_mode_needs_dnd_access">रिंगर बंद करने के लिए \"परेशान न करें\" की अनुमति चाहिए</string>
     <string name="granularity_sentence">वाक्य</string>
     <string name="selection_mode_started">चयन मोड शुरू</string>
     <string name="selection_mode_cancelled">चयन रद्द</string>
@@ -1919,7 +1919,7 @@
     <string name="pref_backup_title">बैकअप बनाएं</string>
     <string name="pref_gemini_api_key_summary">आपकी Gemini API कुंजी, विवरण के लिए स्क्रीनशॉट भेजने के लिए उपयोग की जाती है। केवल इस डिवाइस पर संग्रहीत.</string>
     <string name="pref_gemini_api_key_title">एपीआई कुंजी</string>
-    <string name="pref_gemini_custom_model_summary">केवल तभी उपयोग किया जाता है जब ऊपर "कस्टम" चुना गया हो</string>
+    <string name="pref_gemini_custom_model_summary">केवल तभी उपयोग किया जाता है जब ऊपर \"कस्टम\" चुना गया हो</string>
     <string name="pref_gemini_custom_model_title">कस्टम मॉडल आईडी</string>
     <string name="pref_gemini_get_api_key_summary">निःशुल्क API कुंजी बनाने के लिए Google AI स्टूडियो खोलें</string>
     <string name="pref_gemini_get_api_key_title">एक एपीआई कुंजी प्राप्त करें</string>
@@ -2024,7 +2024,7 @@
     <string name="summary_pref_talking_clock_chime_none">कोई ध्वनि चयनित नहीं</string>
     <string name="summary_pref_talking_clock_greeting">दिन के समय सुप्रभात/शुभ संध्या कहें</string>
     <string name="summary_pref_talking_clock_include_date">आज की तारीख भी बताएं</string>
-    <string name="summary_pref_talking_clock_omit_zero_minutes">घंटे पर, "2:00" के बजाय "2" कहें</string>
+    <string name="summary_pref_talking_clock_omit_zero_minutes">घंटे पर, \"2:00\" के बजाय \"2\" कहें</string>
     <string name="summary_pref_talking_clock_quiet_enabled">नीचे दिए गए समय के बीच घोषणा न करें</string>
     <string name="summary_pref_talking_clock_speak_enabled">बंद होने पर, समय बताए बिना केवल अधिसूचना ध्वनि बजती है</string>
     <string name="summary_pref_talking_clock_test">वर्तमान सेटिंग्स के साथ तुरंत समय की घोषणा करें</string>

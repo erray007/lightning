@@ -148,7 +148,7 @@
     <string name="summary_pref_talking_clock_chime_none">Ningún sonido seleccionado</string>
     <string name="summary_pref_talking_clock_greeting">Decir buenos días / buenas noches según la hora</string>
     <string name="summary_pref_talking_clock_include_date">Decir también la fecha de hoy</string>
-    <string name="summary_pref_talking_clock_omit_zero_minutes">En hora en punto, decir "2" en vez de "2:00"</string>
+    <string name="summary_pref_talking_clock_omit_zero_minutes">En hora en punto, decir \"2\" en vez de \"2:00\"</string>
     <string name="summary_pref_talking_clock_quiet_enabled">No anunciar entre las horas indicadas</string>
     <string name="summary_pref_talking_clock_speak_enabled">Cuando está desactivado, solo suena el sonido de notificación sin decir la hora</string>
     <string name="summary_pref_talking_clock_test">Anunciar la hora ahora con los ajustes actuales</string>
@@ -1461,7 +1461,7 @@
     <string name="resume_screen_keyguard">KEYGUARD</string>
     <string name="resume_screen_manual">MANUAL</string>
     <string name="resume_screen_on">SCREEN_ON</string>
-    <string name="ringer_mode_needs_dnd_access">Para silenciar hace falta acceso a "No molestar"</string>
+    <string name="ringer_mode_needs_dnd_access">Para silenciar hace falta acceso a \"No molestar\"</string>
     <string name="row_index_template">Fila %d</string>
     <string name="screen_brightness_restored">Brillo de la pantalla restaurado</string>
     <string name="screen_dimmed">Pantalla atenuada</string>

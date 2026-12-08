@@ -1358,7 +1358,7 @@ Akce prováděné těmito gesty můžete změnit v Nastavení TalkBacku."</strin
     <string name="title_quick_menu_ringer_mode">Režim vyzvánění</string>
     <string name="title_quick_menu_media_volume">Hlasitost médií</string>
     <string name="value_ringer_normal">Vyzvánění zapnuto</string>
-    <string name="ringer_mode_needs_dnd_access">K ztlumení vyzvánění je potřeba přístup k režimu "Nerušit"</string>
+    <string name="ringer_mode_needs_dnd_access">K ztlumení vyzvánění je potřeba přístup k režimu \"Nerušit\"</string>
     <string name="granularity_sentence">Věta</string>
     <string name="selection_mode_started">Režim výběru zahájen</string>
     <string name="selection_mode_cancelled">Výběr zrušen</string>

@@ -1007,7 +1007,7 @@
     <string name="summary_pref_talking_clock_chime_none">لم يتم اختيار صوت</string>
     <string name="summary_pref_talking_clock_greeting">قل صباح الخير / مساء الخير حسب وقت اليوم</string>
     <string name="summary_pref_talking_clock_include_date">قل تاريخ اليوم أيضًا</string>
-    <string name="summary_pref_talking_clock_omit_zero_minutes">عند رأس الساعة، قل "2" بدلاً من "2:00"</string>
+    <string name="summary_pref_talking_clock_omit_zero_minutes">عند رأس الساعة، قل \"2\" بدلاً من \"2:00\"</string>
     <string name="summary_pref_talking_clock_quiet_enabled">لا تُعلن بين الوقتين أدناه</string>
     <string name="summary_pref_talking_clock_speak_enabled">عند الإيقاف، يُشغَّل صوت الإشعار فقط دون نطق الوقت</string>
     <string name="summary_pref_talking_clock_test">الإعلان عن الوقت فورًا بالإعدادات الحالية</string>
@@ -1527,7 +1527,7 @@
     <string name="title_quick_menu_ringer_mode">وضع الرنين</string>
     <string name="title_quick_menu_media_volume">مستوى صوت الوسائط</string>
     <string name="value_ringer_normal">الرنين مفعّل</string>
-    <string name="ringer_mode_needs_dnd_access">لكتم الرنين يلزم الوصول إلى وضع "عدم الإزعاج"</string>
+    <string name="ringer_mode_needs_dnd_access">لكتم الرنين يلزم الوصول إلى وضع \"عدم الإزعاج\"</string>
     <string name="granularity_sentence">جملة</string>
     <string name="selection_mode_started">بدأ وضع التحديد</string>
     <string name="selection_mode_cancelled">تم إلغاء الاختيار</string>

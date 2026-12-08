@@ -1531,7 +1531,7 @@
     <string name="title_quick_menu_ringer_mode">حالت زنگ</string>
     <string name="title_quick_menu_media_volume">بلندی صدای رسانه</string>
     <string name="value_ringer_normal">زنگ روشن</string>
-    <string name="ringer_mode_needs_dnd_access">برای بی‌صدا کردن زنگ، دسترسی به حالت "مزاحم نشوید" لازم است</string>
+    <string name="ringer_mode_needs_dnd_access">برای بی‌صدا کردن زنگ، دسترسی به حالت \"مزاحم نشوید\" لازم است</string>
     <string name="granularity_sentence">جمله</string>
     <string name="selection_mode_started">حالت انتخاب شروع شد</string>
     <string name="selection_mode_cancelled">انتخاب لغو شد</string>

@@ -1007,7 +1007,7 @@
     <string name="summary_pref_talking_clock_chime_none">ยังไม่ได้เลือกเสียง</string>
     <string name="summary_pref_talking_clock_greeting">พูดสวัสดีตอนเช้า/ตอนเย็นตามช่วงเวลาของวัน</string>
     <string name="summary_pref_talking_clock_include_date">บอกวันที่ของวันนี้ด้วย</string>
-    <string name="summary_pref_talking_clock_omit_zero_minutes">เมื่อถึงชั่วโมงเต็ม พูดว่า "2" แทน "2:00"</string>
+    <string name="summary_pref_talking_clock_omit_zero_minutes">เมื่อถึงชั่วโมงเต็ม พูดว่า \"2\" แทน \"2:00\"</string>
     <string name="summary_pref_talking_clock_quiet_enabled">ไม่ประกาศระหว่างเวลาด้านล่าง</string>
     <string name="summary_pref_talking_clock_speak_enabled">เมื่อปิด จะเล่นเฉพาะเสียงแจ้งเตือนโดยไม่พูดบอกเวลา</string>
     <string name="summary_pref_talking_clock_test">ประกาศเวลาทันทีด้วยการตั้งค่าปัจจุบัน</string>
@@ -1413,7 +1413,7 @@
     <string name="title_quick_menu_ringer_mode">โหมดเสียงเรียกเข้า</string>
     <string name="title_quick_menu_media_volume">ระดับเสียงสื่อ</string>
     <string name="value_ringer_normal">เปิดเสียงเรียกเข้า</string>
-    <string name="ringer_mode_needs_dnd_access">การปิดเสียงเรียกเข้าต้องใช้สิทธิ์ "ห้ามรบกวน"</string>
+    <string name="ringer_mode_needs_dnd_access">การปิดเสียงเรียกเข้าต้องใช้สิทธิ์ \"ห้ามรบกวน\"</string>
     <string name="granularity_sentence">ประโยค</string>
     <string name="selection_mode_started">เริ่มโหมดเลือกข้อความ</string>
     <string name="selection_mode_cancelled">ยกเลิกการเลือก</string>
@@ -1976,7 +1976,7 @@
     <string name="pref_backup_title">สร้างข้อมูลสำรอง</string>
     <string name="pref_gemini_api_key_summary">คีย์ Gemini API ของคุณใช้ในการส่งภาพหน้าจอเพื่อดูรายละเอียด เก็บไว้ในอุปกรณ์นี้เท่านั้น</string>
     <string name="pref_gemini_api_key_title">คีย์ API</string>
-    <string name="pref_gemini_custom_model_summary">ใช้เมื่อเลือก "กำหนดเอง" ด้านบนเท่านั้น</string>
+    <string name="pref_gemini_custom_model_summary">ใช้เมื่อเลือก \"กำหนดเอง\" ด้านบนเท่านั้น</string>
     <string name="pref_gemini_custom_model_title">รหัสโมเดลที่กำหนดเอง</string>
     <string name="pref_gemini_get_api_key_summary">เปิด Google AI Studio เพื่อสร้างคีย์ API ฟรี</string>
     <string name="pref_gemini_get_api_key_title">รับคีย์ API</string>
