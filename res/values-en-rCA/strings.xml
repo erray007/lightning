@@ -1314,4 +1314,11 @@
     <string name="eklenti_dil_adi_gecersiz">%1$s is not a valid language name.</string>
 <string name="shortcut_next_profile">Next profile</string>
 <string name="plugin_field_read_only">Read only</string>
+<string name="assistant_yes_keywords">yes|confirm|ok</string>
+<string name="assistant_no_keywords">no|cancel</string>
+<string name="assistant_time_phrases">what time|time is it</string>
+<string name="assistant_battery_phrases">battery|charge level</string>
+<string name="assistant_alarm_keywords">alarm</string>
+<string name="assistant_call_keywords">call|dial</string>
+<string name="assistant_open_keywords">open|start|launch</string>
 </resources>

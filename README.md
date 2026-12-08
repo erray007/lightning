@@ -7,8 +7,9 @@ the app comes from the files here, in 30+ languages. Corrections and new languag
 
 ### On Weblate (no git needed)
 
-Open the project on Weblate, pick your language and translate or fix sentences one by one.
-Weblate sends the changes to this repository for you.
+Open **https://www.zg-productions.com/amaln_translate/projects/lightning/**, sign in with your
+GitHub account, pick your language and translate or fix sentences one by one. Weblate sends the
+changes to this repository as a pull request.
 
 ### On GitHub
 
@@ -24,7 +25,7 @@ Weblate sends the changes to this repository for you.
 | `strings.xml` | Almost every text of the app. |
 | `izinler.xml` | The "Set up permissions" screen. |
 | `plurals.xml` | Texts with a number ("3 notifications"). |
-| `arrays.xml` | Lists: setting choices and the words the assistant listens for. |
+| `arrays.xml` | Nothing to translate: lists that point at texts in `strings.xml`. |
 | `menu_siralama.xml`, `rotor_groups.xml`, `native_role_announce.xml`, `web_portu.xml` | Smaller screens. |
 | `res/raw/changelog_XX.html` | "What's new" notes of each release. |
 
@@ -38,6 +39,10 @@ A missing text falls back to English, so a partial translation is fine.
 - Write an apostrophe as `\'` (`l\'écran`), and start a text with `\@` or `\?` if it begins
   with `@` or `?`.
 - Leave out strings marked `translatable="false"`; they are not shown to users.
+- Word lists are one text with the words separated by `|`: `assistant_yes_keywords` is
+  `yes|confirm|ok`. They are the words the assistant listens for (`assistant_*`) and the words
+  found on call buttons (`voip_metin_*`). Write the words people really say or see in your
+  language, as many as you like; they do not need to match the English ones one to one.
 - In `plurals.xml` use the forms your language has (`zero`, `one`, `two`, `few`, `many`,
   `other`). `other` is always required.
 - Screen reader users hear these texts: prefer short, plain sentences, and put the important

@@ -1,72 +1,72 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string-array name="html_input_to_desc_values">
-        <item>Button</item>
-        <item>Tick box</item>
-        <item>Colour picker</item>
-        <item>Date time and control</item>
-        <item>Date time and control</item>
-        <item>Date control</item>
-        <item>Email address text field</item>
-        <item>File selector</item>
-        <item></item>
-        <item>Button</item>
-        <item>Month control</item>
-        <item>Numeric text field</item>
-        <item>Password text field</item>
-        <item>Radio button</item>
-        <item>Slider</item>
-        <item>Reset</item>
-        <item>Search text field</item>
-        <item>Button</item>
-        <item>Phone number text field</item>
-        <item>Edit text</item>
-        <item>Web address text field</item>
-        <item>Week of the year control</item>
-    </string-array>
-    <string-array name="html_role_to_desc_values">
-        <item>Alert</item>
-        <item>Information pop-up</item>
-        <item>Button</item>
-        <item>Tick box</item>
-        <item>Dropdown menu</item>
-        <item>Confirmation pop-up</item>
-        <item>Grid cell</item>
-        <item>Link</item>
-        <item>Log</item>
-        <item>Marquee text</item>
-        <item>Menu item</item>
-        <item>Tickbox</item>
-        <item>Menu item radio button</item>
-        <item>Option</item>
-        <item>Progress bar</item>
-        <item>Radio button</item>
-        <item>Radio button list</item>
-        <item>Scroll bar</item>
-        <item>Slider</item>
-        <item>Spin button</item>
-        <item>Status</item>
-        <item>Tab</item>
-        <item>Tab panel</item>
-        <item>Text box</item>
-        <item>Timer</item>
-        <item>Tool bar</item>
-        <item>Tool tip</item>
-        <item>Tree item</item>
-    </string-array>
-    <string-array name="html_tag_to_desc_values">
-        <item>Link</item>
-        <item>Heading one</item>
-        <item>Heading two</item>
-        <item>Heading three</item>
-        <item>Heading four</item>
-        <item>Heading five</item>
-        <item>Heading six</item>
-        <item>Button</item>
-        <item>Dropdown menu</item>
-        <item>Table</item>
-        <item>Text field</item>
-    </string-array>
+<string-array name="html_input_to_desc_values" translatable="false">
+<item>@string/html_input_desc_button</item>
+<item>@string/html_input_desc_checkbox</item>
+<item>@string/html_input_desc_color</item>
+<item>@string/html_input_desc_datetime</item>
+<item>@string/html_input_desc_datetime_local</item>
+<item>@string/html_input_desc_date</item>
+<item>@string/html_input_desc_email</item>
+<item>@string/html_input_desc_file</item>
+<item>@string/html_input_desc_hidden</item>
+<item>@string/html_input_desc_image</item>
+<item>@string/html_input_desc_month</item>
+<item>@string/html_input_desc_number</item>
+<item>@string/html_input_desc_password</item>
+<item>@string/html_input_desc_radio</item>
+<item>@string/html_input_desc_range</item>
+<item>@string/html_input_desc_reset</item>
+<item>@string/html_input_desc_search</item>
+<item>@string/html_input_desc_submit</item>
+<item>@string/html_input_desc_tel</item>
+<item>@string/html_input_desc_text</item>
+<item>@string/html_input_desc_url</item>
+<item>@string/html_input_desc_week</item>
+</string-array>
+<string-array name="html_role_to_desc_values" translatable="false">
+<item>@string/html_role_desc_alert</item>
+<item>@string/html_role_desc_alertdialog</item>
+<item>@string/html_role_desc_button</item>
+<item>@string/html_role_desc_checkbox</item>
+<item>@string/html_role_desc_combobox</item>
+<item>@string/html_role_desc_dialog</item>
+<item>@string/html_role_desc_gridcell</item>
+<item>@string/html_role_desc_link</item>
+<item>@string/html_role_desc_log</item>
+<item>@string/html_role_desc_marquee</item>
+<item>@string/html_role_desc_menuitem</item>
+<item>@string/html_role_desc_menuitemcheckbox</item>
+<item>@string/html_role_desc_menuitemradio</item>
+<item>@string/html_role_desc_option</item>
+<item>@string/html_role_desc_progressbar</item>
+<item>@string/html_role_desc_radio</item>
+<item>@string/html_role_desc_radiogroup</item>
+<item>@string/html_role_desc_scrollbar</item>
+<item>@string/html_role_desc_slider</item>
+<item>@string/html_role_desc_spinbutton</item>
+<item>@string/html_role_desc_status</item>
+<item>@string/html_role_desc_tab</item>
+<item>@string/html_role_desc_tabpanel</item>
+<item>@string/html_role_desc_textbox</item>
+<item>@string/html_role_desc_timer</item>
+<item>@string/html_role_desc_toolbar</item>
+<item>@string/html_role_desc_tooltip</item>
+<item>@string/html_role_desc_treeitem</item>
+</string-array>
+<string-array name="html_tag_to_desc_values" translatable="false">
+<item>@string/html_tag_desc_a</item>
+<item>@string/html_tag_desc_h1</item>
+<item>@string/html_tag_desc_h2</item>
+<item>@string/html_tag_desc_h3</item>
+<item>@string/html_tag_desc_h4</item>
+<item>@string/html_tag_desc_h5</item>
+<item>@string/html_tag_desc_h6</item>
+<item>@string/html_tag_desc_button</item>
+<item>@string/html_tag_desc_select</item>
+<item>@string/html_tag_desc_table</item>
+<item>@string/html_tag_desc_textarea</item>
+</string-array>
     <string-array name="gesture_entries" translatable="false">
         <item>pad_gesture_swipe_up</item>
         <item>pad_gesture_swipe_down</item>
@@ -586,11 +586,11 @@
     </integer-array>
 
     <!-- Genel bölümü (F6b, 2026-08-25): gece kipi seçenekleri. -->
-    <string-array name="pref_night_mode_entries">
-        <item>Follow system</item>
-        <item>Light</item>
-        <item>Dark</item>
-    </string-array>
+<string-array name="pref_night_mode_entries" translatable="false">
+<item>@string/night_mode_system</item>
+<item>@string/night_mode_light</item>
+<item>@string/night_mode_dark</item>
+</string-array>
     <string-array name="pref_night_mode_values" translatable="false">
         <item>system</item>
         <item>light</item>
@@ -990,27 +990,6 @@
         <item>ml_kit</item>
         <item>tesseract</item>
     </string-array>
-    <string-array name="assistant_alarm_keywords">
-        <item>alarm</item>
-    </string-array>
-    <string-array name="assistant_battery_phrases">
-        <item>battery</item><item>charge level</item>
-    </string-array>
-    <string-array name="assistant_call_keywords">
-        <item>call</item><item>dial</item>
-    </string-array>
-    <string-array name="assistant_no_keywords">
-        <item>no</item><item>cancel</item>
-    </string-array>
-    <string-array name="assistant_open_keywords">
-        <item>open</item><item>start</item><item>launch</item>
-    </string-array>
-    <string-array name="assistant_time_phrases">
-        <item>what time</item><item>time is it</item>
-    </string-array>
-    <string-array name="assistant_yes_keywords">
-        <item>yes</item><item>confirm</item><item>ok</item>
-    </string-array>
     <string-array name="ai_engine_entries" translatable="false">
         <item>@string/pref_ai_engine_gemini</item>
         <item>@string/pref_ai_engine_gemma</item>
@@ -1194,23 +1173,6 @@
          🔴 CEVIRIRKEN DIKKAT: bunlar gorunen metin DEGIL, ARAMA anahtaridir;
          tam cumle degil, baska baglamda gecmeyecek en kisa ayirt edici parca
          yazilir. Turkcede "ac" yazilamaz : "Hoparloru ac" dugmesine takilir. -->
-    <string-array name="voip_metin_yanitla">
-        <item>answer</item>
-        <item>accept</item>
-        <item>pick up</item>
-    </string-array>
-    <string-array name="voip_metin_bitir">
-        <item>end call</item>
-        <item>hang up</item>
-        <item>leave call</item>
-        <item>disconnect</item>
-    </string-array>
-    <string-array name="voip_metin_reddet">
-        <item>decline</item>
-        <item>reject</item>
-        <item>dismiss</item>
-        <item>ignore</item>
-    </string-array>
     <!-- Pano ayarlari: gecmis boyutu (deger = gorunen sayi). -->
     <string-array name="pano_gecmis_boyutu_values" translatable="false">
         <item>50</item>
@@ -1219,9 +1181,9 @@
         <item>500</item>
         <item>1000</item>
     </string-array>
-<string-array name="pref_settings_layout_entries">
-<item>Tabbed</item>
-<item>Flat list</item>
+<string-array name="pref_settings_layout_entries" translatable="false">
+<item>@string/settings_layout_tabbed</item>
+<item>@string/settings_layout_flat</item>
 </string-array>
 <string-array name="pref_settings_layout_values" translatable="false">
 <item>tabbed</item>
