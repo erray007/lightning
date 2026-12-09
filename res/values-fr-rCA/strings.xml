@@ -2024,7 +2024,7 @@
     <string name="summary_pref_talking_clock_chime_none">Aucun son sélectionné</string>
     <string name="summary_pref_talking_clock_greeting">Dites bonjour/bonsoir selon l\'heure de la journée</string>
     <string name="summary_pref_talking_clock_include_date">Dites également la date du jour</string>
-    <string name="summary_pref_talking_clock_omit_zero_minutes">À l\'heure, dites « 2 » au lieu de « 2 h 00 »</string>
+    <string name="summary_pref_talking_clock_omit_zero_minutes">À l\'heure, dites « 2 » au lieu de « 2 h 00 »</string>
     <string name="summary_pref_talking_clock_quiet_enabled">Ne pas annoncer entre les horaires ci-dessous</string>
     <string name="summary_pref_talking_clock_speak_enabled">Lorsqu\'il est éteint, seul le son de notification est joué sans indiquer l\'heure</string>
     <string name="summary_pref_talking_clock_test">Annoncez l\'heure immédiatement avec les paramètres actuels</string>

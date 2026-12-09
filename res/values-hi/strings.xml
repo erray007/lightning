@@ -1759,7 +1759,7 @@
     <string name="undo_failed">Couldn\'t undo</string>
     <string name="shortcut_clear_edit_text">पाठ फ़ील्ड साफ़ करें</string>
     <string name="title_pref_scroll_position">स्क्रॉल स्थिति की घोषणा करें</string>
-    <string name="summary_pref_scroll_position">किसी सूची को स्क्रॉल करते समय, कहें कि कौन से आइटम स्क्रीन पर हैं, जैसे \"आइटम 10 से 15 का 25 दिखाना\" । </string>
+    <string name="summary_pref_scroll_position">किसी सूची को स्क्रॉल करते समय, कहें कि कौन से आइटम स्क्रीन पर हैं, जैसे \"आइटम 10 से 15 का 25 दिखाना\" ।</string>
     <string name="telegram_group_turkiye">NVMA उपयोगकर्ता - आधिकारिक तुर्किये समूह</string>
     <string name="telegram_group_global">NVMA - आधिकारिक वैश्विक समूह</string>
     <string name="pref_play_store_title">Google Play पर देखें</string>
