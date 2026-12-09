@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!-- Overrides of the braille/brailledisplay strings that name TalkBack and that the braille display settings screens
+can show, bd_ or not (same names; the app's resources win over the library's). The wording says "the screen reader"
+so it stays right whatever the app is called. BrailleDisplayHelpTest checks every name in this file. -->
+<string name="bd_cmd_open_talkback_menu">Otevřít nabídku čtečky obrazovky</string>
+<string name="bd_cmd_toggle_voice_feedback">Zapnout nebo vypnout hlasovou odezvu čtečky obrazovky</string>
+<string name="bd_cmd_talkback_settings">Otevřít nastavení čtečky obrazovky</string>
+<string name="bd_commands_bindings_category_talkback_features_title">Funkce čtečky obrazovky</string>
+<string name="bd_commands_bindings_category_talkback_features_summary">Nabídky a nastavení čtečky obrazovky</string>
+<string name="bd_ime_unavailable_activity_name">Braillská klávesnice čtečky obrazovky není dostupná</string>
+<string name="bd_ime_disabled_dialog_title">Zapněte braillskou klávesnici čtečky obrazovky</string>
+<string name="bd_ime_not_default_dialog_message">Pokud chcete pokračovat v psaní, nastavte jako metodu zadávání braillskou klávesnici čtečky obrazovky</string>
+<string name="bd_preferences_banner_talkback_off_subtitle">Pokud chcete používat hmatový displej, nejdříve zapněte čtečku obrazovky</string>
+<string name="bd_preferences_banner_talkback_off_button">Přejít do čtečky obrazovky</string>
+<string name="bd_command_change_dialog_message">V této verzi čtečky obrazovky byly aktualizovány následující příkazy hmatového displeje:\n\n• Předchozí položka: Stiskněte body 1, 7\n\n• Další položka: Stiskněte body 4, 8\n\n• Předchozí ovládací prvek čtení: Stiskněte body 2, 3, 7, 8\n\n• Další ovládací prvek čtení: Stiskněte body 5, 6, 7, 8</string>
+<string name="bd_turn_off_bd_confirm_dialog_message">Kdykoli ho můžete v nastavení čtečky obrazovky znovu zapnout</string>
+<string name="bd_notify_navigation_commands_unavailable_dialog_message">Při psaní nebo úpravách nejsou k dispozici příkazy pro navigaci, nastavení Braillova písma a některé funkce čtečky obrazovky.\n\nPokud tyto příkazy chcete použít, nejdříve zavřete klávesnici.</string>
+<string name="bd_usb_connect_dialog_message">Baterie zařízení %s nabíjí hmatový displej.\n\nPokud potřebujete přejít na Bluetooth, odpojte USB nebo USB hub a v nastavení čtečky obrazovky přejděte do Nástroje &gt; Braillský řádek.</string>
+<string name="popup_message_history_consent_dialog_msg">Do čtečky obrazovky se uloží některé zprávy, například oznámení a budíky. Toto nastavení můžete kdykoli změnit.</string>
+</resources>

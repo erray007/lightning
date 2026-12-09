@@ -102,8 +102,8 @@
     <string name="notification_type_status_sync_noanim">Sincronizar</string>
     <string name="notification_type_status_voicemail">Correio de voz novo</string>
     <string name="notificationstring">Notificação</string>
-    <string name="off">Desligar</string>
-    <string name="on">Ligar</string>
+    <string name="off">Desligado</string>
+    <string name="on">Ligado</string>
     <string name="orientation_landscape">Vista de paisagem</string>
     <string name="orientation_portrait">Vista de retrato</string>
     <string name="pad_finger_double_tap">Toque duas vezes com um dedo</string>
@@ -495,7 +495,7 @@
     <string name="value_screen_off">Ecrã desligado</string>
     <string name="value_screen_on">Ecrã ligado.</string>
     <string name="value_selected">Seleccionado</string>
-    <string name="value_shake_to_read_disabled">Desligar</string>
+    <string name="value_shake_to_read_disabled">Desligado</string>
     <string name="value_shake_to_read_threshold_hard">Muita</string>
     <string name="value_shake_to_read_threshold_light">Luz</string>
     <string name="value_shake_to_read_threshold_medium">Média</string>
@@ -1503,7 +1503,7 @@ Pode alterar as ações efetuadas por estes gestos nas Definições do TalkBack.
     <string name="title_pref_collection_row_column">Anunciar linha e coluna</string>
     <string name="summary_pref_collection_row_column">Informa a linha e a coluna de cada célula em grades e tabelas</string>
     <!-- BRAILLE KLAVYE (cpp_reader portu, 2026-09-14) -->
-    <string name="braille_abbrev_summary">Digite um código curto e expanda-o para o texto completo com um gesto</string>
+    <string name="braille_abbrev_summary">Escreva um código curto e expanda-o para o texto completo com um gesto</string>
     <string name="braille_abbrev_title">Atalhos de texto</string>
     <string name="braille_act_abbrev_expand">Atalho de texto</string>
     <string name="braille_act_action_mode">Modo de ações</string>
@@ -1550,7 +1550,7 @@ Pode alterar as ações efetuadas por estes gestos nas Definições do TalkBack.
     <string name="braille_act_switch_keyboard">Trocar de teclado</string>
     <string name="braille_act_switch_language">Mudar idioma de escrita</string>
     <string name="braille_act_switch_table">Trocar tabela</string>
-    <string name="braille_act_symbol_mode">Modo de símbolo</string>
+    <string name="braille_act_symbol_mode">Modo de símbolos</string>
     <string name="braille_act_text_end">Para o fim do texto</string>
     <string name="braille_act_text_start">Para o início do texto</string>
     <string name="braille_act_undo">Anular</string>
@@ -1604,14 +1604,14 @@ Pode alterar as ações efetuadas por estes gestos nas Definições do TalkBack.
     <string name="braille_emoji_act_prev_category">Categoria anterior</string>
     <string name="braille_emoji_act_prev_item">Item anterior</string>
     <string name="braille_emoji_act_prev_row">Linha anterior</string>
-    <string name="braille_emoji_act_write">Tipo selecionado</string>
-    <string name="braille_emoji_cat_activity">Atividade</string>
+    <string name="braille_emoji_act_write">Escrever selecionado</string>
+    <string name="braille_emoji_cat_activity">Atividades</string>
     <string name="braille_emoji_cat_animals">Animais e natureza</string>
     <string name="braille_emoji_cat_flags1">Bandeiras 1</string>
     <string name="braille_emoji_cat_flags2">Bandeiras 2</string>
     <string name="braille_emoji_cat_food">Alimentos e bebidas</string>
     <string name="braille_emoji_cat_objects">Objetos</string>
-    <string name="braille_emoji_cat_other">Outro</string>
+    <string name="braille_emoji_cat_other">Outros</string>
     <string name="braille_emoji_cat_people1">Pessoas 1</string>
     <string name="braille_emoji_cat_people2">Pessoas 2</string>
     <string name="braille_emoji_cat_smileys">Emoticons</string>
@@ -1736,7 +1736,7 @@ Pode alterar as ações efetuadas por estes gestos nas Definições do TalkBack.
     <string name="braille_mode_fav_added_fmt">%1$s adicionado aos favoritos</string>
     <string name="braille_mode_fav_empty">A lista de favoritos está vazia.</string>
     <string name="braille_mode_fav_limit">Limite de favoritos atingido</string>
-    <string name="braille_mode_fav_marked_fmt">%1$s selecionado para mover</string>
+    <string name="braille_mode_fav_marked_fmt">%1$s marcado para mover</string>
     <string name="braille_mode_fav_moved_fmt">%1$s movido para a linha %2$s posição %3$d</string>
     <string name="braille_mode_fav_removed_fmt">%1$s removido dos favoritos, %2$s</string>
     <string name="braille_mode_inserted_fmt">%1$s inserido</string>
@@ -1746,7 +1746,7 @@ Pode alterar as ações efetuadas por estes gestos nas Definições do TalkBack.
     <string name="braille_mode_row_fmt">Linha %1$s:</string>
     <string name="braille_mode_row_missing_fmt">A linha %1$s não existe</string>
     <string name="braille_mode_screen_away">Ecrã para fora (telemóvel de lado, ecrã para a frente)</string>
-    <string name="braille_mode_tabletop">Sobre a mesa (telemóvel plano, ecrã para cima)</string>
+    <string name="braille_mode_tabletop">Sobre a mesa (telemóvel deitado, ecrã para cima)</string>
     <string name="braille_next_field">Campo seguinte</string>
     <string name="braille_no_selection">Sem seleção</string>
     <string name="braille_no_text">Sem texto</string>
@@ -1767,9 +1767,9 @@ Pode alterar as ações efetuadas por estes gestos nas Definições do TalkBack.
     <string name="braille_single_table">Tabela única</string>
     <string name="braille_switching_keyboard">A trocar de teclado</string>
     <string name="braille_symbol_cat_symbols">Símbolos</string>
-    <string name="braille_symbol_mode_off">Modo de símbolo desativado</string>
-    <string name="braille_symbol_mode_on">Modo de símbolo ativado</string>
-    <string name="braille_tables_not_ready">As tabelas Braille ainda não estão prontas, a usar letras básicas</string>
+    <string name="braille_symbol_mode_off">Modo de símbolos desativado</string>
+    <string name="braille_symbol_mode_on">Modo de símbolos ativado</string>
+    <string name="braille_tables_not_ready">As tabelas braille ainda não estão prontas, a usar letras básicas</string>
     <string name="braille_volume_pct_fmt">Volume %1$d por cento</string>
     <string name="braille_welcome_message">Teclado braille pronto. Para calibrar as posições dos pontos, mantenha seis dedos premidos durante um segundo.</string>
     <string name="notification_type_beginning_of_field">Ponto de inserção no início</string>
@@ -1778,10 +1778,10 @@ Pode alterar as ações efetuadas por estes gestos nas Definições do TalkBack.
     <string name="summary_pref_braille_auto_caps">Colocar automaticamente em maiúscula a primeira letra das frases</string>
     <string name="summary_pref_braille_close_on_send">Depois de a ação de enviar ou pesquisar ser concluída, ocultar o teclado braille</string>
     <string name="summary_pref_braille_gestures_edit">Atribua qualquer ação a cada gesto de deslizar</string>
-    <string name="summary_pref_braille_hold_timeout">Durante quanto tempo os pontos devem ser mantidos premidos antes de um acorde de pressão ser acionado.</string>
+    <string name="summary_pref_braille_hold_timeout">Durante quanto tempo os pontos devem ser mantidos premidos antes de acionar um acorde de manter premido.</string>
     <string name="summary_pref_braille_long_swipe_threshold">Distância de deslize necessária para gestos de dois dedos. Um valor alto evita acionamentos acidentais ao escrever acordes.</string>
-    <string name="summary_pref_braille_swipe_threshold">Distância de deslize necessária para um gesto de ponto, como percentagem da margem curta do ecrã. Menor é mais sensível.</string>
-    <string name="summary_pref_braille_touchboard_type">Como os pontos braille são dispostos no ecrã. O automático deteta a postura do telemóvel (plano ou em pé).</string>
+    <string name="summary_pref_braille_swipe_threshold">Distância de deslize necessária para um gesto de ponto, como percentagem do lado mais curto do ecrã. Menor é mais sensível.</string>
+    <string name="summary_pref_braille_touchboard_type">Como os pontos braille são dispostos no ecrã. O automático deteta a postura do telemóvel (deitado ou em pé).</string>
     <string name="summary_pref_braille_vibrate">Vibração curta ao escrever e nos gestos</string>
     <string name="summary_pref_braille_welcome">Ao abrir o teclado, anunciar a dica de calibração com seis dedos</string>
     <string name="title_pref_braille_action_gestures_edit">Editar gestos do modo de ações</string>
@@ -1789,7 +1789,7 @@ Pode alterar as ações efetuadas por estes gestos nas Definições do TalkBack.
     <string name="title_pref_braille_close_on_send">Fechar o teclado após enviar</string>
     <string name="title_pref_braille_echo">Eco de escrita</string>
     <string name="title_pref_braille_gestures_edit">Editar gestos</string>
-    <string name="title_pref_braille_hold_timeout">Duração da pressão (ms)</string>
+    <string name="title_pref_braille_hold_timeout">Tempo para manter premido (ms)</string>
     <string name="title_pref_braille_long_swipe_threshold">Limite de deslize longo com dois dedos (%)</string>
     <string name="title_pref_braille_settings">Teclado braille</string>
     <string name="title_pref_braille_swipe_threshold">Limite de deslize de gestos (%)</string>
@@ -1808,7 +1808,7 @@ Pode alterar as ações efetuadas por estes gestos nas Definições do TalkBack.
     <string name="braille_abbrev_conflict_skip">Ignorar</string>
     <string name="braille_abbrev_conflict_title">O atalho já existe</string>
     <string name="braille_abbrev_delete">Eliminar</string>
-    <string name="braille_abbrev_delete_all">Eliminar todas</string>
+    <string name="braille_abbrev_delete_all">Eliminar todos</string>
     <string name="braille_abbrev_delete_all_confirm">Eliminar todos os atalhos?</string>
     <string name="braille_abbrev_edit">Editar</string>
     <string name="braille_abbrev_empty">Ainda sem atalhos</string>
@@ -2013,7 +2013,7 @@ Pode alterar as ações efetuadas por estes gestos nas Definições do TalkBack.
     <string name="audio_stream_notification">Notificação</string>
     <string name="audio_stream_ring">Toque</string>
     <string name="shortcut_suspend_resume">Pausar ou retomar o leitor de ecrã</string>
-    <string name="sound_event_braille_action_mode">Modo de ação Braille</string>
+    <string name="sound_event_braille_action_mode">Modo de ações braille</string>
     <string name="summary_pref_optimistic_pivot">Ao deslizar rapidamente várias vezes seguidas, continue a partir do item que acabou de alcançar, em vez de esperar que o foco o alcance</string>
     <string name="title_pref_remember_focus">Lembrar a posição do foco</string>
     <string name="summary_pref_remember_focus">Quando você volta para uma janela em que estava antes, o foco retorna ao item que você estava lendo por último em vez do primeiro item</string>
@@ -2215,7 +2215,7 @@ Pode alterar as ações efetuadas por estes gestos nas Definições do TalkBack.
     <string name="ayrintili_metin_kip_paragraf">Parágrafos</string>
     <string name="ayrintili_metin_kip_cumle">Frases</string>
     <string name="ayrintili_metin_kip_kelime">Palavras</string>
-    <string name="ayrintili_metin_kip_karakter">Personagens</string>
+    <string name="ayrintili_metin_kip_karakter">Caracteres</string>
     <string name="ayrintili_metin_kip_tam">Texto completo</string>
     <string name="ayrintili_metin_kip_degistir">Alterar modo</string>
     <string name="ayrintili_metin_tumunu_kopyala">Copiar tudo</string>

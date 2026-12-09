@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!-- Overrides of the braille/brailledisplay strings that name TalkBack and that the braille display settings screens
+can show, bd_ or not (same names; the app's resources win over the library's). The wording says "the screen reader"
+so it stays right whatever the app is called. BrailleDisplayHelpTest checks every name in this file. -->
+<string name="bd_cmd_open_talkback_menu">เปิดเมนูโปรแกรมอ่านหน้าจอ</string>
+<string name="bd_cmd_toggle_voice_feedback">เปิดหรือปิดเสียงพูดของโปรแกรมอ่านหน้าจอ</string>
+<string name="bd_cmd_talkback_settings">เปิดการตั้งค่าโปรแกรมอ่านหน้าจอ</string>
+<string name="bd_commands_bindings_category_talkback_features_title">ฟีเจอร์โปรแกรมอ่านหน้าจอ</string>
+<string name="bd_commands_bindings_category_talkback_features_summary">เมนูและการตั้งค่าโปรแกรมอ่านหน้าจอ</string>
+<string name="bd_ime_unavailable_activity_name">แป้นพิมพ์อักษรเบรลล์ของโปรแกรมอ่านหน้าจอไม่พร้อมใช้งาน</string>
+<string name="bd_ime_disabled_dialog_title">เปิดแป้นพิมพ์อักษรเบรลล์ของโปรแกรมอ่านหน้าจอ</string>
+<string name="bd_ime_not_default_dialog_message">หากต้องการพิมพ์ต่อ ให้ตั้งค่าแป้นพิมพ์อักษรเบรลล์ของโปรแกรมอ่านหน้าจอเป็นวิธีการป้อนข้อมูล</string>
+<string name="bd_preferences_banner_talkback_off_subtitle">หากต้องการใช้จอแสดงผลอักษรเบรลล์ ให้เปิดโปรแกรมอ่านหน้าจอก่อน</string>
+<string name="bd_preferences_banner_talkback_off_button">ไปที่โปรแกรมอ่านหน้าจอ</string>
+<string name="bd_command_change_dialog_message">คำสั่งจอแสดงผลอักษรเบรลล์ต่อไปนี้ได้รับการอัปเดตในโปรแกรมอ่านหน้าจอเวอร์ชันนี้\n\n• รายการก่อนหน้า: กดจุด 1, 7\n\n• รายการถัดไป: กดจุด 4, 8\n\n• ตัวควบคุมการอ่านก่อนหน้า: กดจุด 2, 3, 7, 8\n\n• ตัวควบคุมการอ่านถัดไป: กดจุด 5, 6, 7, 8</string>
+<string name="bd_turn_off_bd_confirm_dialog_message">คุณเปิดใหม่ได้ทุกเมื่อในการตั้งค่าโปรแกรมอ่านหน้าจอ</string>
+<string name="bd_notify_navigation_commands_unavailable_dialog_message">คำสั่งสำหรับการนำทาง การตั้งค่าอักษรเบรลล์ และฟีเจอร์บางอย่างของโปรแกรมอ่านหน้าจอไม่พร้อมใช้งานขณะพิมพ์หรือแก้ไข\n\nปิดแป้นพิมพ์ก่อนเพื่อใช้คำสั่งเหล่านี้</string>
+<string name="bd_usb_connect_dialog_message">แบตเตอรี่ของ %s กำลังชาร์จจอแสดงผลอักษรเบรลล์\n\nหากคุณต้องการเปลี่ยนไปใช้บลูทูธ ให้ยกเลิกการเชื่อมต่อ USB หรือฮับ USB แล้วไปที่การตั้งค่าโปรแกรมอ่านหน้าจอ &gt; เครื่องมือ &gt; เครื่องแสดงผลอักษรเบรลล์</string>
+<string name="popup_message_history_consent_dialog_msg">การดำเนินการนี้จะจัดเก็บข้อความบางส่วนในโปรแกรมอ่านหน้าจอ เช่น การแจ้งเตือนและการปลุก คุณเปลี่ยนแปลงการตั้งค่านี้ได้ทุกเมื่อ</string>
+</resources>

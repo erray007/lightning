@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!-- Overrides of the braille/brailledisplay strings that name TalkBack and that the braille display settings screens
+can show, bd_ or not (same names; the app's resources win over the library's). The wording says "the screen reader"
+so it stays right whatever the app is called. BrailleDisplayHelpTest checks every name in this file. -->
+<string name="bd_cmd_open_talkback_menu">Open the screen reader menu</string>
+<string name="bd_cmd_toggle_voice_feedback">Turn the screen reader\'s speech on or off</string>
+<string name="bd_cmd_talkback_settings">Open the screen reader settings</string>
+<string name="bd_commands_bindings_category_talkback_features_title">Screen reader features</string>
+<string name="bd_commands_bindings_category_talkback_features_summary">Screen reader menus and settings</string>
+<string name="bd_ime_unavailable_activity_name">The screen reader\'s braille keyboard is unavailable</string>
+<string name="bd_ime_disabled_dialog_title">Turn on the screen reader\'s braille keyboard</string>
+<string name="bd_ime_not_default_dialog_message">To continue typing, set the screen reader\'s braille keyboard as your input method</string>
+<string name="bd_preferences_banner_talkback_off_subtitle">To use braille display, first turn on the screen reader</string>
+<string name="bd_preferences_banner_talkback_off_button">Go to the screen reader</string>
+<string name="bd_command_change_dialog_message">These braille display commands were updated in this version of the screen reader:\n\n• Previous item: Press dots 1, 7\n\n• Next item: Press dots 4, 8\n\n• Previous reading control: Press dots 2, 3, 7, 8\n\n• Next reading control: Press dots 5, 6, 7, 8</string>
+<string name="bd_turn_off_bd_confirm_dialog_message">You can turn it on again anytime in the screen reader settings</string>
+<string name="bd_notify_navigation_commands_unavailable_dialog_message">Commands for navigation, braille settings, and some screen reader features aren’t available while typing or editing.\n\nTo use these commands, first close the keyboard.</string>
+<string name="bd_usb_connect_dialog_message">Your %s\'s battery is charging your braille display.\n\nIf you need to switch to Bluetooth, disconnect your USB or USB hub and go to the screen reader settings > Tools > Braille display.</string>
+<string name="popup_message_history_consent_dialog_msg">This will store some messages, like notifications and alarms, in the screen reader. You can change this setting anytime.</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!-- Overrides of the braille/brailledisplay strings that name TalkBack and that the braille display settings screens
+can show, bd_ or not (same names; the app's resources win over the library's). The wording says "the screen reader"
+so it stays right whatever the app is called. BrailleDisplayHelpTest checks every name in this file. -->
+<string name="bd_cmd_open_talkback_menu">فتح قائمة قارئ الشاشة</string>
+<string name="bd_cmd_toggle_voice_feedback">تفعيل كلام قارئ الشاشة أو إيقافه</string>
+<string name="bd_cmd_talkback_settings">فتح إعدادات قارئ الشاشة</string>
+<string name="bd_commands_bindings_category_talkback_features_title">ميزات قارئ الشاشة</string>
+<string name="bd_commands_bindings_category_talkback_features_summary">قوائم قارئ الشاشة وإعداداته</string>
+<string name="bd_ime_unavailable_activity_name">لوحة مفاتيح برايل الخاصة بقارئ الشاشة غير متاحة</string>
+<string name="bd_ime_disabled_dialog_title">تفعيل لوحة مفاتيح برايل الخاصة بقارئ الشاشة</string>
+<string name="bd_ime_not_default_dialog_message">لمواصلة الكتابة، اختر لوحة مفاتيح برايل الخاصة بقارئ الشاشة كأسلوب الإدخال</string>
+<string name="bd_preferences_banner_talkback_off_subtitle">لاستخدام جهاز عرض بلغة برايل، فعّل قارئ الشاشة أولًا</string>
+<string name="bd_preferences_banner_talkback_off_button">الانتقال إلى قارئ الشاشة</string>
+<string name="bd_command_change_dialog_message">تم تعديل أوامر جهاز العرض بلغة برايل التالية في هذا الإصدار من قارئ الشاشة:\n\n• العنصر السابق: اضغط على النقاط 1 و7\n\n• العنصر التالي: اضغط على النقاط 4 و8\n\n• العنصر السابق للتحكّم في القراءة: اضغط على النقاط 2 و3 و7 و8\n\n• العنصر التالي للتحكّم في القراءة: اضغط على النقاط 5 و6 و7 و8</string>
+<string name="bd_turn_off_bd_confirm_dialog_message">يمكنك تفعيله مرة أخرى في أي وقت من إعدادات قارئ الشاشة</string>
+<string name="bd_notify_navigation_commands_unavailable_dialog_message">لا تتوفّر أوامر التنقّل وإعدادات برايل وبعض ميزات قارئ الشاشة أثناء الكتابة أو التعديل.\n\nلاستخدام هذه الأوامر، أغلِق لوحة المفاتيح أولًا.</string>
+<string name="bd_usb_connect_dialog_message">تشحن بطارية %s جهاز العرض بلغة برايل.\n\nإذا أردت الانتقال إلى البلوتوث، فافصل وحدة USB أو موزّع USB وانتقل إلى إعدادات قارئ الشاشة &gt; الأدوات &gt; شاشة برايل.</string>
+<string name="popup_message_history_consent_dialog_msg">سيؤدي هذا إلى تخزين بعض الرسائل، مثل الإشعارات والتنبيهات، في قارئ الشاشة. يمكنك تغيير هذا الإعداد في أي وقت.</string>
+</resources>

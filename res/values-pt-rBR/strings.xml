@@ -1618,7 +1618,7 @@ Você pode alterar as ações realizadas por esses gestos nas configurações do
     <string name="braille_act_switch_keyboard">Trocar de teclado</string>
     <string name="braille_act_switch_language">Mudar idioma de digitação</string>
     <string name="braille_act_switch_table">Trocar tabela</string>
-    <string name="braille_act_symbol_mode">Modo de símbolo</string>
+    <string name="braille_act_symbol_mode">Modo de símbolos</string>
     <string name="braille_act_text_end">Para o fim do texto</string>
     <string name="braille_act_text_start">Para o início do texto</string>
     <string name="braille_act_undo">Desfazer</string>
@@ -1672,14 +1672,14 @@ Você pode alterar as ações realizadas por esses gestos nas configurações do
     <string name="braille_emoji_act_prev_category">Categoria anterior</string>
     <string name="braille_emoji_act_prev_item">Item anterior</string>
     <string name="braille_emoji_act_prev_row">Linha anterior</string>
-    <string name="braille_emoji_act_write">Tipo selecionado</string>
-    <string name="braille_emoji_cat_activity">Atividade</string>
+    <string name="braille_emoji_act_write">Digitar selecionado</string>
+    <string name="braille_emoji_cat_activity">Atividades</string>
     <string name="braille_emoji_cat_animals">Animais e natureza</string>
     <string name="braille_emoji_cat_flags1">Bandeiras 1</string>
     <string name="braille_emoji_cat_flags2">Bandeiras 2</string>
     <string name="braille_emoji_cat_food">Alimentos e bebidas</string>
     <string name="braille_emoji_cat_objects">Objetos</string>
-    <string name="braille_emoji_cat_other">Outro</string>
+    <string name="braille_emoji_cat_other">Outros</string>
     <string name="braille_emoji_cat_people1">Pessoas 1</string>
     <string name="braille_emoji_cat_people2">Pessoas 2</string>
     <string name="braille_emoji_cat_smileys">Emoticons</string>
@@ -1804,7 +1804,7 @@ Você pode alterar as ações realizadas por esses gestos nas configurações do
     <string name="braille_mode_fav_added_fmt">%1$s adicionado aos favoritos</string>
     <string name="braille_mode_fav_empty">A lista de favoritos está vazia.</string>
     <string name="braille_mode_fav_limit">Limite de favoritos atingido</string>
-    <string name="braille_mode_fav_marked_fmt">%1$s selecionado para mover</string>
+    <string name="braille_mode_fav_marked_fmt">%1$s marcado para mover</string>
     <string name="braille_mode_fav_moved_fmt">%1$s movido para a linha %2$s posição %3$d</string>
     <string name="braille_mode_fav_removed_fmt">%1$s removido dos favoritos, %2$s</string>
     <string name="braille_mode_inserted_fmt">%1$s inserido</string>
@@ -1835,8 +1835,8 @@ Você pode alterar as ações realizadas por esses gestos nas configurações do
     <string name="braille_single_table">Tabela única</string>
     <string name="braille_switching_keyboard">Trocando de teclado</string>
     <string name="braille_symbol_cat_symbols">Símbolos</string>
-    <string name="braille_symbol_mode_off">Modo de símbolo desativado</string>
-    <string name="braille_symbol_mode_on">Modo de símbolo ativado</string>
+    <string name="braille_symbol_mode_off">Modo de símbolos desativado</string>
+    <string name="braille_symbol_mode_on">Modo de símbolos ativado</string>
     <string name="braille_tables_not_ready">As tabelas braille ainda não estão prontas, usando letras básicas</string>
     <string name="braille_volume_pct_fmt">Volume %1$d por cento</string>
     <string name="braille_welcome_message">Teclado braille pronto. Para calibrar as posições dos pontos, mantenha seis dedos pressionados por um segundo.</string>
@@ -1846,7 +1846,7 @@ Você pode alterar as ações realizadas por esses gestos nas configurações do
     <string name="summary_pref_braille_auto_caps">Colocar automaticamente em maiúscula a primeira letra das frases</string>
     <string name="summary_pref_braille_close_on_send">Após a ação de enviar ou pesquisar ser concluída, ocultar o teclado braille</string>
     <string name="summary_pref_braille_gestures_edit">Atribua qualquer ação a cada gesto de deslizar</string>
-    <string name="summary_pref_braille_hold_timeout">Por quanto tempo os pontos devem ser mantidos pressionados antes de um acorde de pressão ser acionado.</string>
+    <string name="summary_pref_braille_hold_timeout">Por quanto tempo os pontos devem ser mantidos pressionados antes de acionar um acorde de manter pressionado.</string>
     <string name="summary_pref_braille_long_swipe_threshold">Distância de deslize necessária para gestos de dois dedos. Um valor alto evita acionamentos acidentais ao digitar acordes.</string>
     <string name="summary_pref_braille_swipe_threshold">Distância de deslize necessária para um gesto de ponto, como porcentagem da borda curta da tela. Menor é mais sensível.</string>
     <string name="summary_pref_braille_touchboard_type">Como os pontos braille são dispostos na tela. O automático detecta a postura do telefone (deitado ou em pé).</string>
@@ -1857,7 +1857,7 @@ Você pode alterar as ações realizadas por esses gestos nas configurações do
     <string name="title_pref_braille_close_on_send">Fechar o teclado após enviar</string>
     <string name="title_pref_braille_echo">Eco de digitação</string>
     <string name="title_pref_braille_gestures_edit">Editar gestos</string>
-    <string name="title_pref_braille_hold_timeout">Duração da pressão (ms)</string>
+    <string name="title_pref_braille_hold_timeout">Tempo para manter pressionado (ms)</string>
     <string name="title_pref_braille_long_swipe_threshold">Limite de deslize longo com dois dedos (%)</string>
     <string name="title_pref_braille_settings">Teclado braille</string>
     <string name="title_pref_braille_swipe_threshold">Limite de deslize de gestos (%)</string>
@@ -2013,7 +2013,7 @@ Você pode alterar as ações realizadas por esses gestos nas configurações do
     <string name="audio_stream_notification">Notificação</string>
     <string name="audio_stream_ring">Toque</string>
     <string name="shortcut_suspend_resume">Pausar ou retomar o leitor de tela</string>
-    <string name="sound_event_braille_action_mode">Modo de ação Braille</string>
+    <string name="sound_event_braille_action_mode">Modo de ações braille</string>
     <string name="summary_pref_optimistic_pivot">Ao deslizar rapidamente várias vezes seguidas, continue a partir do item que acabou de alcançar, em vez de esperar que o foco o alcance</string>
     <string name="title_pref_remember_focus">Lembrar a posição do foco</string>
     <string name="summary_pref_remember_focus">Quando você volta para uma janela em que estava antes, o foco retorna ao item que você estava lendo por último em vez do primeiro item</string>
@@ -2215,7 +2215,7 @@ Você pode alterar as ações realizadas por esses gestos nas configurações do
     <string name="ayrintili_metin_kip_paragraf">Parágrafos</string>
     <string name="ayrintili_metin_kip_cumle">Frases</string>
     <string name="ayrintili_metin_kip_kelime">Palavras</string>
-    <string name="ayrintili_metin_kip_karakter">Personagens</string>
+    <string name="ayrintili_metin_kip_karakter">Caracteres</string>
     <string name="ayrintili_metin_kip_tam">Texto completo</string>
     <string name="ayrintili_metin_kip_degistir">Alterar modo</string>
     <string name="ayrintili_metin_tumunu_kopyala">Copiar tudo</string>
@@ -2568,9 +2568,9 @@ Você pode alterar as ações realizadas por esses gestos nas configurações do
     <string name="braille_ses_sessiz">Silenciar</string>
     <string name="braille_ses_sessiz_ozet">Silêncio</string>
     <string name="braille_ses_sessiz_yapildi">Agora em silêncio</string>
-    <string name="braille_ses_sil">Eliminar</string>
-    <string name="braille_ses_sil_onay">Eliminar o tema %1$s?</string>
-    <string name="braille_ses_silindi">%1$s eliminado</string>
+    <string name="braille_ses_sil">Excluir</string>
+    <string name="braille_ses_sil_onay">Excluir o tema %1$s?</string>
+    <string name="braille_ses_silindi">%1$s excluído</string>
     <string name="braille_ses_sira">Som %1$d</string>
     <string name="braille_ses_tema_adi">Nome do tema</string>
     <string name="braille_ses_tema_etkin_ozet">%1$s, em uso</string>

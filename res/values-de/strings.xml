@@ -1639,12 +1639,12 @@
     <string name="braille_emoji_act_fav_mark">Zum Verschieben markieren (Favoriten)</string>
     <string name="braille_emoji_act_fav_remove">Aus Favoriten entfernen</string>
     <string name="braille_emoji_act_next_category">Nächste Kategorie</string>
-    <string name="braille_emoji_act_next_item">Nächster Artikel</string>
-    <string name="braille_emoji_act_next_row">Nächste Reihe</string>
+    <string name="braille_emoji_act_next_item">Nächstes Element</string>
+    <string name="braille_emoji_act_next_row">Nächste Zeile</string>
     <string name="braille_emoji_act_prev_category">Vorherige Kategorie</string>
-    <string name="braille_emoji_act_prev_item">Vorheriger Artikel</string>
+    <string name="braille_emoji_act_prev_item">Vorheriges Element</string>
     <string name="braille_emoji_act_prev_row">Vorherige Zeile</string>
-    <string name="braille_emoji_act_write">Typ ausgewählt</string>
+    <string name="braille_emoji_act_write">Ausgewähltes eingeben</string>
     <string name="braille_emoji_cat_activity">Aktivität</string>
     <string name="braille_emoji_cat_animals">Tiere und Natur</string>
     <string name="braille_emoji_cat_flags1">Flaggen 1</string>
@@ -1657,7 +1657,7 @@
     <string name="braille_emoji_cat_smileys">Smileys</string>
     <string name="braille_emoji_cat_symbols">Symbole</string>
     <string name="braille_emoji_cat_travel">Reisen und Orte</string>
-    <string name="braille_emoji_gestures_title">Bearbeiten Sie die Verknüpfungen für den Emoji-Modus</string>
+    <string name="braille_emoji_gestures_title">Kurzbefehle für den Emoji-Modus bearbeiten</string>
     <string name="braille_emoji_mode_off">Emoji-Modus aus</string>
     <string name="braille_emoji_mode_on">Emoji-Modus aktiviert</string>
     <string name="braille_first_line">Erste Zeile</string>
@@ -1801,7 +1801,7 @@
     <string name="braille_selection_fail">Auswahl konnte nicht gestartet werden</string>
     <string name="braille_selection_off">Auswahlmodus aus</string>
     <string name="braille_selection_off_sel_fmt">Auswahlmodus aus. Ausgewählt: %1$s</string>
-    <string name="braille_selection_on">Auswahlmodus an. Bewege den Cursor zum Auswählen</string>
+    <string name="braille_selection_on">Auswahlmodus ein. Bewege den Cursor zum Auswählen</string>
     <string name="braille_send_announce">Senden</string>
     <string name="braille_send_no_action">In diesem Feld gibt es keine ausführbare Aktion</string>
     <string name="braille_single_table">Einzelne Tabelle</string>

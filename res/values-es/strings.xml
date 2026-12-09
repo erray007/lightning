@@ -890,7 +890,7 @@
     <string name="braille_mode_fav_moved_fmt">%1$s se movió a la fila %2$s posición %3$d</string>
     <string name="braille_mode_fav_removed_fmt">%1$s eliminado de favoritos, %2$s</string>
     <string name="braille_mode_inserted_fmt">%1$s insertado</string>
-    <string name="braille_mode_item_missing_fmt">El artículo %1$d no existe</string>
+    <string name="braille_mode_item_missing_fmt">El elemento %1$d no existe</string>
     <string name="braille_mode_name_screen_away">Pantalla hacia fuera</string>
     <string name="braille_mode_name_tabletop">Sobre la mesa</string>
     <string name="braille_mode_row_fmt">Fila %1$s:</string>
@@ -919,7 +919,7 @@
     <string name="braille_symbol_cat_symbols">Símbolos</string>
     <string name="braille_symbol_mode_off">Modo símbolo desactivado</string>
     <string name="braille_symbol_mode_on">Modo símbolo activado</string>
-    <string name="braille_tables_not_ready">Aún no están listas las tablas braille, que utilizan letras básicas</string>
+    <string name="braille_tables_not_ready">Las tablas braille aún no están listas; se usan letras básicas</string>
     <string name="braille_volume_pct_fmt">Volumen %1$d por ciento</string>
     <string name="braille_welcome_message">Teclado braille listo. Para calibrar las posiciones de los puntos, mantén pulsado con seis dedos durante un segundo.</string>
     <string name="notification_type_beginning_of_field">Punto de inserción al principio</string>
@@ -928,7 +928,7 @@
     <string name="summary_pref_braille_auto_caps">Poner en mayúscula automáticamente la primera letra de las oraciones</string>
     <string name="summary_pref_braille_close_on_send">Tras completarse la acción de enviar o buscar, ocultar el teclado braille</string>
     <string name="summary_pref_braille_gestures_edit">Asigna cualquier acción a cada gesto de deslizamiento</string>
-    <string name="summary_pref_braille_hold_timeout">Cuánto tiempo deben mantenerse los puntos antes de que se active un acorde de pulsación.</string>
+    <string name="summary_pref_braille_hold_timeout">Cuánto tiempo deben mantenerse los puntos antes de que se active un acorde de mantener pulsado.</string>
     <string name="summary_pref_braille_long_swipe_threshold">Distancia de deslizamiento necesaria para los gestos de dos dedos. Un valor alto evita activaciones accidentales al escribir acordes.</string>
     <string name="summary_pref_braille_swipe_threshold">Distancia de deslizamiento necesaria para un gesto de punto, como porcentaje del borde corto de la pantalla. Menor es más sensible.</string>
     <string name="summary_pref_braille_touchboard_type">Cómo se colocan los puntos braille en la pantalla. El modo automático detecta la postura del teléfono (plano o vertical).</string>
@@ -953,7 +953,7 @@
     <string name="act_redo">Rehacer</string>
     <string name="no_editable_field">No hay ningún campo editable</string>
     <string name="edit_text_cleared">Texto borrado</string>
-    <string name="braille_abbrev_add">Agregar atajo</string>
+    <string name="braille_abbrev_add">Añadir atajo</string>
     <string name="braille_abbrev_conflict_overwrite">Sobrescribir</string>
     <string name="braille_abbrev_conflict_skip">Omitir</string>
     <string name="braille_abbrev_conflict_title">El atajo ya existe</string>
@@ -2017,7 +2017,7 @@
     <string name="warning_notification_text">NVMA está activado. Ahora están disponibles los comentarios por voz.</string>
     <string name="wraning_notification_text_for_dream">NVMA está activado. Para desactivarlo, pulse rápidamente y suelte los botones Encendido y Subir volumen a la vez.</string>
     <string name="shortcut_suspend_resume">Pausar o reanudar el lector de pantalla</string>
-    <string name="sound_event_braille_action_mode">Modo de acción Braille</string>
+    <string name="sound_event_braille_action_mode">Modo de acciones braille</string>
     <string name="summary_pref_optimistic_pivot">Cuando deslizas el dedo rápidamente varias veces seguidas, continúa desde el elemento que acabas de alcanzar en lugar de esperar a que el foco se ponga al día.</string>
     <string name="title_pref_remember_focus">Recordar la posición del foco</string>
     <string name="summary_pref_remember_focus">Cuando vuelves a una ventana en la que estabas antes, el foco regresa al elemento que estabas leyendo por última vez en lugar del primer elemento</string>

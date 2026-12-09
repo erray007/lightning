@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!-- Overrides of the braille/brailledisplay strings that name TalkBack and that the braille display settings screens
+can show, bd_ or not (same names; the app's resources win over the library's). The wording says "the screen reader"
+so it stays right whatever the app is called. BrailleDisplayHelpTest checks every name in this file. -->
+<string name="bd_cmd_open_talkback_menu">Screenreader-Menü öffnen</string>
+<string name="bd_cmd_toggle_voice_feedback">Sprachausgabe des Screenreaders aktivieren oder deaktivieren</string>
+<string name="bd_cmd_talkback_settings">Screenreader-Einstellungen öffnen</string>
+<string name="bd_commands_bindings_category_talkback_features_title">Screenreader-Funktionen</string>
+<string name="bd_commands_bindings_category_talkback_features_summary">Screenreader-Menüs und -Einstellungen</string>
+<string name="bd_ime_unavailable_activity_name">Brailletastatur des Screenreaders nicht verfügbar</string>
+<string name="bd_ime_disabled_dialog_title">Brailletastatur des Screenreaders aktivieren</string>
+<string name="bd_ime_not_default_dialog_message">Wenn du die Eingabe fortsetzen möchtest, lege die Brailletastatur des Screenreaders als Eingabemethode fest</string>
+<string name="bd_preferences_banner_talkback_off_subtitle">Wenn du die Braillezeile verwenden möchtest, musst du zuerst den Screenreader aktivieren</string>
+<string name="bd_preferences_banner_talkback_off_button">Zum Screenreader wechseln</string>
+<string name="bd_command_change_dialog_message">Folgende Befehle für die Braillezeile wurden in dieser Version des Screenreaders aktualisiert:\n\n• Vorheriges Element: Punkte 1 und 7 drücken\n\n• Nächstes Element: Punkte 4 und 8 drücken\n\n• Vorherige Vorleseoption: Punkte 2, 3, 7 und 8 drücken\n\n• Nächste Vorleseoption: Punkte 5, 6, 7 und 8 drücken</string>
+<string name="bd_turn_off_bd_confirm_dialog_message">Du kannst die Funktion in den Einstellungen des Screenreaders jederzeit wieder einschalten</string>
+<string name="bd_notify_navigation_commands_unavailable_dialog_message">Navigationsbefehle, Braille-Einstellungen und einige Funktionen des Screenreaders sind bei Eingabe und Bearbeitung nicht verfügbar.\n\nSchließ die Tastatur, um die Befehle zu nutzen.</string>
+<string name="bd_usb_connect_dialog_message">Der Akku deines %s lädt die Braillezeile.\n\nWenn du zu Bluetooth wechseln möchtest, trenne die Braillezeile vom USB-Anschluss oder -Hub und rufe in den Einstellungen des Screenreaders „Werkzeuge“ &gt; „Braillezeile“ auf.</string>
+<string name="popup_message_history_consent_dialog_msg">Dadurch werden einige Nachrichten, z. B. Benachrichtigungen und Wecker, im Screenreader gespeichert. Du kannst diese Einstellung jederzeit ändern.</string>
+</resources>

@@ -1983,12 +1983,12 @@
     <string name="braille_abbrev_edit">Düzenle</string>
     <string name="braille_abbrev_empty">Henüz kestirme yok</string>
     <string name="braille_abbrev_exists">Bu kestirme zaten var. Üzerine yazılsın mı?</string>
-    <string name="braille_abbrev_export">Dosyaya aktar</string>
-    <string name="braille_abbrev_export_done">%1$d kestirme aktarıldı</string>
+    <string name="braille_abbrev_export">Dosyaya dışa aktar</string>
+    <string name="braille_abbrev_export_done">%1$d kestirme dışa aktarıldı</string>
     <string name="braille_abbrev_field_abbrev">Kestirme (kısa kod)</string>
     <string name="braille_abbrev_field_expansion">Açılım (tam metin)</string>
-    <string name="braille_abbrev_import">Dosyadan al</string>
-    <string name="braille_abbrev_import_done">%1$d kestirme alındı</string>
+    <string name="braille_abbrev_import">Dosyadan içe aktar</string>
+    <string name="braille_abbrev_import_done">%1$d kestirme içe aktarıldı</string>
     <string name="braille_add_language_title">Dil ekle</string>
     <string name="braille_am_cat_clipboard">Pano</string>
     <string name="braille_am_cat_cursor">İmleç hareketi</string>
@@ -2149,7 +2149,7 @@
     <string name="app_picker_empty">Başlatılabilir uygulama bulunamadı</string>
     <string name="app_launch_not_installed">O uygulama artık kurulu değil</string>
     <string name="app_launch_failed">%1$s başlatılamadı</string>
-    <string name="sound_event_braille_action_mode">Braille eylem kipi</string>
+    <string name="sound_event_braille_action_mode">Braille eylem modu</string>
     <string name="talking_clock_greeting_afternoon_default">Tünaydın</string>
     <string name="talking_clock_greeting_evening_default">İyi akşamlar</string>
     <string name="talking_clock_greeting_morning_default">Günaydın</string>
@@ -2532,7 +2532,7 @@
         <item quantity="other">%d hareket</item>
     </plurals>
     <string name="braille_ses_acik_baslik">Klavye sesleri</string>
-    <string name="braille_ses_acik_ozet">Yazarken, boşlukta, silmede, satır sonunda ve daha fazlasında ses</string>
+    <string name="braille_ses_acik_ozet">Yazarken, boşlukta, silmede, yeni satırda ve daha fazlasında ses</string>
     <string name="braille_ses_ad_bos">Ad boş</string>
     <string name="braille_ses_alindi">%1$s temasından alındı</string>
     <string name="braille_ses_baslik">Klavye sesleri</string>
@@ -2561,7 +2561,7 @@
     <string name="braille_ses_olay_delete">Harf silme</string>
     <string name="braille_ses_olay_delete_word">Kelime silme</string>
     <string name="braille_ses_olay_error">Yapılamayan işlem</string>
-    <string name="braille_ses_olay_return">Satır sonu ve gönder</string>
+    <string name="braille_ses_olay_return">Yeni satır ve gönder</string>
     <string name="braille_ses_olay_space">Boşluk</string>
     <string name="braille_ses_olay_type">Harf yazma</string>
     <string name="braille_ses_olusturulamadi">Tema oluşturulamadı</string>
@@ -2647,7 +2647,7 @@
     <string name="title_pref_braille_display_settings">Braille ekran ayarları</string>
     <string name="braille_display_action_unavailable">Henüz kullanılamıyor</string>
     <string name="title_pref_braille_display_typing">Braille ekrandan yazma</string>
-    <string name="summary_pref_braille_display_typing">Ekranda yazılan metnin metin kutusuna nasıl ulaştığı</string>
+    <string name="summary_pref_braille_display_typing">Braille ekranda yazılan metnin metin alanına nasıl ulaştığı</string>
     <string name="braille_display_typing_auto">Otomatik</string>
     <string name="braille_display_typing_keyboard">NVMA braille klavyesi</string>
     <string name="bd_typing_enable_keyboard">Klavye ayarlarından NVMA braille klavyesini açın</string>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!-- Overrides of the braille/brailledisplay strings that name TalkBack and that the braille display settings screens
+can show, bd_ or not (same names; the app's resources win over the library's). The wording says "the screen reader"
+so it stays right whatever the app is called. BrailleDisplayHelpTest checks every name in this file. -->
+<string name="bd_cmd_open_talkback_menu">Ekran oxuyucusunun menyusunu açın</string>
+<string name="bd_cmd_toggle_voice_feedback">Ekran oxuyucusunun nitqini aktiv və ya deaktiv edin</string>
+<string name="bd_cmd_talkback_settings">Ekran oxuyucusunun ayarlarını açın</string>
+<string name="bd_commands_bindings_category_talkback_features_title">Ekran oxuyucusunun funksiyaları</string>
+<string name="bd_commands_bindings_category_talkback_features_summary">Ekran oxuyucusunun menyu və ayarları</string>
+<string name="bd_ime_unavailable_activity_name">Ekran oxuyucusunun brayl klaviaturası əlçatan deyil</string>
+<string name="bd_ime_disabled_dialog_title">Ekran oxuyucusunun brayl klaviaturasını aktiv edin</string>
+<string name="bd_ime_not_default_dialog_message">Yazmağa davam etmək üçün ekran oxuyucusunun brayl klaviaturasını daxiletmə metodunuz kimi ayarlayın</string>
+<string name="bd_preferences_banner_talkback_off_subtitle">Brayl displeyindən istifadə etmək üçün əvvəlcə ekran oxuyucusunu aktiv edin</string>
+<string name="bd_preferences_banner_talkback_off_button">Ekran oxuyucusuna keçin</string>
+<string name="bd_command_change_dialog_message">Brayl displeyinin bu əmrləri ekran oxuyucusunun bu versiyasında yenilənib:\n\n• Əvvəlki element: 1, 7 nöqtələrinə basın\n\n• Növbəti element: 4, 8 nöqtələrinə basın\n\n• Əvvəlki oxuma nizamlayıcısı: 2, 3, 7, 8 nöqtələrinə basın\n\n• Növbəti oxuma nizamlayıcısı: 5, 6, 7, 8 nöqtələrinə basın</string>
+<string name="bd_turn_off_bd_confirm_dialog_message">İstənilən vaxt ekran oxuyucusunun ayarlarında onu yenidən aktiv edə bilərsiniz</string>
+<string name="bd_notify_navigation_commands_unavailable_dialog_message">Naviqasiya, brayl ayarları və ekran oxuyucusunun bəzi funksiyaları üçün əmrlər yazarkən və ya redaktə edərkən əlçatan deyil.\n\nBu əmrlərdən istifadə etmək üçün əvvəlcə klaviaturanı bağlayın.</string>
+<string name="bd_usb_connect_dialog_message">%s batareyası brayl displeyinizi şarj edir.\n\nBluetooth-a keçmək lazımdırsa, USB və ya USB habını ayırın və ekran oxuyucusunun ayarları &gt; Alətlər &gt; Brayl displeyi bölməsinə keçin.</string>
+<string name="popup_message_history_consent_dialog_msg">Bununla bildiriş və alarmlar kimi bəzi mesajlar ekran oxuyucusunda saxlanılacaq. Bu ayarı istənilən vaxt dəyişə bilərsiniz.</string>
+</resources>

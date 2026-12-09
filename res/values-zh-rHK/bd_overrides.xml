@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!-- Overrides of the braille/brailledisplay strings that name TalkBack and that the braille display settings screens
+can show, bd_ or not (same names; the app's resources win over the library's). The wording says "the screen reader"
+so it stays right whatever the app is called. BrailleDisplayHelpTest checks every name in this file. -->
+<string name="bd_cmd_open_talkback_menu">開啟螢幕閱讀器選單</string>
+<string name="bd_cmd_toggle_voice_feedback">開啟或關閉螢幕閱讀器語音</string>
+<string name="bd_cmd_talkback_settings">開啟螢幕閱讀器設定</string>
+<string name="bd_commands_bindings_category_talkback_features_title">螢幕閱讀器功能</string>
+<string name="bd_commands_bindings_category_talkback_features_summary">螢幕閱讀器選單和設定</string>
+<string name="bd_ime_unavailable_activity_name">螢幕閱讀器點字鍵盤無法使用</string>
+<string name="bd_ime_disabled_dialog_title">開啟螢幕閱讀器點字鍵盤</string>
+<string name="bd_ime_not_default_dialog_message">如要繼續輸入，請將螢幕閱讀器點字鍵盤設定為輸入方法</string>
+<string name="bd_preferences_banner_talkback_off_subtitle">如要使用點字顯示器，請先開啟螢幕閱讀器</string>
+<string name="bd_preferences_banner_talkback_off_button">前往螢幕閱讀器</string>
+<string name="bd_command_change_dialog_message">此版本的螢幕閱讀器已更新以下點字顯示器指令：\n\n• 上一個項目：按下第 1、7 點\n\n• 下一個項目：按下第 4、8 點\n\n• 上一個朗讀控制項：按下第 2、3、7、8 點\n\n• 下一個朗讀控制項：按下第 5、6、7、8 點</string>
+<string name="bd_turn_off_bd_confirm_dialog_message">你隨時可前往螢幕閱讀器設定重新開啟</string>
+<string name="bd_notify_navigation_commands_unavailable_dialog_message">當你輸入或編輯時，瀏覽、點字設定和部分螢幕閱讀器功能的指令將無法使用。\n\n如要使用這些指令，請先關閉鍵盤。</string>
+<string name="bd_usb_connect_dialog_message">點字顯示器正在使用「%s」的電池充電。\n\n如要改用藍牙，請將顯示器與 USB 或 USB 集線器解除連線，然後前往螢幕閱讀器設定 &gt; [工具] &gt; [點字顯示器]。</string>
+<string name="popup_message_history_consent_dialog_msg">此設定會將通知和鬧鐘等訊息儲存在螢幕閱讀器，你可隨時變更此設定。</string>
+</resources>

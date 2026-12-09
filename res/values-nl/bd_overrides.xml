@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!-- Overrides of the braille/brailledisplay strings that name TalkBack and that the braille display settings screens
+can show, bd_ or not (same names; the app's resources win over the library's). The wording says "the screen reader"
+so it stays right whatever the app is called. BrailleDisplayHelpTest checks every name in this file. -->
+<string name="bd_cmd_open_talkback_menu">Menu van de schermlezer openen</string>
+<string name="bd_cmd_toggle_voice_feedback">Spraak van de schermlezer aan- of uitzetten</string>
+<string name="bd_cmd_talkback_settings">Instellingen van de schermlezer openen</string>
+<string name="bd_commands_bindings_category_talkback_features_title">Functies van de schermlezer</string>
+<string name="bd_commands_bindings_category_talkback_features_summary">Menu\'s en instellingen van de schermlezer</string>
+<string name="bd_ime_unavailable_activity_name">Brailletoetsenbord van de schermlezer niet beschikbaar</string>
+<string name="bd_ime_disabled_dialog_title">Brailletoetsenbord van de schermlezer aanzetten</string>
+<string name="bd_ime_not_default_dialog_message">Als je wilt blijven typen, stel je het brailletoetsenbord van de schermlezer in als invoermethode</string>
+<string name="bd_preferences_banner_talkback_off_subtitle">Als je de brailleleesregel wilt gebruiken, zet je eerst de schermlezer aan</string>
+<string name="bd_preferences_banner_talkback_off_button">Naar de schermlezer</string>
+<string name="bd_command_change_dialog_message">Deze opdrachten voor de brailleleesregel zijn gewijzigd in deze versie van de schermlezer:\n\n• Vorig item: druk op punten 1, 7\n\n• Volgend item: druk op punten 4, 8\n\n• Vorige leesoptie: druk op punten 2, 3, 7, 8\n\n• Volgende leesoptie: druk op punten 5, 6, 7, 8</string>
+<string name="bd_turn_off_bd_confirm_dialog_message">Je kunt deze altijd weer aanzetten via de instellingen van de schermlezer</string>
+<string name="bd_notify_navigation_commands_unavailable_dialog_message">Opdrachten voor navigatie, braille-instellingen en bepaalde functies van de schermlezer zijn niet beschikbaar terwijl je typt of bewerkt.\n\nAls je deze opdrachten wilt gebruiken, sluit je eerst het toetsenbord.</string>
+<string name="bd_usb_connect_dialog_message">De batterij van je %s laadt je brailleleesregel op.\n\nAls je moet overschakelen naar bluetooth, koppel je je USB-poort of USB-hub los en ga je in de instellingen van de schermlezer naar Hulpmiddelen &gt; Brailleleesregel.</string>
+<string name="popup_message_history_consent_dialog_msg">Hiermee worden sommige berichten, zoals meldingen en wekkers, opgeslagen in de schermlezer. Je kunt deze instelling op elk moment aanpassen.</string>
+</resources>

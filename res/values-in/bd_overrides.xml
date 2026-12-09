@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!-- Overrides of the braille/brailledisplay strings that name TalkBack and that the braille display settings screens
+can show, bd_ or not (same names; the app's resources win over the library's). The wording says "the screen reader"
+so it stays right whatever the app is called. BrailleDisplayHelpTest checks every name in this file. -->
+<string name="bd_cmd_open_talkback_menu">Buka menu pembaca layar</string>
+<string name="bd_cmd_toggle_voice_feedback">Aktifkan atau nonaktifkan ucapan pembaca layar</string>
+<string name="bd_cmd_talkback_settings">Buka setelan pembaca layar</string>
+<string name="bd_commands_bindings_category_talkback_features_title">Fitur pembaca layar</string>
+<string name="bd_commands_bindings_category_talkback_features_summary">Menu dan setelan pembaca layar</string>
+<string name="bd_ime_unavailable_activity_name">Keyboard braille pembaca layar tidak tersedia</string>
+<string name="bd_ime_disabled_dialog_title">Aktifkan keyboard braille pembaca layar</string>
+<string name="bd_ime_not_default_dialog_message">Untuk melanjutkan mengetik, setel keyboard braille pembaca layar sebagai metode input</string>
+<string name="bd_preferences_banner_talkback_off_subtitle">Untuk menggunakan penampil braille, aktifkan pembaca layar terlebih dahulu</string>
+<string name="bd_preferences_banner_talkback_off_button">Buka pembaca layar</string>
+<string name="bd_command_change_dialog_message">Perintah penampil braille ini telah diperbarui dalam versi pembaca layar ini:\n\n• Item sebelumnya: Tekan titik 1, 7\n\n• Item berikutnya: Tekan titik 4, 8\n\n• Kontrol pembacaan sebelumnya: Tekan titik 2, 3, 7, 8\n\n• Kontrol pembacaan berikutnya: Tekan titik 5, 6, 7, 8</string>
+<string name="bd_turn_off_bd_confirm_dialog_message">Anda dapat mengaktifkannya lagi kapan saja di setelan pembaca layar</string>
+<string name="bd_notify_navigation_commands_unavailable_dialog_message">Perintah untuk navigasi, setelan braille, dan beberapa fitur pembaca layar tidak tersedia saat mengetik atau mengedit.\n\nUntuk menggunakan perintah ini, tutup keyboard terlebih dahulu.</string>
+<string name="bd_usb_connect_dialog_message">Baterai %s mengisi daya penampil braille.\n\nJika perlu beralih ke Bluetooth, putuskan koneksi USB atau hub USB dan buka setelan pembaca layar &gt; Peralatan &gt; Layar braille.</string>
+<string name="popup_message_history_consent_dialog_msg">Tindakan ini akan menyimpan beberapa pesan, seperti notifikasi dan alarm, di pembaca layar. Anda dapat mengubah setelan ini kapan saja.</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!-- Overrides of the braille/brailledisplay strings that name TalkBack and that the braille display settings screens
+can show, bd_ or not (same names; the app's resources win over the library's). The wording says "the screen reader"
+so it stays right whatever the app is called. BrailleDisplayHelpTest checks every name in this file. -->
+<string name="bd_cmd_open_talkback_menu">Відкрити меню програми зчитування з екрана</string>
+<string name="bd_cmd_toggle_voice_feedback">Увімкнути або вимкнути озвучення програми зчитування з екрана</string>
+<string name="bd_cmd_talkback_settings">Відкрити налаштування програми зчитування з екрана</string>
+<string name="bd_commands_bindings_category_talkback_features_title">Функції програми зчитування з екрана</string>
+<string name="bd_commands_bindings_category_talkback_features_summary">Меню й налаштування програми зчитування з екрана</string>
+<string name="bd_ime_unavailable_activity_name">Брайлівська клавіатура програми зчитування з екрана недоступна</string>
+<string name="bd_ime_disabled_dialog_title">Увімкніть брайлівську клавіатуру програми зчитування з екрана</string>
+<string name="bd_ime_not_default_dialog_message">Щоб надалі вводити текст, налаштуйте брайлівську клавіатуру програми зчитування з екрана як метод введення</string>
+<string name="bd_preferences_banner_talkback_off_subtitle">Щоб використовувати брайлівський дисплей, спершу ввімкніть програму зчитування з екрана</string>
+<string name="bd_preferences_banner_talkback_off_button">Перейти до програми зчитування з екрана</string>
+<string name="bd_command_change_dialog_message">У цій версії програми зчитування з екрана оновлено вказані нижче команди брайлівського дисплея.\n\n• Попередній об’єкт: натисніть крапки 1, 7\n\n• Наступний об’єкт: натисніть крапки 4, 8\n\n• Попередній елемент керування читанням: натисніть крапки 2, 3, 7, 8\n\n• Наступний елемент керування читанням: натисніть крапки 5, 6, 7, 8</string>
+<string name="bd_turn_off_bd_confirm_dialog_message">Ви можете будь-коли ввімкнути його знову в налаштуваннях програми зчитування з екрана</string>
+<string name="bd_notify_navigation_commands_unavailable_dialog_message">Під час введення чи редагування тексту команди для навігації, налаштування шрифту Брайля й деякі функції програми зчитування з екрана недоступні.\n\nЩоб скористатися цими командами, спершу закрийте клавіатуру.</string>
+<string name="bd_usb_connect_dialog_message">Акумулятор вашого пристрою \"%s\" заряджає брайлівський дисплей.\n\nЩоб перемкнутися на Bluetooth, від’єднайте USB або USB-концентратор і відкрийте налаштування програми зчитування з екрана &gt; «Інструменти» &gt; «Брайлівський дисплей».</string>
+<string name="popup_message_history_consent_dialog_msg">Деякі повідомлення, зокрема сповіщення й сигнали будильника, зберігатимуться в програмі зчитування з екрана. Це налаштування можна будь-коли змінити.</string>
+</resources>

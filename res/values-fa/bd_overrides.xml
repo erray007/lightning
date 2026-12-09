@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!-- Overrides of the braille/brailledisplay strings that name TalkBack and that the braille display settings screens
+can show, bd_ or not (same names; the app's resources win over the library's). The wording says "the screen reader"
+so it stays right whatever the app is called. BrailleDisplayHelpTest checks every name in this file. -->
+<string name="bd_cmd_open_talkback_menu">باز کردن منوی صفحه‌خوان</string>
+<string name="bd_cmd_toggle_voice_feedback">روشن یا خاموش کردن گفتار صفحه‌خوان</string>
+<string name="bd_cmd_talkback_settings">باز کردن تنظیمات صفحه‌خوان</string>
+<string name="bd_commands_bindings_category_talkback_features_title">ویژگی‌های صفحه‌خوان</string>
+<string name="bd_commands_bindings_category_talkback_features_summary">منوها و تنظیمات صفحه‌خوان</string>
+<string name="bd_ime_unavailable_activity_name">صفحه‌کلید بریل صفحه‌خوان دردسترس نیست</string>
+<string name="bd_ime_disabled_dialog_title">روشن کردن صفحه‌کلید بریل صفحه‌خوان</string>
+<string name="bd_ime_not_default_dialog_message">برای اینکه به تایپ کردن ادامه دهید، صفحه‌کلید بریل صفحه‌خوان را به‌عنوان روش ورودی تنظیم کنید</string>
+<string name="bd_preferences_banner_talkback_off_subtitle">برای استفاده از نمایشگر بریل، ابتدا صفحه‌خوان را روشن کنید</string>
+<string name="bd_preferences_banner_talkback_off_button">رفتن به صفحه‌خوان</string>
+<string name="bd_command_change_dialog_message">این فرمان‌های نمایشگر بریل در این نسخه صفحه‌خوان به‌روز شده‌اند:\n\n• مورد قبلی: نقطه‌های ۱، ۷ را فشار دهید\n\n• مورد بعدی: نقطه‌های ۴، ۸ را فشار دهید\n\n• کنترل خواندن قبلی: نقطه‌های ۲، ۳، ۷، ۸ را فشار دهید\n\n• کنترل خواندن بعدی: نقطه‌های ۵، ۶، ۷، ۸ را فشار دهید</string>
+<string name="bd_turn_off_bd_confirm_dialog_message">هروقت بخواهید می‌توانید آن را در تنظیمات صفحه‌خوان دوباره روشن کنید</string>
+<string name="bd_notify_navigation_commands_unavailable_dialog_message">درحین تایپ یا ویرایش کردن، فرمان‌های مربوط به پیمایش، تنظیمات بریل، و برخی‌از ویژگی‌های صفحه‌خوان دردسترس نیست.\n\nبرای استفاده از این فرمان‌ها، ابتدا صفحه‌کلید را ببندید.</string>
+<string name="bd_usb_connect_dialog_message">باتری %s درحال شارژ کردن نمایشگر بریل است.\n\nاگر می‌خواهید از بلوتوث استفاده کنید، USB یا هاب USB را جدا کنید و به «تنظیمات صفحه‌خوان &gt; ابزار &gt; نمایشگر بریل» بروید.</string>
+<string name="popup_message_history_consent_dialog_msg">با این کار برخی پیام‌ها، مانند اعلان‌ها و زنگ‌های هشدار، در صفحه‌خوان ذخیره می‌شوند. هروقت خواستید می‌توانید این تنظیم را تغییر دهید.</string>
+</resources>

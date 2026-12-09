@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!-- Overrides of the braille/brailledisplay strings that name TalkBack and that the braille display settings screens
+can show, bd_ or not (same names; the app's resources win over the library's). The wording says "the screen reader"
+so it stays right whatever the app is called. BrailleDisplayHelpTest checks every name in this file. -->
+<string name="bd_cmd_open_talkback_menu">Otwórz menu czytnika ekranu</string>
+<string name="bd_cmd_toggle_voice_feedback">Włącz lub wyłącz komunikaty czytnika ekranu</string>
+<string name="bd_cmd_talkback_settings">Otwórz ustawienia czytnika ekranu</string>
+<string name="bd_commands_bindings_category_talkback_features_title">Funkcje czytnika ekranu</string>
+<string name="bd_commands_bindings_category_talkback_features_summary">Menu i ustawienia czytnika ekranu</string>
+<string name="bd_ime_unavailable_activity_name">Klawiatura brajlowska czytnika ekranu jest niedostępna</string>
+<string name="bd_ime_disabled_dialog_title">Włącz klawiaturę brajlowską czytnika ekranu</string>
+<string name="bd_ime_not_default_dialog_message">Aby kontynuować wpisywanie tekstu, ustaw klawiaturę brajlowską czytnika ekranu jako metodę wprowadzania</string>
+<string name="bd_preferences_banner_talkback_off_subtitle">Aby używać monitora brajlowskiego, najpierw włącz czytnik ekranu</string>
+<string name="bd_preferences_banner_talkback_off_button">Otwórz czytnik ekranu</string>
+<string name="bd_command_change_dialog_message">W tej wersji czytnika ekranu zaktualizowano te polecenia do obsługi monitora brajlowskiego:\n\n• Poprzedni element: naciśnij punkty 1, 7\n\n• Następny element: naciśnij punkty 4, 8\n\n• Poprzednie ustawienie czytania: naciśnij punkty 2, 3, 7, 8\n\n• Następne ustawienie czytania: naciśnij punkty 5, 6, 7, 8</string>
+<string name="bd_turn_off_bd_confirm_dialog_message">Możesz je włączyć ponownie w dowolnym momencie w ustawieniach czytnika ekranu</string>
+<string name="bd_notify_navigation_commands_unavailable_dialog_message">Polecenia nawigacji, ustawień brajlowskich i niektóre funkcje czytnika ekranu nie są dostępne podczas wpisywania i edytowania.\n\nAby używać tych poleceń, najpierw zamknij klawiaturę.</string>
+<string name="bd_usb_connect_dialog_message">Monitor brajlowski jest ładowany przez baterię urządzenia %s.\n\nJeśli chcesz przełączyć się na Bluetooth, odłącz USB lub hub USB i otwórz ustawienia czytnika ekranu > Narzędzia > Monitor brajlowski.</string>
+<string name="popup_message_history_consent_dialog_msg">Dzięki temu niektóre wiadomości, np. powiadomienia i alarmy, będą przechowywane przez czytnik ekranu. W każdej chwili możesz zmienić to ustawienie.</string>
+</resources>

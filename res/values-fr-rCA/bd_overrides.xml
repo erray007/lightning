@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!-- Overrides of the braille/brailledisplay strings that name TalkBack and that the braille display settings screens
+can show, bd_ or not (same names; the app's resources win over the library's). The wording says "the screen reader"
+so it stays right whatever the app is called. BrailleDisplayHelpTest checks every name in this file. -->
+<string name="bd_cmd_open_talkback_menu">Ouvrir le menu du lecteur d\'écran</string>
+<string name="bd_cmd_toggle_voice_feedback">Activer et désactiver la synthèse vocale du lecteur d\'écran</string>
+<string name="bd_cmd_talkback_settings">Ouvrir les paramètres du lecteur d\'écran</string>
+<string name="bd_commands_bindings_category_talkback_features_title">Fonctionnalités du lecteur d\'écran</string>
+<string name="bd_commands_bindings_category_talkback_features_summary">Menus et paramètres du lecteur d\'écran</string>
+<string name="bd_ime_unavailable_activity_name">Clavier braille du lecteur d\'écran non disponible</string>
+<string name="bd_ime_disabled_dialog_title">Activer le clavier braille du lecteur d\'écran</string>
+<string name="bd_ime_not_default_dialog_message">Pour continuer à taper, définissez le clavier braille du lecteur d\'écran comme votre méthode d\'entrée</string>
+<string name="bd_preferences_banner_talkback_off_subtitle">Pour utiliser l\'afficheur braille, activez d\'abord le lecteur d\'écran</string>
+<string name="bd_preferences_banner_talkback_off_button">Accéder au lecteur d\'écran</string>
+<string name="bd_command_change_dialog_message">Ces commandes de l\'afficheur braille ont été mises à jour dans cette version du lecteur d\'écran :\n\n• Élément précédent : appuyer sur les points 1 et 7\n\n• Élément suivant : appuyer sur les points 4 et 8\n\n• Commande de lecture précédente : appuyer sur les points 2, 3, 7 et 8\n\n• Commande de lecture suivante : appuyer sur les points 5, 6, 7 et 8</string>
+<string name="bd_turn_off_bd_confirm_dialog_message">Vous pouvez le réactiver à tout moment dans les paramètres du lecteur d\'écran</string>
+<string name="bd_notify_navigation_commands_unavailable_dialog_message">Les commandes de navigation, les paramètres de braille et certaines fonctionnalités du lecteur d\'écran ne sont pas accessibles pendant que vous tapez ou modifiez du texte.\n\nPour les utiliser, fermez d\'abord le clavier.</string>
+<string name="bd_usb_connect_dialog_message">La pile de votre %s recharge votre afficheur braille en ce moment.\n\nPour passer au Bluetooth, déconnectez votre câble USB ou le concentrateur USB, puis accédez aux paramètres du lecteur d\'écran &gt; Outils &gt; Afficheur braille.</string>
+<string name="popup_message_history_consent_dialog_msg">Cette option vous permettra de stocker certains messages, comme les notifications et les alarmes, dans le lecteur d\'écran. Vous pouvez modifier ce paramètre à tout moment.</string>
+</resources>

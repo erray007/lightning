@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!-- Overrides of the braille/brailledisplay strings that name TalkBack and that the braille display settings screens
+can show, bd_ or not (same names; the app's resources win over the library's). The wording says "the screen reader"
+so it stays right whatever the app is called. BrailleDisplayHelpTest checks every name in this file. -->
+<string name="bd_cmd_open_talkback_menu">स्क्रीन रीडर मेन्यू खोलें</string>
+<string name="bd_cmd_toggle_voice_feedback">स्क्रीन रीडर की बोली को चालू या बंद करें</string>
+<string name="bd_cmd_talkback_settings">स्क्रीन रीडर की सेटिंग खोलें</string>
+<string name="bd_commands_bindings_category_talkback_features_title">स्क्रीन रीडर की सुविधाएं</string>
+<string name="bd_commands_bindings_category_talkback_features_summary">स्क्रीन रीडर मेन्यू और सेटिंग</string>
+<string name="bd_ime_unavailable_activity_name">स्क्रीन रीडर का ब्रेल कीबोर्ड उपलब्ध नहीं है</string>
+<string name="bd_ime_disabled_dialog_title">स्क्रीन रीडर का ब्रेल कीबोर्ड चालू करें</string>
+<string name="bd_ime_not_default_dialog_message">टाइपिंग जारी रखने के लिए, स्क्रीन रीडर के ब्रेल कीबोर्ड को इनपुट के तरीके के तौर पर सेट करें</string>
+<string name="bd_preferences_banner_talkback_off_subtitle">ब्रेल डिसप्ले इस्तेमाल करने के लिए, पहले स्क्रीन रीडर चालू करें</string>
+<string name="bd_preferences_banner_talkback_off_button">स्क्रीन रीडर पर जाएं</string>
+<string name="bd_command_change_dialog_message">स्क्रीन रीडर के इस वर्शन में, ब्रेल डिसप्ले के इन निर्देशों को अपडेट किया गया है:\n\n• पिछला आइटम: बिंदु 1, 7 दबाएं\n\n• अगला आइटम: बिंदु 4, 8 दबाएं\n\n• टेक्स्ट पढ़ने से जुड़ा पिछला कंट्रोल: बिंदु 2, 3, 7, 8 दबाएं\n\n• टेक्स्ट पढ़ने से जुड़ा अगला कंट्रोल: बिंदु 5, 6, 7, 8 दबाएं</string>
+<string name="bd_turn_off_bd_confirm_dialog_message">स्क्रीन रीडर की सेटिंग में जाकर, इसे कभी भी दोबारा चालू किया जा सकता है</string>
+<string name="bd_notify_navigation_commands_unavailable_dialog_message">टाइप या बदलाव करते समय नेविगेशन, ब्रेल सेटिंग, और स्क्रीन रीडर की कुछ सुविधाओं के निर्देश उपलब्ध नहीं होते.\n\nइनका इस्तेमाल करने के लिए, पहले कीबोर्ड बंद करें.</string>
+<string name="bd_usb_connect_dialog_message">%s की बैटरी आपके ब्रेल डिसप्ले को चार्ज कर रही है.\n\nअगर ब्लूटूथ का इस्तेमाल करना है, तो यूएसबी केबल या यूएसबी हब हटाएं. इसके बाद, स्क्रीन रीडर की सेटिंग &gt; टूल &gt; ब्रेल डिस्प्ले पर जाएं.</string>
+<string name="popup_message_history_consent_dialog_msg">इससे स्क्रीन रीडर में कुछ मैसेज सेव हो जाएंगे, जैसे कि सूचनाएं और अलार्म. इस सेटिंग को कभी भी बदला जा सकता है.</string>
+</resources>

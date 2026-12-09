@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!-- Overrides of the braille/brailledisplay strings that name TalkBack and that the braille display settings screens
+can show, bd_ or not (same names; the app's resources win over the library's). The wording says "the screen reader"
+so it stays right whatever the app is called. BrailleDisplayHelpTest checks every name in this file. -->
+<string name="bd_cmd_open_talkback_menu">スクリーンリーダーのメニューを開く</string>
+<string name="bd_cmd_toggle_voice_feedback">スクリーンリーダーの読み上げの ON / OFF を切り替える</string>
+<string name="bd_cmd_talkback_settings">スクリーンリーダーの設定を開く</string>
+<string name="bd_commands_bindings_category_talkback_features_title">スクリーンリーダーの機能</string>
+<string name="bd_commands_bindings_category_talkback_features_summary">スクリーンリーダーのメニューと設定</string>
+<string name="bd_ime_unavailable_activity_name">スクリーンリーダーの点字キーボードを利用できません</string>
+<string name="bd_ime_disabled_dialog_title">スクリーンリーダーの点字キーボードを ON にしてください</string>
+<string name="bd_ime_not_default_dialog_message">入力を続けるには、スクリーンリーダーの点字キーボードを入力方法として設定してください</string>
+<string name="bd_preferences_banner_talkback_off_subtitle">点字ディスプレイを使用するには、まずスクリーンリーダーを ON にしてください</string>
+<string name="bd_preferences_banner_talkback_off_button">スクリーンリーダーに移動</string>
+<string name="bd_command_change_dialog_message">このバージョンのスクリーンリーダーで更新された点字ディスプレイ コマンド:\n\n• 前のアイテム: ドット 1、7 を押す\n\n• 次のアイテム: ドット 4、8 を押す\n\n• 前の読み上げコントロール: ドット 2、3、7、8 を押す\n\n• 次の読み上げコントロール: ドット 5、6、7、8 を押す</string>
+<string name="bd_turn_off_bd_confirm_dialog_message">スクリーンリーダーの設定でいつでも ON に戻すことができます</string>
+<string name="bd_notify_navigation_commands_unavailable_dialog_message">入力中や編集中は、ナビゲーション、点字の設定、一部のスクリーンリーダー機能のコマンドを利用できません。\n\nこれらのコマンドを使用するには、まずキーボードを閉じてください。</string>
+<string name="bd_usb_connect_dialog_message">点字ディスプレイの充電に %s のバッテリーを使用しています。\n\nBluetooth に切り替える必要がある場合は、USB または USB ハブを取り外し、[スクリーンリーダーの設定] &gt; [ツール] &gt; [点字ディスプレイ] に移動してください。</string>
+<string name="popup_message_history_consent_dialog_msg">通知やアラームなどの一部のメッセージがスクリーンリーダーに保存されるようになります。この設定はいつでも変更できます。</string>
+</resources>

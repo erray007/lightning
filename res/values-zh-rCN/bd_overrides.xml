@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!-- Overrides of the braille/brailledisplay strings that name TalkBack and that the braille display settings screens
+can show, bd_ or not (same names; the app's resources win over the library's). The wording says "the screen reader"
+so it stays right whatever the app is called. BrailleDisplayHelpTest checks every name in this file. -->
+<string name="bd_cmd_open_talkback_menu">打开屏幕阅读器菜单</string>
+<string name="bd_cmd_toggle_voice_feedback">开启或关闭屏幕阅读器语音</string>
+<string name="bd_cmd_talkback_settings">打开屏幕阅读器设置</string>
+<string name="bd_commands_bindings_category_talkback_features_title">屏幕阅读器功能</string>
+<string name="bd_commands_bindings_category_talkback_features_summary">屏幕阅读器菜单和设置</string>
+<string name="bd_ime_unavailable_activity_name">屏幕阅读器盲文键盘不可用</string>
+<string name="bd_ime_disabled_dialog_title">开启屏幕阅读器盲文键盘</string>
+<string name="bd_ime_not_default_dialog_message">如要继续输入，请将屏幕阅读器盲文键盘设为输入法</string>
+<string name="bd_preferences_banner_talkback_off_subtitle">如要使用盲文显示屏，请先开启屏幕阅读器</string>
+<string name="bd_preferences_banner_talkback_off_button">前往屏幕阅读器</string>
+<string name="bd_command_change_dialog_message">此版本的屏幕阅读器更新了以下盲文显示屏命令：\n\n• 上一项：按点 1、7\n\n• 下一项：按点 4、8\n\n• 上一个朗读控件：按点 2、3、7、8\n\n• 下一个朗读控件：按点 5、6、7、8</string>
+<string name="bd_turn_off_bd_confirm_dialog_message">您可以随时在屏幕阅读器设置中再次开启此设置</string>
+<string name="bd_notify_navigation_commands_unavailable_dialog_message">正在输入或编辑内容时，导航命令、盲文设置以及部分屏幕阅读器功能无法使用。\n\n如要使用这些命令，请先关闭键盘。</string>
+<string name="bd_usb_connect_dialog_message">%s的电池正在为盲文显示屏充电。\n\n如果您需要切换到蓝牙，请断开 USB 或 USB 集线器，然后依次前往“屏幕阅读器设置”&gt;“工具”&gt;“盲文显示器”。</string>
+<string name="popup_message_history_consent_dialog_msg">启用后，系统会将通知和闹钟等信息存储在屏幕阅读器中。您可以随时更改此设置。</string>
+</resources>

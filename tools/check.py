@@ -24,7 +24,7 @@ import re
 import sys
 import xml.etree.ElementTree as ET
 
-FILES = ["strings.xml", "arrays.xml", "plurals.xml", "izinler.xml", "menu_siralama.xml", "native_role_announce.xml", "rotor_groups.xml", "web_portu.xml"]
+FILES = ["strings.xml", "arrays.xml", "plurals.xml", "izinler.xml", "menu_siralama.xml", "native_role_announce.xml", "rotor_groups.xml", "web_portu.xml", "help_strings.xml", "bd_overrides.xml"]
 # No space flag: "75% of media volume" is text, not "% o".
 SPEC = re.compile(r"%(?:(\d+)\$)?[-#+0,(]*\d*(?:\.\d+)?([a-zA-Z%])")
 

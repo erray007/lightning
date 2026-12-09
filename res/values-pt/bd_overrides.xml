@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!-- Overrides of the braille/brailledisplay strings that name TalkBack and that the braille display settings screens
+can show, bd_ or not (same names; the app's resources win over the library's). The wording says "the screen reader"
+so it stays right whatever the app is called. BrailleDisplayHelpTest checks every name in this file. -->
+<string name="bd_cmd_open_talkback_menu">Abrir o menu do leitor de tela</string>
+<string name="bd_cmd_toggle_voice_feedback">Ativar ou desativar a fala do leitor de tela</string>
+<string name="bd_cmd_talkback_settings">Abrir as configurações do leitor de tela</string>
+<string name="bd_commands_bindings_category_talkback_features_title">Recursos do leitor de tela</string>
+<string name="bd_commands_bindings_category_talkback_features_summary">Menus e configurações do leitor de tela</string>
+<string name="bd_ime_unavailable_activity_name">O teclado em braille do leitor de tela está indisponível</string>
+<string name="bd_ime_disabled_dialog_title">Ativar o teclado em braille do leitor de tela</string>
+<string name="bd_ime_not_default_dialog_message">Para continuar digitando, defina o teclado em braille do leitor de tela como seu método de entrada</string>
+<string name="bd_preferences_banner_talkback_off_subtitle">Ative o leitor de tela para usar a linha braille</string>
+<string name="bd_preferences_banner_talkback_off_button">Acessar o leitor de tela</string>
+<string name="bd_command_change_dialog_message">Estes comandos da linha braille foram atualizados nesta versão do leitor de tela:\n\n• Item anterior: pressione os pontos 1 e 7\n\n• Próximo item: pressione os pontos 4 e 8\n\n• Controle de leitura anterior: pressione os pontos 2, 3, 7 e 8\n\n• Próximo controle de leitura: pressione os pontos 5, 6, 7 e 8</string>
+<string name="bd_turn_off_bd_confirm_dialog_message">Ela pode ser reativada a qualquer momento nas configurações do leitor de tela</string>
+<string name="bd_notify_navigation_commands_unavailable_dialog_message">Comandos de navegação, configurações de braille e alguns recursos do leitor de tela não estão disponíveis durante a digitação ou edição.\n\nFeche o teclado para usar esses comandos.</string>
+<string name="bd_usb_connect_dialog_message">A bateria do seu %s está carregando a linha braille.\n\nSe você precisar mudar para a conexão Bluetooth, desconecte o hub ou a entrada USB e acesse as configurações do leitor de tela > Ferramentas > Linha braille.</string>
+<string name="popup_message_history_consent_dialog_msg">Isso vai armazenar algumas mensagens, como notificações e alarmes, no leitor de tela. É possível mudar essa configuração a qualquer momento.</string>
+</resources>

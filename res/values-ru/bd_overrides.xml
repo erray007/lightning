@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!-- Overrides of the braille/brailledisplay strings that name TalkBack and that the braille display settings screens
+can show, bd_ or not (same names; the app's resources win over the library's). The wording says "the screen reader"
+so it stays right whatever the app is called. BrailleDisplayHelpTest checks every name in this file. -->
+<string name="bd_cmd_open_talkback_menu">Открыть меню программы чтения с экрана</string>
+<string name="bd_cmd_toggle_voice_feedback">Включить или отключить озвучивание программы чтения с экрана</string>
+<string name="bd_cmd_talkback_settings">Открыть настройки программы чтения с экрана</string>
+<string name="bd_commands_bindings_category_talkback_features_title">Функции программы чтения с экрана</string>
+<string name="bd_commands_bindings_category_talkback_features_summary">Меню и настройки программы чтения с экрана</string>
+<string name="bd_ime_unavailable_activity_name">Клавиатура Брайля программы чтения с экрана недоступна</string>
+<string name="bd_ime_disabled_dialog_title">Включите клавиатуру Брайля программы чтения с экрана</string>
+<string name="bd_ime_not_default_dialog_message">Чтобы продолжить набирать текст, укажите клавиатуру Брайля программы чтения с экрана как способ ввода.</string>
+<string name="bd_preferences_banner_talkback_off_subtitle">Чтобы использовать дисплей Брайля, сначала включите программу чтения с экрана.</string>
+<string name="bd_preferences_banner_talkback_off_button">Перейти к программе чтения с экрана</string>
+<string name="bd_command_change_dialog_message">В этой версии программы чтения с экрана обновлены следующие команды для дисплея Брайля:\n\n• Предыдущий объект: нажмите точки 1 и 7.\n\n• Следующий объект: нажмите точки 4 и 8.\n\n• Предыдущий элемент управления чтением: нажмите точки 2, 3, 7 и 8.\n\n• Следующий элемент управления чтением: нажмите точки 5, 6, 7 и 8.</string>
+<string name="bd_turn_off_bd_confirm_dialog_message">Вы можете в любое время снова включить его в настройках программы чтения с экрана.</string>
+<string name="bd_notify_navigation_commands_unavailable_dialog_message">При наборе и редактировании текста команды для навигации, настройки шрифта Брайля и некоторые функции программы чтения с экрана недоступны.\n\nЧтобы использовать эти команды, сначала закройте клавиатуру.</string>
+<string name="bd_usb_connect_dialog_message">Аккумулятор устройства %s заряжает ваш дисплей Брайля.\n\nЕсли нужно переключиться на Bluetooth, отсоедините кабель USB или USB-концентратор и откройте настройки программы чтения с экрана &gt; «Инструменты» &gt; «Брайлевский дисплей».</string>
+<string name="popup_message_history_consent_dialog_msg">Программа чтения с экрана будет сохранять некоторые сообщения, например уведомления и будильники. Эту настройку можно изменить в любой момент.</string>
+</resources>

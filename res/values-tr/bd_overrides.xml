@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!-- Overrides of the braille/brailledisplay strings that name TalkBack and that the braille display settings screens
+can show, bd_ or not (same names; the app's resources win over the library's). The wording says "the screen reader"
+so it stays right whatever the app is called. BrailleDisplayHelpTest checks every name in this file. -->
+<string name="bd_cmd_open_talkback_menu">Ekran okuyucu menüsünü aç</string>
+<string name="bd_cmd_toggle_voice_feedback">Ekran okuyucunun konuşmasını aç veya kapat</string>
+<string name="bd_cmd_talkback_settings">Ekran okuyucu ayarlarını aç</string>
+<string name="bd_commands_bindings_category_talkback_features_title">Ekran okuyucu özellikleri</string>
+<string name="bd_commands_bindings_category_talkback_features_summary">Ekran okuyucu menüleri ve ayarları</string>
+<string name="bd_ime_unavailable_activity_name">Ekran okuyucunun braille klavyesi kullanılamıyor</string>
+<string name="bd_ime_disabled_dialog_title">Ekran okuyucunun braille klavyesini açın</string>
+<string name="bd_ime_not_default_dialog_message">Yazmaya devam etmek için ekran okuyucunun braille klavyesini giriş yönteminiz olarak ayarlayın</string>
+<string name="bd_preferences_banner_talkback_off_subtitle">Braille ekranı kullanmak için önce ekran okuyucuyu açın</string>
+<string name="bd_preferences_banner_talkback_off_button">Ekran okuyucuya git</string>
+<string name="bd_command_change_dialog_message">Ekran okuyucunun bu sürümünde güncellenen Braille ekran komutları:\n\n• Önceki öğe: 1, 7. noktalara basın\n\n• Sonraki öğe: 4, 8. noktalara basın\n\n• Önceki okuma kontrolü: 2, 3, 7, 8. noktalara basın\n\n• Sonraki okuma kontrolü: 5, 6, 7, 8. noktalara basın</string>
+<string name="bd_turn_off_bd_confirm_dialog_message">Bunu istediğiniz zaman ekran okuyucu ayarlarından yeniden açabilirsiniz</string>
+<string name="bd_notify_navigation_commands_unavailable_dialog_message">Gezinme, Braille ayarları ve bazı ekran okuyucu özellikleriyle ilgili komutlar, yazarken veya düzenleme yaparken kullanılamaz.\n\nBu komutları kullanmak için önce klavyeyi kapatın.</string>
+<string name="bd_usb_connect_dialog_message">Braille ekranınız %s cihazınızın pil gücüyle şarj oluyor.\n\nBluetooth\'a geçmeniz gerekiyorsa USB\'nizin veya USB çoğaltıcınızın bağlantısını kesin ve ekran okuyucu ayarları &gt; Araçlar &gt; Braille ekran bölümüne gidin.</string>
+<string name="popup_message_history_consent_dialog_msg">Bu ayar, bildirimler ve alarmlar gibi bazı mesajları ekran okuyucuda depolar. Bu ayarı dilediğiniz zaman değiştirebilirsiniz.</string>
+</resources>
