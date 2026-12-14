@@ -1451,6 +1451,7 @@
     <string name="out_of_role_description_with_name">Fuera de %1$s %2$s</string>
     <string name="out_of_vertical_pager">Fuera de la página vertical</string>
     <string name="out_of_vertical_pager_with_name">Fuera de la página vertical %1$s</string>
+    <string name="out_of_horizontal_pager_with_name">Fuera de la página horizontal %1$s</string>
     <string name="list_index_template">%1$d de %2$d</string>
     <string name="template_collection_level">Nivel %1$d</string>
     <string name="row_heading_template">Encabezado de fila</string>
@@ -2719,4 +2720,39 @@
 <string name="night_mode_dark">Oscuro</string>
 <string name="settings_layout_tabbed">Con pestañas</string>
 <string name="settings_layout_flat">Lista plana</string>
+<string name="simple_edit_title">Edición de texto sencilla</string>
+<string name="simple_edit_view_word">Vista: Palabra</string>
+<string name="simple_edit_view_sentence">Vista: Frase</string>
+<string name="simple_edit_select">Seleccionar</string>
+<string name="simple_edit_done">Listo</string>
+<string name="simple_edit_delete">Eliminar</string>
+<string name="simple_edit_copy">Copiar</string>
+<string name="simple_edit_undo">Deshacer</string>
+<string name="simple_edit_save">Guardar</string>
+<string name="simple_edit_close">Cerrar</string>
+<string name="simple_edit_ok">Aceptar</string>
+<string name="simple_edit_cancel">Cancelar</string>
+<string name="simple_edit_clear_box">Borrar cuadro</string>
+<string name="simple_edit_box_cleared">Cuadro borrado</string>
+<string name="simple_edit_discard_question">¿Descartar los cambios?</string>
+<string name="simple_edit_discard">Descartar</string>
+<string name="simple_edit_keep">Seguir editando</string>
+<string name="simple_edit_changed_outside">El texto ha cambiado mientras tanto. ¿Sobrescribir?</string>
+<string name="simple_edit_overwrite">Sobrescribir</string>
+<string name="simple_edit_saved">Guardado</string>
+<string name="simple_edit_copied">Copiado</string>
+<string name="simple_edit_not_found">No se ha encontrado el campo. Texto copiado al portapapeles.</string>
+<string name="simple_edit_write_failed">No se ha podido cambiar este campo. Texto copiado al portapapeles.</string>
+<string name="simple_edit_no_text">No hay texto para editar</string>
+<string name="simple_edit_password">No disponible en campos de contraseña</string>
+<string name="simple_edit_none_selected">No hay nada seleccionado</string>
+<string name="simple_edit_edit_word">Editar palabra</string>
+<string name="simple_edit_edit_sentence">Editar frase</string>
+<plurals name="simple_edit_selected_count">
+<item quantity="one">%d seleccionado</item>
+<item quantity="many">%d seleccionados</item>
+<item quantity="other">%d seleccionados</item>
+</plurals>
+<string name="simple_edit_already_open">La edición de texto sencilla ya está abierta</string>
+<string name="simple_edit_copy_failed">No se ha podido copiar el texto</string>
 </resources>

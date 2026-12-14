@@ -1519,6 +1519,7 @@ Je kunt de acties die door deze gebaren worden uitgevoerd wijzigen in de TalkBac
     <string name="out_of_role_description_with_name">Buiten %1$s %2$s</string>
     <string name="out_of_vertical_pager">Buiten verticale pagina</string>
     <string name="out_of_vertical_pager_with_name">Buiten verticale pagina %1$s</string>
+    <string name="out_of_horizontal_pager_with_name">Buiten horizontale pagina %1$s</string>
     <string name="list_index_template">%1$d van %2$d</string>
     <string name="template_collection_level">Niveau %1$d</string>
     <string name="row_heading_template">Kop van rij</string>
@@ -2726,4 +2727,38 @@ Je kunt de acties die door deze gebaren worden uitgevoerd wijzigen in de TalkBac
     <string name="night_mode_dark">Donker</string>
     <string name="settings_layout_tabbed">Met tabbladen</string>
     <string name="settings_layout_flat">Platte lijst</string>
+<string name="simple_edit_title">Eenvoudig tekst bewerken</string>
+<string name="simple_edit_view_word">Weergave: Woord</string>
+<string name="simple_edit_view_sentence">Weergave: Zin</string>
+<string name="simple_edit_select">Selecteren</string>
+<string name="simple_edit_done">Klaar</string>
+<string name="simple_edit_delete">Verwijderen</string>
+<string name="simple_edit_copy">Kopiëren</string>
+<string name="simple_edit_undo">Ongedaan maken</string>
+<string name="simple_edit_save">Opslaan</string>
+<string name="simple_edit_close">Sluiten</string>
+<string name="simple_edit_ok">OK</string>
+<string name="simple_edit_cancel">Annuleren</string>
+<string name="simple_edit_clear_box">Vak wissen</string>
+<string name="simple_edit_box_cleared">Vak gewist</string>
+<string name="simple_edit_discard_question">Wijzigingen weggooien?</string>
+<string name="simple_edit_discard">Weggooien</string>
+<string name="simple_edit_keep">Verder bewerken</string>
+<string name="simple_edit_changed_outside">De tekst is intussen gewijzigd. Overschrijven?</string>
+<string name="simple_edit_overwrite">Overschrijven</string>
+<string name="simple_edit_saved">Opgeslagen</string>
+<string name="simple_edit_copied">Gekopieerd</string>
+<string name="simple_edit_not_found">Veld niet gevonden. Tekst naar klembord gekopieerd.</string>
+<string name="simple_edit_write_failed">Dit veld kon niet worden gewijzigd. Tekst naar klembord gekopieerd.</string>
+<string name="simple_edit_no_text">Geen tekst om te bewerken</string>
+<string name="simple_edit_password">Niet beschikbaar in wachtwoordvelden</string>
+<string name="simple_edit_none_selected">Niets geselecteerd</string>
+<string name="simple_edit_edit_word">Woord bewerken</string>
+<string name="simple_edit_edit_sentence">Zin bewerken</string>
+<plurals name="simple_edit_selected_count">
+<item quantity="one">%d geselecteerd</item>
+<item quantity="other">%d geselecteerd</item>
+</plurals>
+<string name="simple_edit_already_open">Eenvoudig tekst bewerken is al geopend</string>
+<string name="simple_edit_copy_failed">De tekst kon niet worden gekopieerd</string>
 </resources>

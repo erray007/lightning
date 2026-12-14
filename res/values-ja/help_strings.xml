@@ -104,4 +104,26 @@
 <string name="help_row_bd_summary">点字ディスプレイの接続と、キーの働き。</string>
 <string name="help_row_tr_title">翻訳に協力する</string>
 <string name="help_row_tr_summary">スクリーンリーダーを自分の言語に翻訳する方法。</string>
+<string name="help_se_title">シンプルなテキスト編集</string>
+<string name="help_se_intro">カーソルのジェスチャーでテキストを選択したり、単語を1つ直したりするのは、誰にとっても簡単なわけではありません。「シンプルなテキスト編集」は、テキスト欄のテキストを表として開きます。単語か文を選び、新しいテキストを入力して保存します。カーソルや選択のジェスチャーは必要ありません。</string>
+<string name="help_se_open_h">開き方</string>
+<string name="help_se_open_p1">テキスト欄にフォーカスを置いてローカル メニューを開きます。「シンプルなテキスト編集」はメニューの一番上にあります。「シンプルなテキスト編集」を、基本ジェスチャーまたは「テキスト編集ジェスチャ」の中のジェスチャーに割り当てることもできます。パスワード欄や空の欄では開きません。</string>
+<string name="help_se_open_p2">「テキストフィールドをクリア」もローカル メニューの一番上にあります。欄全体を一度に空にします。</string>
+<string name="help_se_table_h">表</string>
+<string name="help_se_table_p1">各行は1つの文です。行は句点、疑問符、感嘆符、省略記号、または改行で終わります。読点では行は分かれません。行の最初のセルは文全体で、その後に単語が1つずつ続きます。句読点は単語と一緒に残るため、「こんにちは、」は1つのセルです。</string>
+<string name="help_se_table_p2">右にスワイプすると、文とその単語を順にたどり、次の行に進みます。行と列が読み上げられ、表のナビゲーションもここで使えます。</string>
+<string name="help_se_table_p3">「表示」ボタンで、「単語」(表全体)と「文」(文だけの一覧で、長いテキストではこちらが速い)を切り替えます。選んだ表示は記憶されます。</string>
+<string name="help_se_edit_h">単語や文を変更する</string>
+<string name="help_se_edit_p1">セルをダブルタップします。画面の上部に、そのテキストが入ったボックスとキーボードが開きます。テキストを変更して「OK」を選びます。「キャンセル」ではそのまま残ります。「ボックスをクリア」はボックスを空にするので、新しいテキストを最初から入力できます。</string>
+<string name="help_se_edit_p2">複数の単語を入力すると、別々のセルになります。ボックスが空のまま「OK」を選ぶと、その単語や文が削除されます。「OK」の後、フォーカスは編集した場所に戻ります。</string>
+<string name="help_se_select_h">削除とコピー</string>
+<string name="help_se_select_p1">各セルには「削除」と「コピー」のアクションもあります。</string>
+<string name="help_se_select_p2">複数の部分を扱うには、「選択」を選び、目的のセルをダブルタップします。それぞれ選択済みと読み上げられます。「削除」と「コピー」が表示され、選択している部分の数を伝えます。「完了」で選択を終えます。単語を削除すると、隣のスペースも削除されます。</string>
+<string name="help_se_select_p3">「元に戻す」で変更を1つずつ取り消します。</string>
+<string name="help_se_save_h">保存して閉じる</string>
+<string name="help_se_save_p1">テキストが変わると、下部に「保存」が表示されます。新しいテキストを欄に書き込み、ウィンドウを閉じ、最後に編集した場所の後ろにカーソルを置きます。</string>
+<string name="help_se_save_p2">ウィンドウを開いている間に欄のテキストが変わった場合は、上書きするかどうか尋ねられます。欄が見つからない、または変更できない場合は、新しいテキストがクリップボードにコピーされ、そのことが通知されるので、失われることはありません。</string>
+<string name="help_se_save_p3">「閉じる」または戻るジェスチャーでウィンドウを閉じます。保存していない変更がある場合は、破棄するかどうか尋ねられます。</string>
+<string name="help_row_se_title">シンプルなテキスト編集</string>
+<string name="help_row_se_summary">カーソルのジェスチャーを使わずに単語や文を直します。</string>
 </resources>

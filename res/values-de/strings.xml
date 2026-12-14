@@ -1510,6 +1510,7 @@
     <string name="out_of_role_description_with_name">Nicht in %1$s %2$s</string>
     <string name="out_of_vertical_pager">Außerhalb der vertikalen Seite</string>
     <string name="out_of_vertical_pager_with_name">Außerhalb der vertikalen Seite %1$s</string>
+    <string name="out_of_horizontal_pager_with_name">Außerhalb der horizontalen Seite %1$s</string>
     <string name="list_index_template">%1$d von %2$d</string>
     <string name="template_collection_level">Ebene %1$d</string>
     <string name="row_heading_template">Zeilenüberschrift</string>
@@ -2717,4 +2718,38 @@
     <string name="night_mode_dark">Dunkel</string>
     <string name="settings_layout_tabbed">Mit Reitern</string>
     <string name="settings_layout_flat">Flache Liste</string>
+<string name="simple_edit_title">Einfache Textbearbeitung</string>
+<string name="simple_edit_view_word">Ansicht: Wort</string>
+<string name="simple_edit_view_sentence">Ansicht: Satz</string>
+<string name="simple_edit_select">Auswählen</string>
+<string name="simple_edit_done">Fertig</string>
+<string name="simple_edit_delete">Löschen</string>
+<string name="simple_edit_copy">Kopieren</string>
+<string name="simple_edit_undo">Rückgängig</string>
+<string name="simple_edit_save">Speichern</string>
+<string name="simple_edit_close">Schließen</string>
+<string name="simple_edit_ok">OK</string>
+<string name="simple_edit_cancel">Abbrechen</string>
+<string name="simple_edit_clear_box">Feld leeren</string>
+<string name="simple_edit_box_cleared">Feld geleert</string>
+<string name="simple_edit_discard_question">Änderungen verwerfen?</string>
+<string name="simple_edit_discard">Verwerfen</string>
+<string name="simple_edit_keep">Weiter bearbeiten</string>
+<string name="simple_edit_changed_outside">Der Text wurde inzwischen geändert. Überschreiben?</string>
+<string name="simple_edit_overwrite">Überschreiben</string>
+<string name="simple_edit_saved">Gespeichert</string>
+<string name="simple_edit_copied">Kopiert</string>
+<string name="simple_edit_not_found">Feld nicht gefunden. Text in die Zwischenablage kopiert.</string>
+<string name="simple_edit_write_failed">Dieses Feld konnte nicht geändert werden. Text in die Zwischenablage kopiert.</string>
+<string name="simple_edit_no_text">Kein Text zum Bearbeiten</string>
+<string name="simple_edit_password">In Passwortfeldern nicht verfügbar</string>
+<string name="simple_edit_none_selected">Nichts ausgewählt</string>
+<string name="simple_edit_edit_word">Wort bearbeiten</string>
+<string name="simple_edit_edit_sentence">Satz bearbeiten</string>
+<plurals name="simple_edit_selected_count">
+<item quantity="one">%d ausgewählt</item>
+<item quantity="other">%d ausgewählt</item>
+</plurals>
+<string name="simple_edit_already_open">Die einfache Textbearbeitung ist bereits geöffnet</string>
+<string name="simple_edit_copy_failed">Der Text konnte nicht kopiert werden</string>
 </resources>

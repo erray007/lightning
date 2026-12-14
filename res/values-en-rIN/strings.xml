@@ -503,6 +503,7 @@
     <string name="out_of_role_description_with_name">Out of %1$s %2$s</string>
     <string name="out_of_vertical_pager">Out of vertical pager</string>
     <string name="out_of_vertical_pager_with_name">Out of vertical pager %1$s</string>
+    <string name="out_of_horizontal_pager_with_name">Out of horizontal pager %1$s</string>
     <string name="list_index_template">%1$d of %2$d</string>
     <string name="template_collection_level">Level %1$d</string>
     <string name="row_heading_template">Row heading</string>

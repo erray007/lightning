@@ -104,4 +104,26 @@
 <string name="help_row_bd_summary">점자 디스플레이를 연결하는 방법과 키가 하는 일입니다.</string>
 <string name="help_row_tr_title">번역 돕기</string>
 <string name="help_row_tr_summary">스크린 리더를 내 언어로 번역하는 방법입니다.</string>
+<string name="help_se_title">간단한 텍스트 편집</string>
+<string name="help_se_intro">커서 제스처로 텍스트를 선택하거나 단어 하나를 고치는 일이 누구에게나 쉽지는 않습니다. 간단한 텍스트 편집은 텍스트 필드의 텍스트를 표로 엽니다. 단어나 문장을 고르고, 새 텍스트를 입력하고, 저장하면 됩니다. 커서나 선택 제스처는 필요 없습니다.</string>
+<string name="help_se_open_h">열기</string>
+<string name="help_se_open_p1">텍스트 필드에 포커스를 두고 로컬 메뉴를 엽니다. 간단한 텍스트 편집은 메뉴 맨 위에 있습니다. 간단한 텍스트 편집을 기본 제스처나 텍스트 편집 제스처 중 하나의 제스처에 할당할 수도 있습니다. 비밀번호 필드나 빈 필드에서는 열리지 않습니다.</string>
+<string name="help_se_open_p2">텍스트 필드 지우기도 로컬 메뉴 맨 위에 있습니다. 필드 전체를 한 번에 비웁니다.</string>
+<string name="help_se_table_h">표</string>
+<string name="help_se_table_p1">각 행은 문장 하나입니다. 행은 마침표, 물음표, 느낌표, 줄임표 또는 줄바꿈에서 끝나며, 쉼표로는 행이 나뉘지 않습니다. 행의 첫 번째 셀은 문장 전체이고, 그다음에 단어가 하나씩 나옵니다. 문장 부호는 해당 단어와 함께 남으므로 \"안녕,\"은 하나의 셀입니다.</string>
+<string name="help_se_table_p2">오른쪽으로 스와이프하면 문장과 그 단어들을 차례로 지나 다음 행으로 넘어갑니다. 행과 열이 안내되며, 표 탐색도 여기서 작동합니다.</string>
+<string name="help_se_table_p3">보기 버튼은 단어(표 전체)와 문장(문장만 있는 목록, 긴 텍스트에서 더 빠름) 사이를 전환합니다. 선택한 보기는 기억됩니다.</string>
+<string name="help_se_edit_h">단어나 문장 바꾸기</string>
+<string name="help_se_edit_p1">셀을 두 번 탭합니다. 화면 위쪽에 셀의 텍스트가 든 상자와 키보드가 열립니다. 텍스트를 바꾸고 확인을 선택하세요. 취소를 선택하면 그대로 둡니다. 상자 지우기는 상자를 비우므로 새 텍스트를 처음부터 입력할 수 있습니다.</string>
+<string name="help_se_edit_p2">여러 단어를 입력하면 각각 별도의 셀이 됩니다. 상자가 빈 상태에서 확인을 선택하면 그 단어나 문장이 삭제됩니다. 확인 후에는 포커스가 편집한 곳으로 돌아옵니다.</string>
+<string name="help_se_select_h">삭제와 복사</string>
+<string name="help_se_select_p1">각 셀에는 삭제와 복사 동작도 있습니다.</string>
+<string name="help_se_select_p2">여러 부분을 다루려면 선택을 고른 다음 원하는 셀을 두 번 탭합니다. 각 셀은 선택됨으로 안내됩니다. 삭제와 복사가 나타나고 몇 개가 선택되었는지 알려 줍니다. 완료를 누르면 선택이 끝납니다. 단어를 삭제하면 그 옆의 공백도 함께 지워집니다.</string>
+<string name="help_se_select_p3">실행 취소는 변경 내용을 하나씩 되돌립니다.</string>
+<string name="help_se_save_h">저장과 닫기</string>
+<string name="help_se_save_p1">텍스트가 바뀌면 아래쪽에 저장이 나타납니다. 저장은 새 텍스트를 필드에 쓰고, 창을 닫고, 마지막으로 편집한 곳 뒤에 커서를 둡니다.</string>
+<string name="help_se_save_p2">창이 열려 있는 동안 필드의 텍스트가 바뀌었다면 덮어쓸지 묻습니다. 필드를 찾을 수 없거나 바꿀 수 없으면 새 텍스트가 클립보드에 복사되고 그 사실을 알려 주므로, 텍스트가 사라지지 않습니다.</string>
+<string name="help_se_save_p3">닫기나 뒤로 제스처로 창을 닫습니다. 저장하지 않은 변경 내용이 있으면 버릴지 묻습니다.</string>
+<string name="help_row_se_title">간단한 텍스트 편집</string>
+<string name="help_row_se_summary">커서 제스처 없이 단어나 문장을 고칩니다.</string>
 </resources>

@@ -104,4 +104,26 @@
 <string name="help_row_bd_summary">如何連線點字顯示器，以及它的按鍵有什麼作用。</string>
 <string name="help_row_tr_title">協助翻譯</string>
 <string name="help_row_tr_summary">如何把螢幕閱讀器翻譯成你的語言。</string>
+<string name="help_se_title">簡易文字編輯</string>
+<string name="help_se_intro">用游標手勢選取文字或修改一個字詞，不是每個人都覺得容易。「簡易文字編輯」會把文字欄位中的文字以表格形式開啟：你選擇一個字詞或一個句子，輸入新文字，然後儲存。不需要游標手勢或選取手勢。</string>
+<string name="help_se_open_h">開啟方式</string>
+<string name="help_se_open_p1">將焦點放在文字欄位上，然後開啟局部功能表：「簡易文字編輯」位於功能表最上方。你也可以在基本手勢或「文字編輯手勢」中，把「簡易文字編輯」指派給某個手勢。它不會在密碼欄位或空白欄位中開啟。</string>
+<string name="help_se_open_p2">「清空文字欄位」也位於局部功能表最上方：它會一次清空整個欄位。</string>
+<string name="help_se_table_h">表格</string>
+<string name="help_se_table_p1">每一列是一個句子。列在句號、問號、驚嘆號、刪節號或換行處結束；逗號不會分列。一列的第一個儲存格是整個句子，之後是該句的各個字詞，一次一個。標點符號會跟所屬的字詞放在一起，所以「你好，」是一個儲存格。</string>
+<string name="help_se_table_p2">向右滑動可依序瀏覽句子及其中的字詞，然後前往下一列。系統會讀出列和欄，表格導覽在這裡也能使用。</string>
+<string name="help_se_table_p3">「檢視」按鈕可在「字詞」（整個表格）和「句子」（只有句子的清單，長文字中較快）之間切換。你的選擇會被記住。</string>
+<string name="help_se_edit_h">修改一個字詞或句子</string>
+<string name="help_se_edit_p1">輕觸兩下儲存格。畫面頂端會開啟一個輸入框，裡面是該儲存格的文字，同時出現鍵盤。修改文字後選擇「確定」；「取消」則保持原樣。「清除輸入框」會清空輸入框，讓你從頭輸入新文字。</string>
+<string name="help_se_edit_p2">如果輸入多個字詞，它們會成為個別的儲存格。在輸入框空白時選擇「確定」，會刪除該字詞或句子。選擇「確定」後，焦點會回到你編輯的位置。</string>
+<string name="help_se_select_h">刪除和複製</string>
+<string name="help_se_select_p1">每個儲存格也有「刪除」和「複製」動作。</string>
+<string name="help_se_select_p2">要處理多個片段，請點選「選取」，然後輕觸兩下需要的儲存格；每個儲存格都會讀出為已選取。這時會出現「刪除」和「複製」，並說明選取了幾個片段。「完成」會結束選取。刪除一個字詞時，也會刪除它旁邊的空格。</string>
+<string name="help_se_select_p3">「復原」會逐一還原你的變更。</string>
+<string name="help_se_save_h">儲存和關閉</string>
+<string name="help_se_save_p1">文字一有變更，底部就會出現「儲存」。它會把新文字寫入欄位，關閉視窗，並把游標放在你最後編輯位置的後面。</string>
+<string name="help_se_save_p2">如果在視窗開啟期間欄位中的文字有變更，系統會詢問你是否覆寫。如果找不到欄位或無法修改，新文字會複製到剪貼簿並通知你，因此文字絕不會遺失。</string>
+<string name="help_se_save_p3">「關閉」或返回手勢會關閉視窗。如果有未儲存的變更，系統會詢問你是否捨棄。</string>
+<string name="help_row_se_title">簡易文字編輯</string>
+<string name="help_row_se_summary">不需游標手勢即可修改一個字詞或句子。</string>
 </resources>

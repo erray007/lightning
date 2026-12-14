@@ -104,4 +104,26 @@
 <string name="help_row_bd_summary">Braille ekran bağlama ve tuşlarının ne yaptığı.</string>
 <string name="help_row_tr_title">Çevirilere yardım</string>
 <string name="help_row_tr_summary">Ekran okuyucuyu kendi dilinize nasıl çevirebilirsiniz.</string>
+<string name="help_se_title">Basit metin düzenleme</string>
+<string name="help_se_intro">İmleç hareketleriyle metin seçmek ya da tek bir kelimeyi düzeltmek herkes için kolay değildir. Basit metin düzenleme bir yazma alanının metnini tablo olarak açar: bir kelime ya da cümle seçer, yeni metni yazar ve kaydedersiniz. İmleç ya da seçim hareketi gerekmez.</string>
+<string name="help_se_open_h">Açmak</string>
+<string name="help_se_open_p1">Odağı bir yazma alanına getirip yerel menüyü açın: Basit metin düzenleme menünün en üstündedir. Basit metin düzenlemeyi temel hareketlerde ya da metin düzenleme hareketlerinde bir harekete de atayabilirsiniz. Şifre alanlarında ve boş bir alanda açılmaz.</string>
+<string name="help_se_open_p2">Metin alanını temizle de yerel menünün en üstündedir: tüm alanı bir kerede boşaltır.</string>
+<string name="help_se_table_h">Tablo</string>
+<string name="help_se_table_p1">Her satır bir cümledir. Satır nokta, soru işareti, ünlem ya da üç noktada veya satır sonunda biter; virgüller satırı bölmez. Satırın ilk hücresi cümlenin tamamıdır, ardından kelimeleri tek tek gelir. Noktalama işareti kelimesiyle birlikte kalır, yani \"merhaba,\" tek hücredir.</string>
+<string name="help_se_table_p2">Sağa kaydırarak cümleyi ve kelimelerini, sonra bir sonraki satırı dolaşın. Satır ve sütun söylenir, tablo gezinmesi burada da çalışır.</string>
+<string name="help_se_table_p3">Görünüm düğmesi Kelime (tablonun tamamı) ile Cümle (yalnızca cümlelerin listesi, uzun metinde daha hızlı) arasında geçiş yapar. Seçiminiz hatırlanır.</string>
+<string name="help_se_edit_h">Bir kelimeyi ya da cümleyi değiştirmek</string>
+<string name="help_se_edit_p1">Bir hücreye iki kez dokunun. Ekranın üstünde, hücrenin metni ve klavyeyle bir kutu açılır. Metni değiştirip Tamam\'ı seçin; İptal metni olduğu gibi bırakır. Kutuyu temizle kutuyu boşaltır, böylece yeni metni baştan yazabilirsiniz.</string>
+<string name="help_se_edit_p2">Birkaç kelime yazarsanız ayrı hücreler olurlar. Kutu boşken Tamam kelimeyi ya da cümleyi siler. Tamam\'dan sonra odak düzenlediğiniz yere döner.</string>
+<string name="help_se_select_h">Silmek ve kopyalamak</string>
+<string name="help_se_select_p1">Her hücrenin Sil ve Kopyala eylemleri de vardır.</string>
+<string name="help_se_select_p2">Birden çok parça üzerinde çalışmak için Seç\'i seçin, sonra istediğiniz hücrelere iki kez dokunun; her biri seçili olarak söylenir. Sil ve Kopyala düğmeleri görünür ve kaç parçanın seçili olduğunu söyler. Bitti seçimi bitirir. Bir kelimeyi silmek yanındaki boşluğu da kaldırır.</string>
+<string name="help_se_select_p3">Geri al değişikliklerinizi birer birer geri alır.</string>
+<string name="help_se_save_h">Kaydetmek ve kapatmak</string>
+<string name="help_se_save_p1">Metin değişince Kaydet altta görünür. Yeni metni alana yazar, pencereyi kapatır ve imleci en son düzenlediğiniz yerin sonuna koyar.</string>
+<string name="help_se_save_p2">Pencere açıkken alandaki metin değiştiyse üzerine yazılıp yazılmayacağı sorulur. Alan bulunamaz ya da değiştirilemezse yeni metin panoya kopyalanır ve size söylenir; böylece hiç kaybolmaz.</string>
+<string name="help_se_save_p3">Kapat ya da geri hareketi pencereyi kapatır. Kaydedilmemiş değişiklik varsa atılıp atılmayacağı sorulur.</string>
+<string name="help_row_se_title">Basit metin düzenleme</string>
+<string name="help_row_se_summary">İmleç hareketleri olmadan bir kelimeyi ya da cümleyi düzeltmek.</string>
 </resources>

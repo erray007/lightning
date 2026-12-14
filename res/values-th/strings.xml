@@ -1455,6 +1455,7 @@
     <string name="out_of_role_description_with_name">ไม่อยู่ใน %1$s %2$s</string>
     <string name="out_of_vertical_pager">ไม่อยู่ในเพจเจอร์ที่มีการวางแนวแบบแนวตั้ง</string>
     <string name="out_of_vertical_pager_with_name">ไม่อยู่ในเพจเจอร์ %1$s ที่มีการวางแนวแบบแนวตั้ง</string>
+    <string name="out_of_horizontal_pager_with_name">ไม่อยู่ในเพจเจอร์ %1$s ที่มีการวางแนวแบบแนวนอน</string>
     <string name="list_index_template">%1$d จาก %2$d</string>
     <string name="template_collection_level">ระดับ %1$d</string>
     <string name="row_heading_template">ส่วนหัวของแถว</string>
@@ -2723,4 +2724,37 @@
     <string name="night_mode_dark">มืด</string>
     <string name="settings_layout_tabbed">แบบแท็บ</string>
     <string name="settings_layout_flat">รายการเดียว</string>
+<string name="simple_edit_title">แก้ไขข้อความแบบง่าย</string>
+<string name="simple_edit_view_word">มุมมอง: คำ</string>
+<string name="simple_edit_view_sentence">มุมมอง: ประโยค</string>
+<string name="simple_edit_select">เลือก</string>
+<string name="simple_edit_done">เสร็จสิ้น</string>
+<string name="simple_edit_delete">ลบ</string>
+<string name="simple_edit_copy">คัดลอก</string>
+<string name="simple_edit_undo">เลิกทำ</string>
+<string name="simple_edit_save">บันทึก</string>
+<string name="simple_edit_close">ปิด</string>
+<string name="simple_edit_ok">ตกลง</string>
+<string name="simple_edit_cancel">ยกเลิก</string>
+<string name="simple_edit_clear_box">ล้างช่อง</string>
+<string name="simple_edit_box_cleared">ล้างช่องแล้ว</string>
+<string name="simple_edit_discard_question">ทิ้งการเปลี่ยนแปลงหรือไม่</string>
+<string name="simple_edit_discard">ทิ้ง</string>
+<string name="simple_edit_keep">แก้ไขต่อ</string>
+<string name="simple_edit_changed_outside">ข้อความเปลี่ยนไประหว่างนี้ เขียนทับหรือไม่</string>
+<string name="simple_edit_overwrite">เขียนทับ</string>
+<string name="simple_edit_saved">บันทึกแล้ว</string>
+<string name="simple_edit_copied">คัดลอกแล้ว</string>
+<string name="simple_edit_not_found">ไม่พบช่องข้อความ คัดลอกข้อความไปยังคลิปบอร์ดแล้ว</string>
+<string name="simple_edit_write_failed">ไม่สามารถเปลี่ยนช่องนี้ได้ คัดลอกข้อความไปยังคลิปบอร์ดแล้ว</string>
+<string name="simple_edit_no_text">ไม่มีข้อความให้แก้ไข</string>
+<string name="simple_edit_password">ใช้ไม่ได้ในช่องรหัสผ่าน</string>
+<string name="simple_edit_none_selected">ยังไม่ได้เลือกอะไร</string>
+<string name="simple_edit_edit_word">แก้ไขคำ</string>
+<string name="simple_edit_edit_sentence">แก้ไขประโยค</string>
+<plurals name="simple_edit_selected_count">
+<item quantity="other">เลือกแล้ว %d รายการ</item>
+</plurals>
+<string name="simple_edit_already_open">แก้ไขข้อความแบบง่ายเปิดอยู่แล้ว</string>
+<string name="simple_edit_copy_failed">ไม่สามารถคัดลอกข้อความได้</string>
 </resources>

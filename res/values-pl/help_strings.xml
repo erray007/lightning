@@ -104,4 +104,26 @@
 <string name="help_row_bd_summary">Łączenie monitora brajlowskiego i działanie jego klawiszy.</string>
 <string name="help_row_tr_title">Pomoc w tłumaczeniu</string>
 <string name="help_row_tr_summary">Jak przetłumaczyć czytnik ekranu na Twój język.</string>
+<string name="help_se_title">Prosta edycja tekstu</string>
+<string name="help_se_intro">Zaznaczanie tekstu albo poprawianie jednego słowa gestami kursora nie jest łatwe dla każdego. Prosta edycja tekstu otwiera tekst pola tekstowego jako tabelę: wybierasz słowo lub zdanie, wpisujesz nowy tekst i zapisujesz. Gesty kursora ani zaznaczania nie są potrzebne.</string>
+<string name="help_se_open_h">Otwieranie</string>
+<string name="help_se_open_p1">Ustaw fokus na polu tekstowym i otwórz menu lokalne: Prosta edycja tekstu jest na samej górze menu. Możesz też przypisać funkcję Prosta edycja tekstu do gestu, wśród gestów podstawowych lub w grupie Gesty edycji tekstu. Nie otwiera się w polach hasła ani w pustym polu.</string>
+<string name="help_se_open_p2">Wyczyść pole tekstowe też jest na samej górze menu lokalnego: opróżnia całe pole naraz.</string>
+<string name="help_se_table_h">Tabela</string>
+<string name="help_se_table_p1">Każdy wiersz to jedno zdanie. Wiersz kończy się na kropce, znaku zapytania, wykrzykniku lub wielokropku albo na końcu linii; przecinki nie dzielą wierszy. Pierwsza komórka wiersza to całe zdanie, a potem kolejno, jedno po drugim, jego słowa. Interpunkcja zostaje przy swoim słowie, więc \"cześć,\" to jedna komórka.</string>
+<string name="help_se_table_p2">Przesuń palcem w prawo, aby przejść przez zdanie i jego słowa, a potem do następnego wiersza. Wiersz i kolumna są ogłaszane, a nawigacja po tabeli też tu działa.</string>
+<string name="help_se_table_p3">Przycisk Widok przełącza między widokiem Słowo, czyli całą tabelą, a widokiem Zdanie, czyli listą samych zdań, co jest szybsze w długim tekście. Twój wybór jest zapamiętywany.</string>
+<string name="help_se_edit_h">Zmiana słowa lub zdania</string>
+<string name="help_se_edit_p1">Stuknij dwukrotnie komórkę. U góry ekranu otwiera się pole z jej tekstem i klawiatura. Zmień tekst i wybierz OK; Anuluj zostawia go bez zmian. Wyczyść pole opróżnia pole, żeby można było wpisać nowy tekst od początku.</string>
+<string name="help_se_edit_p2">Jeśli wpiszesz kilka słów, staną się osobnymi komórkami. OK przy pustym polu usuwa słowo lub zdanie. Po OK fokus wraca w edytowane miejsce.</string>
+<string name="help_se_select_h">Usuwanie i kopiowanie</string>
+<string name="help_se_select_p1">Każda komórka ma też czynności Usuń i Kopiuj.</string>
+<string name="help_se_select_p2">Aby pracować na kilku fragmentach, wybierz Zaznacz, a potem stuknij dwukrotnie wybrane komórki; każda jest ogłaszana jako zaznaczona. Pojawiają się Usuń i Kopiuj, które mówią, ile fragmentów jest zaznaczonych. Gotowe kończy zaznaczanie. Usunięcie słowa usuwa też spację obok niego.</string>
+<string name="help_se_select_p3">Cofnij wycofuje Twoje zmiany po jednej.</string>
+<string name="help_se_save_h">Zapisywanie i zamykanie</string>
+<string name="help_se_save_p1">Zapisz pojawia się na dole, gdy tylko tekst się zmieni. Wpisuje nowy tekst do pola, zamyka okno i ustawia kursor za ostatnim edytowanym miejscem.</string>
+<string name="help_se_save_p2">Jeśli tekst w polu zmienił się, gdy okno było otwarte, pojawi się pytanie, czy go nadpisać. Jeśli pola nie da się znaleźć albo zmienić, nowy tekst jest kopiowany do schowka i dostajesz o tym informację, więc nigdy nie przepada.</string>
+<string name="help_se_save_p3">Zamknij albo gest wstecz zamyka okno. Jeśli są niezapisane zmiany, pojawi się pytanie, czy je odrzucić.</string>
+<string name="help_row_se_title">Prosta edycja tekstu</string>
+<string name="help_row_se_summary">Poprawianie słowa lub zdania bez gestów kursora.</string>
 </resources>

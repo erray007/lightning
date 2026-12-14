@@ -104,4 +104,26 @@
 <string name="help_row_bd_summary">Collegare un display braille e che cosa fanno i suoi tasti.</string>
 <string name="help_row_tr_title">Aiutare con le traduzioni</string>
 <string name="help_row_tr_summary">Come tradurre il lettore di schermo nella tua lingua.</string>
+<string name="help_se_title">Modifica semplice del testo</string>
+<string name="help_se_intro">Selezionare il testo o correggere una sola parola con i gesti del cursore non è facile per tutti. Modifica semplice del testo apre il testo di un campo di testo come una tabella: scegli una parola o una frase, scrivi il nuovo testo e salvi. Non servono gesti di cursore o di selezione.</string>
+<string name="help_se_open_h">Come aprirla</string>
+<string name="help_se_open_p1">Porta il focus su un campo di testo e apri il menu locale: Modifica semplice del testo è in cima al menu. Puoi anche assegnare Modifica semplice del testo a un gesto, tra i gesti di base o i gesti di modifica del testo. Non si apre nei campi password né in un campo vuoto.</string>
+<string name="help_se_open_p2">Anche Cancella campo di testo è in cima al menu locale: svuota l\'intero campo in una volta.</string>
+<string name="help_se_table_h">La tabella</string>
+<string name="help_se_table_p1">Ogni riga è una frase. Una riga finisce con un punto, un punto interrogativo, un punto esclamativo o dei puntini di sospensione, oppure con un a capo; le virgole non dividono le righe. La prima cella di una riga è la frase intera, poi vengono le sue parole una per una. La punteggiatura resta con la sua parola, quindi \"ciao,\" è una sola cella.</string>
+<string name="help_se_table_p2">Scorri verso destra per passare dalla frase alle sue parole e poi alla riga successiva. Vengono annunciate la riga e la colonna, e anche qui funziona la navigazione nelle tabelle.</string>
+<string name="help_se_table_p3">Il pulsante Vista alterna Parola, la tabella intera, e Frase, un elenco delle sole frasi, più rapido in un testo lungo. La tua scelta viene ricordata.</string>
+<string name="help_se_edit_h">Cambiare una parola o una frase</string>
+<string name="help_se_edit_p1">Tocca due volte una cella. In cima allo schermo si apre una casella con il suo testo e la tastiera. Cambia il testo e scegli OK; Annulla lo lascia com\'era. Cancella casella svuota la casella, così puoi scrivere il nuovo testo da capo.</string>
+<string name="help_se_edit_p2">Se scrivi più parole, diventano celle separate. OK con la casella vuota elimina la parola o la frase. Dopo OK, il focus torna nel punto che hai modificato.</string>
+<string name="help_se_select_h">Eliminare e copiare</string>
+<string name="help_se_select_p1">Ogni cella ha anche le azioni Elimina e Copia.</string>
+<string name="help_se_select_p2">Per lavorare su più parti, scegli Seleziona, poi tocca due volte le celle che vuoi; ognuna viene annunciata come selezionata. Compaiono Elimina e Copia, che dicono quante parti sono selezionate. Fine termina la selezione. Eliminare una parola rimuove anche lo spazio accanto.</string>
+<string name="help_se_select_p3">Annulla modifica annulla le tue modifiche una alla volta.</string>
+<string name="help_se_save_h">Salvare e chiudere</string>
+<string name="help_se_save_p1">Salva compare in basso non appena il testo è cambiato. Scrive il nuovo testo nel campo, chiude la finestra e mette il cursore dopo l\'ultimo punto che hai modificato.</string>
+<string name="help_se_save_p2">Se il testo nel campo è cambiato mentre la finestra era aperta, ti viene chiesto se sovrascriverlo. Se il campo non si trova o non può essere modificato, il nuovo testo viene copiato negli appunti e ti viene detto, così non va mai perso.</string>
+<string name="help_se_save_p3">Chiudi o il gesto Indietro chiude la finestra. Se ci sono modifiche non salvate, ti viene chiesto se scartarle.</string>
+<string name="help_row_se_title">Modifica semplice del testo</string>
+<string name="help_row_se_summary">Correggere una parola o una frase senza gesti del cursore.</string>
 </resources>

@@ -1400,6 +1400,7 @@
     <string name="out_of_role_description_with_name">%1$s %2$sの外です</string>
     <string name="out_of_vertical_pager">縦方向ページャの外です</string>
     <string name="out_of_vertical_pager_with_name">縦方向ページャ%1$sの外です</string>
+    <string name="out_of_horizontal_pager_with_name">横方向ページャ%1$sの外です</string>
     <string name="list_index_template">%2$d件中の%1$d件目です</string>
     <string name="template_collection_level">レベル%1$d</string>
     <string name="row_heading_template">行見出し</string>
@@ -1951,7 +1952,7 @@
     <string name="restore_confirm_title">バックアップを復元しますか?</string>
     <string name="restore_failed">復元に失敗しました</string>
     <string name="restore_success">バックアップが復元されました。スクリーン リーダーをオフにしてからオンにします。</string>
-    <string name="shortcut_clear_edit_text">クリアテキストフィールド</string>
+    <string name="shortcut_clear_edit_text">テキストフィールドをクリア</string>
     <string name="shortcut_describe_focused">注目項目をGeminiで記述する</string>
     <string name="shortcut_describe_screen">Geminiで画面を記述する</string>
     <string name="shortcut_suspend_resume">スクリーン リーダーを一時停止または再開する</string>
@@ -2723,4 +2724,37 @@
     <string name="night_mode_dark">ダーク</string>
     <string name="settings_layout_tabbed">タブ</string>
     <string name="settings_layout_flat">一覧</string>
+<string name="simple_edit_title">シンプルなテキスト編集</string>
+<string name="simple_edit_view_word">表示: 単語</string>
+<string name="simple_edit_view_sentence">表示: 文</string>
+<string name="simple_edit_select">選択</string>
+<string name="simple_edit_done">完了</string>
+<string name="simple_edit_delete">削除</string>
+<string name="simple_edit_copy">コピー</string>
+<string name="simple_edit_undo">元に戻す</string>
+<string name="simple_edit_save">保存</string>
+<string name="simple_edit_close">閉じる</string>
+<string name="simple_edit_ok">OK</string>
+<string name="simple_edit_cancel">キャンセル</string>
+<string name="simple_edit_clear_box">ボックスをクリア</string>
+<string name="simple_edit_box_cleared">ボックスをクリアしました</string>
+<string name="simple_edit_discard_question">変更を破棄しますか?</string>
+<string name="simple_edit_discard">破棄</string>
+<string name="simple_edit_keep">編集を続ける</string>
+<string name="simple_edit_changed_outside">その間にテキストが変更されました。上書きしますか?</string>
+<string name="simple_edit_overwrite">上書き</string>
+<string name="simple_edit_saved">保存しました</string>
+<string name="simple_edit_copied">コピーしました</string>
+<string name="simple_edit_not_found">入力欄が見つかりません。テキストをクリップボードにコピーしました。</string>
+<string name="simple_edit_write_failed">この入力欄を変更できませんでした。テキストをクリップボードにコピーしました。</string>
+<string name="simple_edit_no_text">編集するテキストがありません</string>
+<string name="simple_edit_password">パスワード欄では使用できません</string>
+<string name="simple_edit_none_selected">何も選択されていません</string>
+<string name="simple_edit_edit_word">単語を編集</string>
+<string name="simple_edit_edit_sentence">文を編集</string>
+<plurals name="simple_edit_selected_count">
+<item quantity="other">%d 個選択済み</item>
+</plurals>
+<string name="simple_edit_already_open">シンプルなテキスト編集はすでに開いています</string>
+<string name="simple_edit_copy_failed">テキストをコピーできませんでした</string>
 </resources>

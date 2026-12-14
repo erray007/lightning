@@ -104,4 +104,27 @@
 <string name="help_row_bd_summary">Connecting a braille display and what its keys do.</string>
 <string name="help_row_tr_title">Helping with translations</string>
 <string name="help_row_tr_summary">How to translate the screen reader into your language.</string>
+<!-- Help: simple text editing page (help/SimpleEditHelp). One string per paragraph. -->
+<string name="help_se_title">Simple text editing</string>
+<string name="help_se_intro">Selecting text or fixing one word with cursor gestures is not easy for everyone. Simple text editing opens the text of an edit field as a table: you choose a word or a sentence, type the new text and save. No cursor or selection gestures are needed.</string>
+<string name="help_se_open_h">Opening it</string>
+<string name="help_se_open_p1">Put focus on an edit field and open the local menu: Simple text editing is at the top of the menu. You can also assign Simple text editing to a gesture, among the basic gestures or the text editing gestures. It does not open in password fields or in an empty field.</string>
+<string name="help_se_open_p2">Clear text field is also at the top of the local menu: it empties the whole field at once.</string>
+<string name="help_se_table_h">The table</string>
+<string name="help_se_table_p1">Each row is a sentence. A row ends at a full stop, a question mark, an exclamation mark or an ellipsis, or at a line break; commas do not split rows. The first cell of a row is the whole sentence, then its words come one by one. Punctuation stays with its word, so \"hello,\" is one cell.</string>
+<string name="help_se_table_p2">Swipe right to go through the sentence and its words, then on to the next row. The row and the column are announced, and table navigation works here too.</string>
+<string name="help_se_table_p3">The View button switches between Word, the whole table, and Sentence, a list of the sentences only, which is faster in a long text. Your choice is remembered.</string>
+<string name="help_se_edit_h">Changing a word or a sentence</string>
+<string name="help_se_edit_p1">Double-tap a cell. A box opens at the top of the screen with its text and the keyboard. Change the text and choose OK; Cancel leaves it as it was. Clear box empties the box, so you can type the new text from the start.</string>
+<string name="help_se_edit_p2">If you type several words, they become separate cells. OK with an empty box deletes the word or the sentence. After OK, focus comes back to the place you edited.</string>
+<string name="help_se_select_h">Deleting and copying</string>
+<string name="help_se_select_p1">Each cell also has the actions Delete and Copy.</string>
+<string name="help_se_select_p2">To work on several pieces, choose Select, then double-tap the cells you want; each one is announced as selected. Delete and Copy appear and say how many pieces are selected. Done ends the selection. Deleting a word also removes the space next to it.</string>
+<string name="help_se_select_p3">Undo takes back your changes one at a time.</string>
+<string name="help_se_save_h">Saving and closing</string>
+<string name="help_se_save_p1">Save appears at the bottom once the text has changed. It writes the new text into the field, closes the window and puts the cursor after the last place you edited.</string>
+<string name="help_se_save_p2">If the text in the field changed while the window was open, you are asked whether to overwrite it. If the field cannot be found or cannot be changed, the new text is copied to the clipboard and you are told, so it is never lost.</string>
+<string name="help_se_save_p3">Close or the back gesture closes the window. If there are unsaved changes, you are asked whether to discard them.</string>
+<string name="help_row_se_title">Simple text editing</string>
+<string name="help_row_se_summary">Fixing a word or a sentence without cursor gestures.</string>
 </resources>

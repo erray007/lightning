@@ -303,6 +303,7 @@
         <item>@string/shortcut_clipboard_history</item>
         <item>@string/shortcut_clear_clipboard_history</item>
         <item>@string/ayrintili_metin_baslik</item>
+<item>@string/simple_edit_title</item>
         <item>@string/shortcut_makro_kayit</item>
         <item>@string/shortcut_son_soyleneni_kopyala</item>
         <item>@string/shortcut_son_soyleneni_ekle</item>
@@ -402,6 +403,7 @@
         <item>@string/shortcut_value_clipboard_history</item>
         <item>@string/shortcut_value_clear_clipboard_history</item>
         <item>@string/shortcut_value_ayrintili_metin</item>
+<item>@string/shortcut_value_simple_edit</item>
         <item>@string/shortcut_value_makro_kayit</item>
         <item>@string/shortcut_value_son_soyleneni_kopyala</item>
         <item>@string/shortcut_value_son_soyleneni_ekle</item>
@@ -771,6 +773,7 @@
         <item>@string/shortcut_metin_satir_sonu</item>
         <item>@string/shortcut_dictation</item>
         <item>@string/shortcut_clear_edit_text</item>
+<item>@string/simple_edit_title</item>
         <item>@string/shortcut_duzenleme_modundan_cik</item>
         <!-- Selection mode on/off: the old fixed action of two-finger double tap and hold,
              a text-field action, so it belongs in this list (2026-10-26). -->
@@ -812,6 +815,7 @@
         <item>@string/shortcut_value_metin_satir_sonu</item>
         <item>@string/shortcut_value_metin_dikte</item>
         <item>@string/shortcut_value_clear_edit_text</item>
+<item>@string/shortcut_value_simple_edit</item>
         <item>@string/shortcut_value_duzenleme_modundan_cik</item>
         <item>@string/shortcut_value_selection_mode</item>
         <item>@string/shortcut_value_translate</item>

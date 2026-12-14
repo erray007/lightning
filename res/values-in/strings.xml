@@ -1455,6 +1455,7 @@ Anda dapat mengubah tindakan yang dilakukan oleh gerakan ini di Pengaturan TalkB
     <string name="out_of_role_description_with_name">Di luar %1$s %2$s</string>
     <string name="out_of_vertical_pager">Keluar dari pager vertikal</string>
     <string name="out_of_vertical_pager_with_name">Keluar dari pager vertikal %1$s</string>
+    <string name="out_of_horizontal_pager_with_name">Keluar dari pager horizontal %1$s</string>
     <string name="list_index_template">%1$d dari %2$d</string>
     <string name="template_collection_level">Level %1$d</string>
     <string name="row_heading_template">Judul baris</string>
@@ -2723,4 +2724,37 @@ Anda dapat mengubah tindakan yang dilakukan oleh gerakan ini di Pengaturan TalkB
     <string name="night_mode_dark">Gelap</string>
     <string name="settings_layout_tabbed">Bertab</string>
     <string name="settings_layout_flat">Daftar datar</string>
+<string name="simple_edit_title">Pengeditan teks sederhana</string>
+<string name="simple_edit_view_word">Tampilan: Kata</string>
+<string name="simple_edit_view_sentence">Tampilan: Kalimat</string>
+<string name="simple_edit_select">Pilih</string>
+<string name="simple_edit_done">Selesai</string>
+<string name="simple_edit_delete">Hapus</string>
+<string name="simple_edit_copy">Salin</string>
+<string name="simple_edit_undo">Urungkan</string>
+<string name="simple_edit_save">Simpan</string>
+<string name="simple_edit_close">Tutup</string>
+<string name="simple_edit_ok">OK</string>
+<string name="simple_edit_cancel">Batal</string>
+<string name="simple_edit_clear_box">Kosongkan kotak</string>
+<string name="simple_edit_box_cleared">Kotak dikosongkan</string>
+<string name="simple_edit_discard_question">Buang perubahan?</string>
+<string name="simple_edit_discard">Buang</string>
+<string name="simple_edit_keep">Lanjutkan mengedit</string>
+<string name="simple_edit_changed_outside">Teks telah berubah sementara itu. Timpa?</string>
+<string name="simple_edit_overwrite">Timpa</string>
+<string name="simple_edit_saved">Tersimpan</string>
+<string name="simple_edit_copied">Disalin</string>
+<string name="simple_edit_not_found">Kolom tidak ditemukan. Teks disalin ke papan klip.</string>
+<string name="simple_edit_write_failed">Kolom ini tidak dapat diubah. Teks disalin ke papan klip.</string>
+<string name="simple_edit_no_text">Tidak ada teks untuk diedit</string>
+<string name="simple_edit_password">Tidak tersedia di kolom kata sandi</string>
+<string name="simple_edit_none_selected">Tidak ada yang dipilih</string>
+<string name="simple_edit_edit_word">Edit kata</string>
+<string name="simple_edit_edit_sentence">Edit kalimat</string>
+<plurals name="simple_edit_selected_count">
+<item quantity="other">%d dipilih</item>
+</plurals>
+<string name="simple_edit_already_open">Pengeditan teks sederhana sudah terbuka</string>
+<string name="simple_edit_copy_failed">Teks tidak dapat disalin</string>
 </resources>

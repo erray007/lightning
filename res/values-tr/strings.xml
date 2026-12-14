@@ -1640,6 +1640,7 @@
     <string name="out_of_role_description_with_name">%1$s %2$s dışında</string>
     <string name="out_of_vertical_pager">Dikey sayfa ayırıcı dışında</string>
     <string name="out_of_vertical_pager_with_name">Dikey sayfa ayırıcı (%1$s) dışında</string>
+    <string name="out_of_horizontal_pager_with_name">Yatay sayfa ayırıcı (%1$s) dışında</string>
     <string name="list_index_template">%1$d/%2$d</string>
     <string name="template_collection_level">%1$d. seviye</string>
     <string name="row_heading_template">Satır başlığı</string>
@@ -2728,4 +2729,38 @@
     <string name="night_mode_dark">Koyu</string>
     <string name="settings_layout_tabbed">Sekmeli</string>
     <string name="settings_layout_flat">Düz liste</string>
+<string name="simple_edit_title">Basit metin düzenleme</string>
+<string name="simple_edit_view_word">Görünüm: Kelime</string>
+<string name="simple_edit_view_sentence">Görünüm: Cümle</string>
+<string name="simple_edit_select">Seç</string>
+<string name="simple_edit_done">Bitti</string>
+<string name="simple_edit_delete">Sil</string>
+<string name="simple_edit_copy">Kopyala</string>
+<string name="simple_edit_undo">Geri al</string>
+<string name="simple_edit_save">Kaydet</string>
+<string name="simple_edit_close">Kapat</string>
+<string name="simple_edit_ok">Tamam</string>
+<string name="simple_edit_cancel">İptal</string>
+<string name="simple_edit_clear_box">Kutuyu temizle</string>
+<string name="simple_edit_box_cleared">Kutu temizlendi</string>
+<string name="simple_edit_discard_question">Değişiklikler kaydedilmesin mi?</string>
+<string name="simple_edit_discard">Kaydetme</string>
+<string name="simple_edit_keep">Düzenlemeye devam</string>
+<string name="simple_edit_changed_outside">Metin bu arada değişti. Üzerine yazılsın mı?</string>
+<string name="simple_edit_overwrite">Üzerine yaz</string>
+<string name="simple_edit_saved">Kaydedildi</string>
+<string name="simple_edit_copied">Kopyalandı</string>
+<string name="simple_edit_not_found">Alan bulunamadı. Metin panoya kopyalandı.</string>
+<string name="simple_edit_write_failed">Bu alan değiştirilemedi. Metin panoya kopyalandı.</string>
+<string name="simple_edit_no_text">Düzenlenecek metin yok</string>
+<string name="simple_edit_password">Şifre alanlarında kullanılamaz</string>
+<string name="simple_edit_none_selected">Hiçbir şey seçilmedi</string>
+<string name="simple_edit_edit_word">Kelimeyi düzenle</string>
+<string name="simple_edit_edit_sentence">Cümleyi düzenle</string>
+<plurals name="simple_edit_selected_count">
+<item quantity="one">%d seçili</item>
+<item quantity="other">%d seçili</item>
+</plurals>
+<string name="simple_edit_already_open">Basit metin düzenleme zaten açık</string>
+<string name="simple_edit_copy_failed">Metin kopyalanamadı</string>
 </resources>

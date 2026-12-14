@@ -104,4 +104,26 @@
 <string name="help_row_bd_summary">Eine Braillezeile verbinden und was ihre Tasten tun.</string>
 <string name="help_row_tr_title">Beim Übersetzen helfen</string>
 <string name="help_row_tr_summary">Wie Sie den Screenreader in Ihre Sprache übersetzen.</string>
+<string name="help_se_title">Einfache Textbearbeitung</string>
+<string name="help_se_intro">Text markieren oder ein einzelnes Wort mit Cursorgesten korrigieren ist nicht für jeden einfach. Einfache Textbearbeitung öffnet den Text eines Textfelds als Tabelle: Sie wählen ein Wort oder einen Satz, geben den neuen Text ein und speichern. Cursor- oder Markierungsgesten sind nicht nötig.</string>
+<string name="help_se_open_h">Öffnen</string>
+<string name="help_se_open_p1">Setzen Sie den Fokus auf ein Textfeld und öffnen Sie das lokale Menü: Einfache Textbearbeitung steht ganz oben im Menü. Sie können Einfache Textbearbeitung auch einer Geste zuweisen, bei den einfachen Gesten oder bei den Gesten zur Textbearbeitung. In Passwortfeldern und in einem leeren Feld öffnet sie sich nicht.</string>
+<string name="help_se_open_p2">Textfeld leeren steht ebenfalls ganz oben im lokalen Menü: Es leert das ganze Feld auf einmal.</string>
+<string name="help_se_table_h">Die Tabelle</string>
+<string name="help_se_table_p1">Jede Zeile ist ein Satz. Eine Zeile endet an einem Punkt, einem Fragezeichen, einem Ausrufezeichen oder Auslassungspunkten oder an einem Zeilenumbruch; Kommas teilen keine Zeilen. Die erste Zelle einer Zeile ist der ganze Satz, danach folgen seine Wörter einzeln. Satzzeichen bleiben bei ihrem Wort, daher ist \"Hallo,\" eine Zelle.</string>
+<string name="help_se_table_p2">Wischen Sie nach rechts, um durch den Satz und seine Wörter und dann weiter zur nächsten Zeile zu gehen. Zeile und Spalte werden angesagt, und die Tabellennavigation funktioniert auch hier.</string>
+<string name="help_se_table_p3">Die Schaltfläche Ansicht wechselt zwischen Wort, der ganzen Tabelle, und Satz, einer Liste nur der Sätze, was bei einem langen Text schneller ist. Ihre Wahl wird gemerkt.</string>
+<string name="help_se_edit_h">Ein Wort oder einen Satz ändern</string>
+<string name="help_se_edit_p1">Tippen Sie doppelt auf eine Zelle. Oben auf dem Bildschirm öffnet sich ein Feld mit ihrem Text und die Tastatur. Ändern Sie den Text und wählen Sie OK; Abbrechen lässt ihn unverändert. Feld leeren leert das Feld, sodass Sie den neuen Text von vorn eingeben können.</string>
+<string name="help_se_edit_p2">Wenn Sie mehrere Wörter eingeben, werden sie zu einzelnen Zellen. OK bei leerem Feld löscht das Wort oder den Satz. Nach OK kehrt der Fokus an die Stelle zurück, die Sie bearbeitet haben.</string>
+<string name="help_se_select_h">Löschen und kopieren</string>
+<string name="help_se_select_p1">Jede Zelle hat außerdem die Aktionen Löschen und Kopieren.</string>
+<string name="help_se_select_p2">Um mit mehreren Teilen zu arbeiten, wählen Sie Auswählen und tippen dann doppelt auf die gewünschten Zellen; jede wird als ausgewählt angesagt. Löschen und Kopieren erscheinen und sagen, wie viele Teile ausgewählt sind. Fertig beendet die Auswahl. Beim Löschen eines Wortes wird auch das Leerzeichen daneben entfernt.</string>
+<string name="help_se_select_p3">Rückgängig nimmt Ihre Änderungen eine nach der anderen zurück.</string>
+<string name="help_se_save_h">Speichern und schließen</string>
+<string name="help_se_save_p1">Speichern erscheint unten, sobald sich der Text geändert hat. Es schreibt den neuen Text in das Feld, schließt das Fenster und setzt den Cursor hinter die letzte Stelle, die Sie bearbeitet haben.</string>
+<string name="help_se_save_p2">Hat sich der Text im Feld geändert, während das Fenster offen war, werden Sie gefragt, ob er überschrieben werden soll. Kann das Feld nicht gefunden oder nicht geändert werden, wird der neue Text in die Zwischenablage kopiert und Sie werden darüber informiert, sodass er nie verloren geht.</string>
+<string name="help_se_save_p3">Schließen oder die Zurück-Geste schließt das Fenster. Gibt es nicht gespeicherte Änderungen, werden Sie gefragt, ob sie verworfen werden sollen.</string>
+<string name="help_row_se_title">Einfache Textbearbeitung</string>
+<string name="help_row_se_summary">Ein Wort oder einen Satz ohne Cursorgesten korrigieren.</string>
 </resources>

@@ -1573,6 +1573,7 @@
     <string name="out_of_role_description_with_name">خارج از %1$s %2$s</string>
     <string name="out_of_vertical_pager">خارج از صفحه‌بندی عمودی</string>
     <string name="out_of_vertical_pager_with_name">خارج از صفحه‌بندی عمودی %1$s</string>
+    <string name="out_of_horizontal_pager_with_name">خارج از صفحه‌بندی افقی %1$s</string>
     <string name="list_index_template">%1$d از %2$d</string>
     <string name="template_collection_level">سطح %1$d</string>
     <string name="row_heading_template">عنوان سطر</string>
@@ -2725,4 +2726,38 @@
     <string name="night_mode_dark">تیره</string>
     <string name="settings_layout_tabbed">زبانه‌ای</string>
     <string name="settings_layout_flat">فهرست ساده</string>
+<string name="simple_edit_title">ویرایش ساده متن</string>
+<string name="simple_edit_view_word">نما: کلمه</string>
+<string name="simple_edit_view_sentence">نما: جمله</string>
+<string name="simple_edit_select">انتخاب</string>
+<string name="simple_edit_done">تمام</string>
+<string name="simple_edit_delete">حذف</string>
+<string name="simple_edit_copy">کپی</string>
+<string name="simple_edit_undo">واگرد</string>
+<string name="simple_edit_save">ذخیره</string>
+<string name="simple_edit_close">بستن</string>
+<string name="simple_edit_ok">تأیید</string>
+<string name="simple_edit_cancel">لغو</string>
+<string name="simple_edit_clear_box">پاک کردن کادر</string>
+<string name="simple_edit_box_cleared">کادر پاک شد</string>
+<string name="simple_edit_discard_question">تغییرات دور انداخته شود؟</string>
+<string name="simple_edit_discard">دور انداختن</string>
+<string name="simple_edit_keep">ادامه ویرایش</string>
+<string name="simple_edit_changed_outside">متن در این مدت تغییر کرد. جایگزین شود؟</string>
+<string name="simple_edit_overwrite">جایگزینی</string>
+<string name="simple_edit_saved">ذخیره شد</string>
+<string name="simple_edit_copied">کپی شد</string>
+<string name="simple_edit_not_found">فیلد پیدا نشد. متن در کلیپ بورد کپی شد.</string>
+<string name="simple_edit_write_failed">این فیلد قابل تغییر نبود. متن در کلیپ بورد کپی شد.</string>
+<string name="simple_edit_no_text">متنی برای ویرایش وجود ندارد</string>
+<string name="simple_edit_password">در فیلدهای رمز عبور در دسترس نیست</string>
+<string name="simple_edit_none_selected">چیزی انتخاب نشده است</string>
+<string name="simple_edit_edit_word">ویرایش کلمه</string>
+<string name="simple_edit_edit_sentence">ویرایش جمله</string>
+<plurals name="simple_edit_selected_count">
+<item quantity="one">%d انتخاب شده</item>
+<item quantity="other">%d انتخاب شده</item>
+</plurals>
+<string name="simple_edit_already_open">ویرایش ساده متن از قبل باز است</string>
+<string name="simple_edit_copy_failed">متن کپی نشد</string>
 </resources>

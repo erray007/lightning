@@ -104,4 +104,26 @@
 <string name="help_row_bd_summary">Menghubungkan layar braille dan fungsi tombol-tombolnya.</string>
 <string name="help_row_tr_title">Membantu menerjemahkan</string>
 <string name="help_row_tr_summary">Cara menerjemahkan pembaca layar ke bahasa Anda.</string>
+<string name="help_se_title">Pengeditan teks sederhana</string>
+<string name="help_se_intro">Memilih teks atau memperbaiki satu kata dengan gestur kursor tidak mudah bagi semua orang. Pengeditan teks sederhana membuka teks kolom teks sebagai tabel: Anda memilih kata atau kalimat, mengetik teks baru, lalu menyimpan. Gestur kursor atau pemilihan tidak diperlukan.</string>
+<string name="help_se_open_h">Membukanya</string>
+<string name="help_se_open_p1">Arahkan fokus ke kolom teks dan buka menu lokal: Pengeditan teks sederhana ada di bagian paling atas menu. Anda juga dapat menetapkan Pengeditan teks sederhana ke sebuah gestur, di antara gerakan dasar atau gestur pengeditan teks. Fitur ini tidak terbuka di kolom sandi atau di kolom kosong.</string>
+<string name="help_se_open_p2">Hapus bidang teks juga ada di bagian paling atas menu lokal: perintah ini mengosongkan seluruh kolom sekaligus.</string>
+<string name="help_se_table_h">Tabel</string>
+<string name="help_se_table_p1">Setiap baris adalah satu kalimat. Baris berakhir pada titik, tanda tanya, tanda seru, atau elipsis, atau pada pergantian baris; koma tidak memisahkan baris. Sel pertama sebuah baris adalah seluruh kalimat, lalu kata-katanya muncul satu per satu. Tanda baca tetap bersama katanya, jadi \"halo,\" adalah satu sel.</string>
+<string name="help_se_table_p2">Usap ke kanan untuk menelusuri kalimat dan kata-katanya, lalu lanjut ke baris berikutnya. Baris dan kolom diumumkan, dan navigasi tabel juga berfungsi di sini.</string>
+<string name="help_se_table_p3">Tombol Tampilan beralih antara Kata, yaitu seluruh tabel, dan Kalimat, yaitu daftar kalimat saja, yang lebih cepat pada teks panjang. Pilihan Anda diingat.</string>
+<string name="help_se_edit_h">Mengubah kata atau kalimat</string>
+<string name="help_se_edit_p1">Ketuk dua kali sebuah sel. Sebuah kotak terbuka di bagian atas layar berisi teksnya, beserta keyboard. Ubah teks lalu pilih OK; Batal membiarkannya seperti semula. Kosongkan kotak mengosongkan kotak, sehingga Anda dapat mengetik teks baru dari awal.</string>
+<string name="help_se_edit_p2">Jika Anda mengetik beberapa kata, kata-kata itu menjadi sel terpisah. OK dengan kotak kosong menghapus kata atau kalimat itu. Setelah OK, fokus kembali ke tempat yang Anda edit.</string>
+<string name="help_se_select_h">Menghapus dan menyalin</string>
+<string name="help_se_select_p1">Setiap sel juga memiliki tindakan Hapus dan Salin.</string>
+<string name="help_se_select_p2">Untuk mengerjakan beberapa bagian, aktifkan Pilih, lalu ketuk dua kali sel yang Anda inginkan; masing-masing diumumkan sebagai terpilih. Hapus dan Salin muncul dan menyebutkan berapa bagian yang dipilih. Selesai mengakhiri pemilihan. Menghapus kata juga menghapus spasi di sebelahnya.</string>
+<string name="help_se_select_p3">Urungkan membatalkan perubahan Anda satu per satu.</string>
+<string name="help_se_save_h">Menyimpan dan menutup</string>
+<string name="help_se_save_p1">Simpan muncul di bagian bawah begitu teks berubah. Tombol ini menulis teks baru ke kolom, menutup jendela, dan menempatkan kursor setelah tempat terakhir yang Anda edit.</string>
+<string name="help_se_save_p2">Jika teks di kolom berubah saat jendela terbuka, Anda akan ditanya apakah ingin menimpanya. Jika kolom tidak dapat ditemukan atau tidak dapat diubah, teks baru disalin ke papan klip dan Anda diberi tahu, sehingga teks tidak pernah hilang.</string>
+<string name="help_se_save_p3">Tutup atau gestur kembali menutup jendela. Jika ada perubahan yang belum disimpan, Anda akan ditanya apakah ingin membuangnya.</string>
+<string name="help_row_se_title">Pengeditan teks sederhana</string>
+<string name="help_row_se_summary">Memperbaiki kata atau kalimat tanpa gestur kursor.</string>
 </resources>

@@ -104,4 +104,26 @@
 <string name="help_row_bd_summary">Connecter un afficheur braille et ce que font ses touches.</string>
 <string name="help_row_tr_title">Aider aux traductions</string>
 <string name="help_row_tr_summary">Comment traduire le lecteur d\'écran dans votre langue.</string>
+<string name="help_se_title">Modification de texte simple</string>
+<string name="help_se_intro">Sélectionner du texte ou corriger un seul mot avec les gestes du curseur n\'est pas facile pour tout le monde. Modification de texte simple ouvre le texte d\'un champ de texte sous forme de tableau : vous choisissez un mot ou une phrase, tapez le nouveau texte et enregistrez. Aucun geste de curseur ou de sélection n\'est nécessaire.</string>
+<string name="help_se_open_h">Ouverture</string>
+<string name="help_se_open_p1">Placez le focus sur un champ de texte et ouvrez le menu local : Modification de texte simple se trouve en haut du menu. Vous pouvez aussi attribuer Modification de texte simple à un geste, parmi les gestes de base ou les gestes de modification du texte. Elle ne s\'ouvre pas dans les champs de mot de passe ni dans un champ vide.</string>
+<string name="help_se_open_p2">Effacer le champ de texte se trouve aussi en haut du menu local : il vide tout le champ d\'un coup.</string>
+<string name="help_se_table_h">Le tableau</string>
+<string name="help_se_table_p1">Chaque ligne est une phrase. Une ligne se termine par un point, un point d\'interrogation, un point d\'exclamation ou des points de suspension, ou par un saut de ligne ; les virgules ne coupent pas les lignes. La première cellule d\'une ligne est la phrase entière, puis ses mots viennent un par un. La ponctuation reste avec son mot, donc \"bonjour,\" forme une seule cellule.</string>
+<string name="help_se_table_p2">Balayez vers la droite pour parcourir la phrase et ses mots, puis passer à la ligne suivante. La ligne et la colonne sont annoncées, et la navigation dans les tableaux fonctionne ici aussi.</string>
+<string name="help_se_table_p3">Le bouton Affichage bascule entre Mot, le tableau entier, et Phrase, une liste des phrases seulement, plus rapide dans un long texte. Votre choix est mémorisé.</string>
+<string name="help_se_edit_h">Modifier un mot ou une phrase</string>
+<string name="help_se_edit_p1">Touchez deux fois une cellule. Une zone s\'ouvre en haut de l\'écran avec son texte et le clavier. Modifiez le texte et choisissez OK ; Annuler le laisse tel quel. Effacer la zone vide la zone, pour que vous puissiez taper le nouveau texte depuis le début.</string>
+<string name="help_se_edit_p2">Si vous tapez plusieurs mots, ils deviennent des cellules séparées. OK avec une zone vide supprime le mot ou la phrase. Après OK, le focus revient à l\'endroit que vous avez modifié.</string>
+<string name="help_se_select_h">Supprimer et copier</string>
+<string name="help_se_select_p1">Chaque cellule a aussi les actions Supprimer et Copier.</string>
+<string name="help_se_select_p2">Pour travailler sur plusieurs éléments, choisissez Sélectionner, puis touchez deux fois les cellules voulues ; chacune est annoncée comme sélectionnée. Supprimer et Copier apparaissent et indiquent combien d\'éléments sont sélectionnés. Terminé met fin à la sélection. Supprimer un mot retire aussi l\'espace à côté.</string>
+<string name="help_se_select_p3">Défaire annule vos modifications une par une.</string>
+<string name="help_se_save_h">Enregistrer et fermer</string>
+<string name="help_se_save_p1">Enregistrer apparaît en bas dès que le texte a changé. Il écrit le nouveau texte dans le champ, ferme la fenêtre et place le curseur après le dernier endroit que vous avez modifié.</string>
+<string name="help_se_save_p2">Si le texte du champ a changé pendant que la fenêtre était ouverte, on vous demande s\'il faut l\'écraser. Si le champ est introuvable ou ne peut pas être modifié, le nouveau texte est copié dans le presse-papiers et vous en êtes informé, il n\'est donc jamais perdu.</string>
+<string name="help_se_save_p3">Fermer ou le geste retour ferme la fenêtre. S\'il y a des modifications non enregistrées, on vous demande s\'il faut les abandonner.</string>
+<string name="help_row_se_title">Modification de texte simple</string>
+<string name="help_row_se_summary">Corriger un mot ou une phrase sans gestes du curseur.</string>
 </resources>

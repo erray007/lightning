@@ -104,4 +104,26 @@
 <string name="help_row_bd_summary">如何连接盲文显示器，以及它的按键有什么作用。</string>
 <string name="help_row_tr_title">帮助翻译</string>
 <string name="help_row_tr_summary">如何把屏幕阅读器翻译成您的语言。</string>
+<string name="help_se_title">简单文本编辑</string>
+<string name="help_se_intro">用光标手势选择文本或修改一个词，并不是每个人都觉得容易。“简单文本编辑”会把文本框中的文本以表格形式打开：您选择一个词或一个句子，输入新文本，然后保存。不需要光标手势或选择手势。</string>
+<string name="help_se_open_h">打开方式</string>
+<string name="help_se_open_p1">将焦点放在文本框上，然后打开局部菜单：“简单文本编辑”位于菜单顶部。您也可以在基本手势或“文本编辑手势”中，把“简单文本编辑”分配给某个手势。它不会在密码框或空文本框中打开。</string>
+<string name="help_se_open_p2">“清空文本框”也位于局部菜单顶部：它会一次性清空整个文本框。</string>
+<string name="help_se_table_h">表格</string>
+<string name="help_se_table_p1">每一行是一个句子。行在句号、问号、感叹号、省略号或换行处结束；逗号不会分行。一行的第一个单元格是整个句子，之后是该句的各个词，一次一个。标点符号会跟所属的词放在一起，所以“你好，”是一个单元格。</string>
+<string name="help_se_table_p2">向右滑动可以依次浏览句子及其中的词，然后进入下一行。系统会播报行和列，表格导航在这里也可以使用。</string>
+<string name="help_se_table_p3">“视图”按钮可在“词”（整个表格）和“句子”（只有句子的列表，长文本中更快）之间切换。您的选择会被记住。</string>
+<string name="help_se_edit_h">修改一个词或句子</string>
+<string name="help_se_edit_p1">双击一个单元格。屏幕顶部会打开一个输入框，里面是该单元格的文本，同时出现键盘。修改文本后选择“确定”；“取消”则保持原样。“清除输入框”会清空输入框，方便您从头输入新文本。</string>
+<string name="help_se_edit_p2">如果输入多个词，它们会成为单独的单元格。在输入框为空时选择“确定”，会删除该词或该句子。选择“确定”后，焦点会回到您编辑的位置。</string>
+<string name="help_se_select_h">删除和复制</string>
+<string name="help_se_select_p1">每个单元格还有“删除”和“复制”操作。</string>
+<string name="help_se_select_p2">要处理多个片段，请点按“选择”，然后双击需要的单元格；每个单元格都会播报为已选中。这时会出现“删除”和“复制”，并说明选中了几个片段。“完成”会结束选择。删除一个词时，也会删除它旁边的空格。</string>
+<string name="help_se_select_p3">“撤销”会逐一撤回您的更改。</string>
+<string name="help_se_save_h">保存和关闭</string>
+<string name="help_se_save_p1">文本一旦更改，底部就会出现“保存”。它会把新文本写入文本框，关闭窗口，并把光标放在您最后编辑位置的后面。</string>
+<string name="help_se_save_p2">如果在窗口打开期间文本框中的文本发生了变化，系统会询问您是否覆盖它。如果找不到文本框或无法修改，新文本会被复制到剪贴板并通知您，因此文本绝不会丢失。</string>
+<string name="help_se_save_p3">“关闭”或返回手势会关闭窗口。如果有未保存的更改，系统会询问您是否放弃这些更改。</string>
+<string name="help_row_se_title">简单文本编辑</string>
+<string name="help_row_se_summary">无需光标手势即可修改一个词或句子。</string>
 </resources>

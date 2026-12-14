@@ -104,4 +104,26 @@
 <string name="help_row_bd_summary">Een brailleleesregel verbinden en wat de toetsen doen.</string>
 <string name="help_row_tr_title">Helpen met vertalen</string>
 <string name="help_row_tr_summary">Hoe je de schermlezer in je eigen taal vertaalt.</string>
+<string name="help_se_title">Eenvoudig tekst bewerken</string>
+<string name="help_se_intro">Tekst selecteren of één woord verbeteren met cursorgebaren is niet voor iedereen makkelijk. Eenvoudig tekst bewerken opent de tekst van een tekstveld als een tabel: je kiest een woord of een zin, typt de nieuwe tekst en slaat op. Er zijn geen cursor- of selectiegebaren nodig.</string>
+<string name="help_se_open_h">Openen</string>
+<string name="help_se_open_p1">Zet de focus op een tekstveld en open het lokale menu: Eenvoudig tekst bewerken staat bovenaan het menu. Je kunt Eenvoudig tekst bewerken ook aan een gebaar toewijzen, bij de basisgebaren of de gebaren voor tekstbewerking. Het opent niet in wachtwoordvelden of in een leeg veld.</string>
+<string name="help_se_open_p2">Tekstveld wissen staat ook bovenaan het lokale menu: het maakt het hele veld in één keer leeg.</string>
+<string name="help_se_table_h">De tabel</string>
+<string name="help_se_table_p1">Elke rij is een zin. Een rij eindigt bij een punt, een vraagteken, een uitroepteken of een beletselteken, of bij een regeleinde; komma\'s splitsen geen rijen. De eerste cel van een rij is de hele zin, daarna komen de woorden één voor één. Leestekens blijven bij hun woord, dus \"hallo,\" is één cel.</string>
+<string name="help_se_table_p2">Veeg naar rechts om door de zin en de woorden te gaan en daarna naar de volgende rij. De rij en de kolom worden gemeld, en tabelnavigatie werkt hier ook.</string>
+<string name="help_se_table_p3">De knop Weergave wisselt tussen Woord, de hele tabel, en Zin, een lijst met alleen de zinnen, wat sneller is in een lange tekst. Je keuze wordt onthouden.</string>
+<string name="help_se_edit_h">Een woord of een zin wijzigen</string>
+<string name="help_se_edit_p1">Tik twee keer op een cel. Bovenaan het scherm opent een vak met de tekst ervan en het toetsenbord. Wijzig de tekst en kies OK; Annuleren laat hem zoals hij was. Vak wissen maakt het vak leeg, zodat je de nieuwe tekst van voren af aan kunt typen.</string>
+<string name="help_se_edit_p2">Als je meerdere woorden typt, worden het aparte cellen. OK met een leeg vak verwijdert het woord of de zin. Na OK gaat de focus terug naar de plek die je hebt bewerkt.</string>
+<string name="help_se_select_h">Verwijderen en kopiëren</string>
+<string name="help_se_select_p1">Elke cel heeft ook de acties Verwijderen en Kopiëren.</string>
+<string name="help_se_select_p2">Om met meerdere stukken te werken, kies je Selecteren en tik je daarna twee keer op de cellen die je wilt; elke cel wordt als geselecteerd gemeld. Verwijderen en Kopiëren verschijnen en zeggen hoeveel stukken er geselecteerd zijn. Klaar beëindigt de selectie. Als je een woord verwijdert, wordt ook de spatie ernaast verwijderd.</string>
+<string name="help_se_select_p3">Ongedaan maken draait je wijzigingen één voor één terug.</string>
+<string name="help_se_save_h">Opslaan en sluiten</string>
+<string name="help_se_save_p1">Opslaan verschijnt onderaan zodra de tekst is gewijzigd. Het schrijft de nieuwe tekst in het veld, sluit het venster en zet de cursor achter de laatste plek die je hebt bewerkt.</string>
+<string name="help_se_save_p2">Als de tekst in het veld is veranderd terwijl het venster open was, wordt gevraagd of je die wilt overschrijven. Als het veld niet gevonden of niet gewijzigd kan worden, wordt de nieuwe tekst naar het klembord gekopieerd en krijg je dat te horen, zodat hij nooit verloren gaat.</string>
+<string name="help_se_save_p3">Sluiten of het terug-gebaar sluit het venster. Als er niet-opgeslagen wijzigingen zijn, wordt gevraagd of je ze wilt weggooien.</string>
+<string name="help_row_se_title">Eenvoudig tekst bewerken</string>
+<string name="help_row_se_summary">Een woord of een zin verbeteren zonder cursorgebaren.</string>
 </resources>

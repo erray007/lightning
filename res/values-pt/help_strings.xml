@@ -104,4 +104,26 @@
 <string name="help_row_bd_summary">Como conectar uma linha braille e o que as suas teclas fazem.</string>
 <string name="help_row_tr_title">Ajudar com as traduções</string>
 <string name="help_row_tr_summary">Como traduzir o leitor de tela para o seu idioma.</string>
+<string name="help_se_title">Edição simples de texto</string>
+<string name="help_se_intro">Selecionar texto ou corrigir uma única palavra com os gestos de cursor não é fácil para todos. A Edição simples de texto abre o texto de um campo de texto como uma tabela: você escolhe uma palavra ou uma frase, digita o novo texto e guarda. Não são necessários gestos de cursor nem de seleção.</string>
+<string name="help_se_open_h">Como abrir</string>
+<string name="help_se_open_p1">Coloque o foco em um campo de texto e abra o menu local: Edição simples de texto fica no topo do menu. Você também pode atribuir a Edição simples de texto a um gesto, entre os gestos básicos ou os gestos de edição de texto. Ela não abre em campos de senha nem em um campo vazio.</string>
+<string name="help_se_open_p2">Limpar campo de texto também fica no topo do menu local: ele esvazia o campo inteiro de uma vez.</string>
+<string name="help_se_table_h">A tabela</string>
+<string name="help_se_table_p1">Cada linha é uma frase. Uma linha termina em um ponto final, um ponto de interrogação, um ponto de exclamação ou reticências, ou em uma quebra de linha; as vírgulas não dividem as linhas. A primeira célula de uma linha é a frase inteira, e depois vêm suas palavras, uma a uma. A pontuação fica com sua palavra, então \"olá,\" é uma única célula.</string>
+<string name="help_se_table_p2">Deslize para a direita para percorrer a frase e suas palavras, e depois seguir para a próxima linha. A linha e a coluna são anunciadas, e a navegação em tabelas também funciona aqui.</string>
+<string name="help_se_table_p3">O botão Visualização alterna entre Palavra, a tabela inteira, e Frase, uma lista só com as frases, que é mais rápida em um texto longo. Sua escolha é lembrada.</string>
+<string name="help_se_edit_h">Alterar uma palavra ou uma frase</string>
+<string name="help_se_edit_p1">Toque duas vezes em uma célula. Uma caixa se abre no topo da tela com o texto dela e o teclado. Altere o texto e escolha OK; Cancelar deixa como estava. Limpar caixa esvazia a caixa, para você digitar o novo texto desde o início.</string>
+<string name="help_se_edit_p2">Se você digitar várias palavras, elas viram células separadas. OK com a caixa vazia exclui a palavra ou a frase. Depois de OK, o foco volta ao lugar que você editou.</string>
+<string name="help_se_select_h">Excluir e copiar</string>
+<string name="help_se_select_p1">Cada célula também tem as ações Excluir e Copiar.</string>
+<string name="help_se_select_p2">Para trabalhar com várias partes, escolha Selecionar e depois toque duas vezes nas células que quiser; cada uma é anunciada como selecionada. Excluir e Copiar aparecem e dizem quantas partes estão selecionadas. Concluído encerra a seleção. Excluir uma palavra também remove o espaço ao lado dela.</string>
+<string name="help_se_select_p3">Desfazer desfaz suas alterações uma de cada vez.</string>
+<string name="help_se_save_h">Guardar e fechar</string>
+<string name="help_se_save_p1">Guardar aparece na parte de baixo assim que o texto muda. Ele grava o novo texto no campo, fecha a janela e coloca o cursor depois do último lugar que você editou.</string>
+<string name="help_se_save_p2">Se o texto do campo mudou enquanto a janela estava aberta, você precisa responder se quer substituí-lo. Se o campo não puder ser encontrado ou alterado, o novo texto é copiado para a área de transferência e você é avisado, então ele nunca se perde.</string>
+<string name="help_se_save_p3">Fechar ou o gesto de voltar fecha a janela. Se houver alterações não guardadas, você precisa responder se quer descartá-las.</string>
+<string name="help_row_se_title">Edição simples de texto</string>
+<string name="help_row_se_summary">Corrigir uma palavra ou uma frase sem gestos de cursor.</string>
 </resources>

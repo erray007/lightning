@@ -104,4 +104,26 @@
 <string name="help_row_bd_summary">Připojení braillského řádku a co dělají jeho klávesy.</string>
 <string name="help_row_tr_title">Pomoc s překlady</string>
 <string name="help_row_tr_summary">Jak přeložit čtečku obrazovky do vašeho jazyka.</string>
+<string name="help_se_title">Jednoduchá úprava textu</string>
+<string name="help_se_intro">Vybrat text nebo opravit jedno slovo gesty kurzoru není pro každého snadné. Jednoduchá úprava textu otevře text textového pole jako tabulku: vyberete slovo nebo větu, napíšete nový text a uložíte. Gesta kurzoru ani výběru nejsou potřeba.</string>
+<string name="help_se_open_h">Otevření</string>
+<string name="help_se_open_p1">Přesuňte fokus na textové pole a otevřete místní nabídku: Jednoduchá úprava textu je na začátku nabídky. Jednoduchou úpravu textu můžete také přiřadit gestu, mezi základními gesty nebo mezi gesty pro úpravu textu. V polích pro heslo ani v prázdném poli se neotevře.</string>
+<string name="help_se_open_p2">Vymazat textové pole je také na začátku místní nabídky: vyprázdní celé pole najednou.</string>
+<string name="help_se_table_h">Tabulka</string>
+<string name="help_se_table_p1">Každý řádek je jedna věta. Řádek končí tečkou, otazníkem, vykřičníkem nebo výpustkou, případně zalomením řádku; čárky řádky nedělí. První buňka řádku je celá věta, potom následují její slova jedno po druhém. Interpunkce zůstává u svého slova, takže \"ahoj,\" je jedna buňka.</string>
+<string name="help_se_table_p2">Přejížděním doprava procházíte větu a její slova a pak pokračujete na další řádek. Řádek a sloupec se ohlásí a funguje tu i navigace v tabulce.</string>
+<string name="help_se_table_p3">Tlačítko Zobrazení přepíná mezi zobrazením Slovo, tedy celou tabulkou, a zobrazením Věta, tedy seznamem samotných vět, který je v dlouhém textu rychlejší. Vaše volba se zapamatuje.</string>
+<string name="help_se_edit_h">Změna slova nebo věty</string>
+<string name="help_se_edit_p1">Dvakrát klepněte na buňku. Nahoře na obrazovce se otevře pole s jejím textem a klávesnice. Změňte text a zvolte OK; Zrušit ho nechá beze změny. Vymazat pole pole vyprázdní, takže můžete nový text psát od začátku.</string>
+<string name="help_se_edit_p2">Když napíšete několik slov, stanou se z nich samostatné buňky. OK s prázdným polem slovo nebo větu smaže. Po OK se fokus vrátí na místo, které jste upravovali.</string>
+<string name="help_se_select_h">Mazání a kopírování</string>
+<string name="help_se_select_p1">Každá buňka má také akce Smazat a Kopírovat.</string>
+<string name="help_se_select_p2">Chcete-li pracovat s více částmi, zvolte Vybrat a pak dvakrát klepněte na požadované buňky; každá se ohlásí jako vybraná. Objeví se Smazat a Kopírovat a řeknou, kolik částí je vybráno. Hotovo výběr ukončí. Smazáním slova se odstraní i mezera vedle něj.</string>
+<string name="help_se_select_p3">Vrátit zpět vrací vaše změny jednu po druhé.</string>
+<string name="help_se_save_h">Uložení a zavření</string>
+<string name="help_se_save_p1">Uložit se objeví dole, jakmile se text změní. Zapíše nový text do pole, zavře okno a umístí kurzor za poslední místo, které jste upravovali.</string>
+<string name="help_se_save_p2">Pokud se text v poli změnil, zatímco bylo okno otevřené, zobrazí se dotaz, zda ho přepsat. Pokud pole nelze najít nebo změnit, nový text se zkopíruje do schránky a dozvíte se to, takže se nikdy neztratí.</string>
+<string name="help_se_save_p3">Zavřít nebo gesto zpět okno zavře. Pokud jsou neuložené změny, zobrazí se dotaz, zda je zahodit.</string>
+<string name="help_row_se_title">Jednoduchá úprava textu</string>
+<string name="help_row_se_summary">Oprava slova nebo věty bez gest kurzoru.</string>
 </resources>

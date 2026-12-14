@@ -1096,6 +1096,7 @@
     <string name="out_of_role_description_with_name">%1$s %2$s kolleksiyasından kənar</string>
     <string name="out_of_vertical_pager">Vertikal peycerdə deyilsiniz</string>
     <string name="out_of_vertical_pager_with_name">%1$s adlı vertikal peycerdə deyilsiniz</string>
+    <string name="out_of_horizontal_pager_with_name">%1$s adlı horizontal peycerdə deyilsiniz</string>
     <string name="list_index_template">%1$d/%2$d</string>
     <string name="template_collection_level">Səviyyə %1$d</string>
     <string name="row_heading_template">Cərgə başlığı</string>
@@ -2725,4 +2726,38 @@ Bu jestlərin yerinə yetirdiyi hərəkətləri TalkBack Parametrlərində dəyi
     <string name="night_mode_dark">Tünd</string>
     <string name="settings_layout_tabbed">Tablı</string>
     <string name="settings_layout_flat">Düz siyahı</string>
+<string name="simple_edit_title">Sadə mətn redaktəsi</string>
+<string name="simple_edit_view_word">Görünüş: Söz</string>
+<string name="simple_edit_view_sentence">Görünüş: Cümlə</string>
+<string name="simple_edit_select">Seç</string>
+<string name="simple_edit_done">Hazır</string>
+<string name="simple_edit_delete">Sil</string>
+<string name="simple_edit_copy">Kopyala</string>
+<string name="simple_edit_undo">Geri al</string>
+<string name="simple_edit_save">Saxla</string>
+<string name="simple_edit_close">Bağla</string>
+<string name="simple_edit_ok">Tamam</string>
+<string name="simple_edit_cancel">Ləğv et</string>
+<string name="simple_edit_clear_box">Qutunu təmizlə</string>
+<string name="simple_edit_box_cleared">Qutu təmizləndi</string>
+<string name="simple_edit_discard_question">Dəyişikliklər saxlanılmasın?</string>
+<string name="simple_edit_discard">Saxlama</string>
+<string name="simple_edit_keep">Redaktəyə davam et</string>
+<string name="simple_edit_changed_outside">Mətn bu arada dəyişdi. Üzərinə yazılsın?</string>
+<string name="simple_edit_overwrite">Üzərinə yaz</string>
+<string name="simple_edit_saved">Saxlanıldı</string>
+<string name="simple_edit_copied">Kopyalandı</string>
+<string name="simple_edit_not_found">Sahə tapılmadı. Mətn mübadilə buferinə kopyalandı.</string>
+<string name="simple_edit_write_failed">Bu sahə dəyişdirilə bilmədi. Mətn mübadilə buferinə kopyalandı.</string>
+<string name="simple_edit_no_text">Redaktə üçün mətn yoxdur</string>
+<string name="simple_edit_password">Parol sahələrində istifadə edilə bilməz</string>
+<string name="simple_edit_none_selected">Heç nə seçilməyib</string>
+<string name="simple_edit_edit_word">Sözü redaktə et</string>
+<string name="simple_edit_edit_sentence">Cümləni redaktə et</string>
+<plurals name="simple_edit_selected_count">
+<item quantity="one">%d seçilib</item>
+<item quantity="other">%d seçilib</item>
+</plurals>
+<string name="simple_edit_already_open">Sadə mətn redaktəsi artıq açıqdır</string>
+<string name="simple_edit_copy_failed">Mətn kopyalana bilmədi</string>
 </resources>

@@ -104,4 +104,26 @@
 <string name="help_row_bd_summary">Conectar una pantalla braille y qué hacen sus teclas.</string>
 <string name="help_row_tr_title">Ayudar con las traducciones</string>
 <string name="help_row_tr_summary">Cómo traducir el lector de pantalla a tu idioma.</string>
+<string name="help_se_title">Edición de texto sencilla</string>
+<string name="help_se_intro">Seleccionar texto o corregir una sola palabra con los gestos del cursor no es fácil para todos. Edición de texto sencilla abre el texto de un campo de texto como una tabla: eliges una palabra o una frase, escribes el texto nuevo y guardas. No hacen falta gestos de cursor ni de selección.</string>
+<string name="help_se_open_h">Cómo abrirla</string>
+<string name="help_se_open_p1">Pon el foco en un campo de texto y abre el menú local: Edición de texto sencilla está al principio del menú. También puedes asignar Edición de texto sencilla a un gesto, entre los gestos básicos o los gestos de edición de texto. No se abre en campos de contraseña ni en un campo vacío.</string>
+<string name="help_se_open_p2">Borrar campo de texto también está al principio del menú local: vacía todo el campo de una vez.</string>
+<string name="help_se_table_h">La tabla</string>
+<string name="help_se_table_p1">Cada fila es una frase. Una fila termina en un punto, un signo de interrogación, un signo de exclamación o unos puntos suspensivos, o en un salto de línea; las comas no dividen las filas. La primera celda de una fila es la frase completa, y luego vienen sus palabras una a una. La puntuación se queda con su palabra, así que \"hola,\" es una sola celda.</string>
+<string name="help_se_table_p2">Desliza a la derecha para recorrer la frase y sus palabras, y después pasar a la fila siguiente. Se anuncian la fila y la columna, y la navegación por tablas también funciona aquí.</string>
+<string name="help_se_table_p3">El botón Vista cambia entre Palabra, la tabla completa, y Frase, una lista solo de las frases, que es más rápida en un texto largo. Tu elección se recuerda.</string>
+<string name="help_se_edit_h">Cambiar una palabra o una frase</string>
+<string name="help_se_edit_p1">Toca dos veces una celda. Se abre un cuadro en la parte superior de la pantalla con su texto y el teclado. Cambia el texto y elige Aceptar; Cancelar lo deja como estaba. Borrar cuadro vacía el cuadro, para que puedas escribir el texto nuevo desde el principio.</string>
+<string name="help_se_edit_p2">Si escribes varias palabras, se convierten en celdas separadas. Aceptar con el cuadro vacío elimina la palabra o la frase. Después de Aceptar, el foco vuelve al lugar que editaste.</string>
+<string name="help_se_select_h">Eliminar y copiar</string>
+<string name="help_se_select_p1">Cada celda también tiene las acciones Eliminar y Copiar.</string>
+<string name="help_se_select_p2">Para trabajar con varias partes, elige Seleccionar y luego toca dos veces las celdas que quieras; cada una se anuncia como seleccionada. Aparecen Eliminar y Copiar, que indican cuántas partes hay seleccionadas. Listo termina la selección. Al eliminar una palabra también se quita el espacio de al lado.</string>
+<string name="help_se_select_p3">Deshacer revierte tus cambios de uno en uno.</string>
+<string name="help_se_save_h">Guardar y cerrar</string>
+<string name="help_se_save_p1">Guardar aparece abajo en cuanto el texto cambia. Escribe el texto nuevo en el campo, cierra la ventana y coloca el cursor después del último lugar que editaste.</string>
+<string name="help_se_save_p2">Si el texto del campo cambió mientras la ventana estaba abierta, se te pregunta si quieres sobrescribirlo. Si no se encuentra el campo o no se puede cambiar, el texto nuevo se copia al portapapeles y se te avisa, así que nunca se pierde.</string>
+<string name="help_se_save_p3">Cerrar o el gesto de atrás cierra la ventana. Si hay cambios sin guardar, se te pregunta si quieres descartarlos.</string>
+<string name="help_row_se_title">Edición de texto sencilla</string>
+<string name="help_row_se_summary">Corregir una palabra o una frase sin gestos de cursor.</string>
 </resources>

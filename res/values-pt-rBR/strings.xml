@@ -1538,6 +1538,7 @@ Você pode alterar as ações realizadas por esses gestos nas configurações do
     <string name="out_of_role_description_with_name">De %1$s %2$s</string>
     <string name="out_of_vertical_pager">Fora do pager vertical</string>
     <string name="out_of_vertical_pager_with_name">Fora do pager vertical %1$s</string>
+    <string name="out_of_horizontal_pager_with_name">Fora do pager horizontal %1$s</string>
     <string name="list_index_template">%1$d de %2$d</string>
     <string name="template_collection_level">Nível %1$d</string>
     <string name="row_heading_template">Título de linha</string>
@@ -2725,4 +2726,39 @@ Você pode alterar as ações realizadas por esses gestos nas configurações do
     <string name="night_mode_dark">Escuro</string>
     <string name="settings_layout_tabbed">Com abas</string>
     <string name="settings_layout_flat">Lista única</string>
+<string name="simple_edit_title">Edição simples de texto</string>
+<string name="simple_edit_view_word">Visualização: Palavra</string>
+<string name="simple_edit_view_sentence">Visualização: Frase</string>
+<string name="simple_edit_select">Selecionar</string>
+<string name="simple_edit_done">Concluído</string>
+<string name="simple_edit_delete">Excluir</string>
+<string name="simple_edit_copy">Copiar</string>
+<string name="simple_edit_undo">Desfazer</string>
+<string name="simple_edit_save">Salvar</string>
+<string name="simple_edit_close">Fechar</string>
+<string name="simple_edit_ok">OK</string>
+<string name="simple_edit_cancel">Cancelar</string>
+<string name="simple_edit_clear_box">Limpar caixa</string>
+<string name="simple_edit_box_cleared">Caixa limpa</string>
+<string name="simple_edit_discard_question">Descartar as alterações?</string>
+<string name="simple_edit_discard">Descartar</string>
+<string name="simple_edit_keep">Continuar editando</string>
+<string name="simple_edit_changed_outside">O texto mudou nesse meio-tempo. Sobrescrever?</string>
+<string name="simple_edit_overwrite">Sobrescrever</string>
+<string name="simple_edit_saved">Salvo</string>
+<string name="simple_edit_copied">Copiado</string>
+<string name="simple_edit_not_found">Campo não encontrado. Texto copiado para a área de transferência.</string>
+<string name="simple_edit_write_failed">Não foi possível alterar este campo. Texto copiado para a área de transferência.</string>
+<string name="simple_edit_no_text">Nenhum texto para editar</string>
+<string name="simple_edit_password">Indisponível em campos de senha</string>
+<string name="simple_edit_none_selected">Nada selecionado</string>
+<string name="simple_edit_edit_word">Editar palavra</string>
+<string name="simple_edit_edit_sentence">Editar frase</string>
+<plurals name="simple_edit_selected_count">
+<item quantity="one">%d selecionado</item>
+<item quantity="many">%d selecionados</item>
+<item quantity="other">%d selecionados</item>
+</plurals>
+<string name="simple_edit_already_open">A edição simples de texto já está aberta</string>
+<string name="simple_edit_copy_failed">Não foi possível copiar o texto</string>
 </resources>

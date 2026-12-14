@@ -1565,6 +1565,7 @@
     <string name="out_of_role_description_with_name">您已离开%1$s“%2$s”</string>
     <string name="out_of_vertical_pager">在纵向页面控制项外</string>
     <string name="out_of_vertical_pager_with_name">在纵向页面控制项“%1$s”外</string>
+    <string name="out_of_horizontal_pager_with_name">在横向页面控制项“%1$s”外</string>
     <string name="list_index_template">第 %1$d 个，共 %2$d 个</string>
     <string name="template_collection_level">第 %1$d 级</string>
     <string name="row_heading_template">行标题</string>
@@ -2715,4 +2716,37 @@
     <string name="night_mode_dark">深色</string>
     <string name="settings_layout_tabbed">标签页</string>
     <string name="settings_layout_flat">单一列表</string>
+<string name="simple_edit_title">简单文本编辑</string>
+<string name="simple_edit_view_word">视图：词</string>
+<string name="simple_edit_view_sentence">视图：句子</string>
+<string name="simple_edit_select">选择</string>
+<string name="simple_edit_done">完成</string>
+<string name="simple_edit_delete">删除</string>
+<string name="simple_edit_copy">复制</string>
+<string name="simple_edit_undo">撤销</string>
+<string name="simple_edit_save">保存</string>
+<string name="simple_edit_close">关闭</string>
+<string name="simple_edit_ok">确定</string>
+<string name="simple_edit_cancel">取消</string>
+<string name="simple_edit_clear_box">清除输入框</string>
+<string name="simple_edit_box_cleared">输入框已清除</string>
+<string name="simple_edit_discard_question">要放弃更改吗？</string>
+<string name="simple_edit_discard">放弃</string>
+<string name="simple_edit_keep">继续编辑</string>
+<string name="simple_edit_changed_outside">文本在此期间已更改。要覆盖吗？</string>
+<string name="simple_edit_overwrite">覆盖</string>
+<string name="simple_edit_saved">已保存</string>
+<string name="simple_edit_copied">已复制</string>
+<string name="simple_edit_not_found">未找到输入框。文本已复制到剪贴板。</string>
+<string name="simple_edit_write_failed">无法更改此输入框。文本已复制到剪贴板。</string>
+<string name="simple_edit_no_text">没有可编辑的文本</string>
+<string name="simple_edit_password">密码输入框中不可用</string>
+<string name="simple_edit_none_selected">未选择任何内容</string>
+<string name="simple_edit_edit_word">编辑字词</string>
+<string name="simple_edit_edit_sentence">编辑句子</string>
+<plurals name="simple_edit_selected_count">
+<item quantity="other">已选择 %d 项</item>
+</plurals>
+<string name="simple_edit_already_open">简单文本编辑已打开</string>
+<string name="simple_edit_copy_failed">无法复制文本</string>
 </resources>

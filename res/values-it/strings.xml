@@ -1400,6 +1400,7 @@ Puoi modificare le azioni eseguite da questi gesti nelle Impostazioni di TalkBac
     <string name="out_of_role_description_with_name">Fuori da %1$s %2$s</string>
     <string name="out_of_vertical_pager">Fuori dal pager verticale</string>
     <string name="out_of_vertical_pager_with_name">Fuori dal pager verticale %1$s</string>
+    <string name="out_of_horizontal_pager_with_name">Fuori dal pager orizzontale %1$s</string>
     <string name="list_index_template">%1$d di %2$d</string>
     <string name="template_collection_level">Livello %1$d</string>
     <string name="row_heading_template">Intestazione di riga</string>
@@ -1765,7 +1766,7 @@ Puoi modificare le azioni eseguite da questi gesti nelle Impostazioni di TalkBac
     <string name="title_pref_braille_vibrate">Feedback con vibrazione</string>
     <string name="title_pref_braille_welcome">Messaggio di benvenuto</string>
     <string name="undo_failed">Couldn\'t undo</string>
-    <string name="shortcut_clear_edit_text">Campo di testo chiaro</string>
+    <string name="shortcut_clear_edit_text">Cancella campo di testo</string>
     <string name="title_pref_scroll_position">Annuncia la posizione di scorrimento</string>
     <string name="summary_pref_scroll_position">Durante lo scorrimento di un elenco, dire quali elementi sono sullo schermo, ad esempio\"Mostra elementi 10 a 15 di 25\".</string>
     <string name="telegram_group_turkiye">Utenti NVMA - gruppo ufficiale Turkiye</string>
@@ -2725,4 +2726,39 @@ Puoi modificare le azioni eseguite da questi gesti nelle Impostazioni di TalkBac
     <string name="night_mode_dark">Scuro</string>
     <string name="settings_layout_tabbed">A schede</string>
     <string name="settings_layout_flat">Elenco unico</string>
+<string name="simple_edit_title">Modifica semplice del testo</string>
+<string name="simple_edit_view_word">Vista: Parola</string>
+<string name="simple_edit_view_sentence">Vista: Frase</string>
+<string name="simple_edit_select">Seleziona</string>
+<string name="simple_edit_done">Fine</string>
+<string name="simple_edit_delete">Elimina</string>
+<string name="simple_edit_copy">Copia</string>
+<string name="simple_edit_undo">Annulla modifica</string>
+<string name="simple_edit_save">Salva</string>
+<string name="simple_edit_close">Chiudi</string>
+<string name="simple_edit_ok">OK</string>
+<string name="simple_edit_cancel">Annulla</string>
+<string name="simple_edit_clear_box">Cancella casella</string>
+<string name="simple_edit_box_cleared">Casella cancellata</string>
+<string name="simple_edit_discard_question">Scartare le modifiche?</string>
+<string name="simple_edit_discard">Scarta</string>
+<string name="simple_edit_keep">Continua a modificare</string>
+<string name="simple_edit_changed_outside">Il testo è cambiato nel frattempo. Sovrascrivere?</string>
+<string name="simple_edit_overwrite">Sovrascrivi</string>
+<string name="simple_edit_saved">Salvato</string>
+<string name="simple_edit_copied">Copiato</string>
+<string name="simple_edit_not_found">Campo non trovato. Testo copiato negli appunti.</string>
+<string name="simple_edit_write_failed">Impossibile modificare questo campo. Testo copiato negli appunti.</string>
+<string name="simple_edit_no_text">Nessun testo da modificare</string>
+<string name="simple_edit_password">Non disponibile nei campi password</string>
+<string name="simple_edit_none_selected">Nessuna selezione</string>
+<string name="simple_edit_edit_word">Modifica parola</string>
+<string name="simple_edit_edit_sentence">Modifica frase</string>
+<plurals name="simple_edit_selected_count">
+<item quantity="one">%d selezionato</item>
+<item quantity="many">%d selezionati</item>
+<item quantity="other">%d selezionati</item>
+</plurals>
+<string name="simple_edit_already_open">La modifica semplice del testo è già aperta</string>
+<string name="simple_edit_copy_failed">Impossibile copiare il testo</string>
 </resources>

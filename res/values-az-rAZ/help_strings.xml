@@ -104,4 +104,26 @@
 <string name="help_row_bd_summary">Brayl displeyini qoşmaq və onun düymələrinin nə etdiyi.</string>
 <string name="help_row_tr_title">Tərcüməyə kömək</string>
 <string name="help_row_tr_summary">Ekran oxuyucusunu öz dilinizə necə tərcümə etmək olar.</string>
+<string name="help_se_title">Sadə mətn redaktəsi</string>
+<string name="help_se_intro">Kursor jestləri ilə mətn seçmək və ya bir sözü düzəltmək hər kəs üçün asan deyil. Sadə mətn redaktəsi mətn sahəsinin mətnini cədvəl kimi açır: bir söz və ya cümlə seçir, yeni mətni yazır və saxlayırsınız. Kursor və ya seçim jestləri lazım deyil.</string>
+<string name="help_se_open_h">Açmaq</string>
+<string name="help_se_open_p1">Fokusu mətn sahəsinə gətirin və yerli menyunu açın: Sadə mətn redaktəsi menyunun ən yuxarısındadır. Sadə mətn redaktəsini əsas jestlərdə və ya mətn redaktə jestlərində bir jestə də təyin edə bilərsiniz. Şifrə sahələrində və boş sahədə açılmır.</string>
+<string name="help_se_open_p2">Mətn sahəsini təmizlə də yerli menyunun ən yuxarısındadır: bütün sahəni bir dəfəyə boşaldır.</string>
+<string name="help_se_table_h">Cədvəl</string>
+<string name="help_se_table_p1">Hər sətir bir cümlədir. Sətir nöqtədə, sual işarəsində, nida işarəsində və ya üç nöqtədə, yaxud sətir sonunda bitir; vergüllər sətri bölmür. Sətrin ilk xanası cümlənin tamamıdır, sonra onun sözləri bir-bir gəlir. Durğu işarəsi öz sözü ilə qalır, yəni \"salam,\" bir xanadır.</string>
+<string name="help_se_table_p2">Cümləni və onun sözlərini, sonra növbəti sətri gəzmək üçün sağa sürüşdürün. Sətir və sütun deyilir, cədvəl naviqasiyası burada da işləyir.</string>
+<string name="help_se_table_p3">Görünüş düyməsi Söz (bütün cədvəl) ilə Cümlə (yalnız cümlələrin siyahısı, uzun mətndə daha sürətli) arasında keçid edir. Seçiminiz yadda saxlanılır.</string>
+<string name="help_se_edit_h">Söz və ya cümləni dəyişmək</string>
+<string name="help_se_edit_p1">Xanaya iki dəfə toxunun. Ekranın yuxarısında xananın mətni və klaviatura ilə bir qutu açılır. Mətni dəyişin və Tamam seçin; Ləğv et mətni olduğu kimi saxlayır. Qutunu təmizlə qutunu boşaldır, beləliklə yeni mətni əvvəldən yaza bilərsiniz.</string>
+<string name="help_se_edit_p2">Bir neçə söz yazsanız, onlar ayrı xanalara çevrilir. Qutu boş olanda Tamam sözü və ya cümləni silir. Tamam seçildikdən sonra fokus redaktə etdiyiniz yerə qayıdır.</string>
+<string name="help_se_select_h">Silmək və kopyalamaq</string>
+<string name="help_se_select_p1">Hər xananın Sil və Kopyala əməliyyatları da var.</string>
+<string name="help_se_select_p2">Bir neçə hissə üzərində işləmək üçün Seç seçin, sonra istədiyiniz xanalara iki dəfə toxunun; hər biri seçilmiş kimi deyilir. Sil və Kopyala görünür və neçə hissənin seçildiyini deyir. Hazır seçimi bitirir. Sözü silmək yanındakı boşluğu da silir.</string>
+<string name="help_se_select_p3">Geri al dəyişikliklərinizi bir-bir geri qaytarır.</string>
+<string name="help_se_save_h">Saxlamaq və bağlamaq</string>
+<string name="help_se_save_p1">Mətn dəyişən kimi Saxla aşağıda görünür. Yeni mətni sahəyə yazır, pəncərəni bağlayır və kursoru sonuncu redaktə etdiyiniz yerin sonuna qoyur.</string>
+<string name="help_se_save_p2">Pəncərə açıq olarkən sahədəki mətn dəyişibsə, onun üzərinə yazılıb-yazılmayacağı soruşulur. Sahə tapılmırsa və ya dəyişdirilə bilmirsə, yeni mətn mübadilə buferinə kopyalanır və sizə bildirilir, beləliklə heç vaxt itmir.</string>
+<string name="help_se_save_p3">Bağla və ya geri jesti pəncərəni bağlayır. Saxlanılmamış dəyişikliklər varsa, onların atılıb-atılmayacağı soruşulur.</string>
+<string name="help_row_se_title">Sadə mətn redaktəsi</string>
+<string name="help_row_se_summary">Kursor jestləri olmadan söz və ya cümləni düzəltmək.</string>
 </resources>

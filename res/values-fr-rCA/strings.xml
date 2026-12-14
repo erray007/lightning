@@ -985,6 +985,7 @@
     <string name="out_of_role_description_with_name">À l\'extérieur de %1$s %2$s</string>
     <string name="out_of_vertical_pager">À l\'extérieur de la page verticale</string>
     <string name="out_of_vertical_pager_with_name">À l\'extérieur de la page verticale %1$s</string>
+    <string name="out_of_horizontal_pager_with_name">À l\'extérieur de la page horizontale %1$s</string>
     <string name="list_index_template">%1$d sur %2$d</string>
     <string name="template_collection_level">Niveau %1$d</string>
     <string name="row_heading_template">En-tête de rangée</string>
@@ -2717,4 +2718,39 @@
     <string name="night_mode_dark">Sombre</string>
     <string name="settings_layout_tabbed">Onglets</string>
     <string name="settings_layout_flat">Liste continue</string>
+<string name="simple_edit_title">Modification de texte simple</string>
+<string name="simple_edit_view_word">Affichage : Mot</string>
+<string name="simple_edit_view_sentence">Affichage : Phrase</string>
+<string name="simple_edit_select">Sélectionner</string>
+<string name="simple_edit_done">Terminé</string>
+<string name="simple_edit_delete">Supprimer</string>
+<string name="simple_edit_copy">Copier</string>
+<string name="simple_edit_undo">Défaire</string>
+<string name="simple_edit_save">Enregistrer</string>
+<string name="simple_edit_close">Fermer</string>
+<string name="simple_edit_ok">OK</string>
+<string name="simple_edit_cancel">Annuler</string>
+<string name="simple_edit_clear_box">Effacer la zone</string>
+<string name="simple_edit_box_cleared">Zone effacée</string>
+<string name="simple_edit_discard_question">Abandonner les modifications?</string>
+<string name="simple_edit_discard">Abandonner</string>
+<string name="simple_edit_keep">Continuer à modifier</string>
+<string name="simple_edit_changed_outside">Le texte a changé entre-temps. L\'écraser?</string>
+<string name="simple_edit_overwrite">Écraser</string>
+<string name="simple_edit_saved">Enregistré</string>
+<string name="simple_edit_copied">Copié</string>
+<string name="simple_edit_not_found">Champ introuvable. Texte copié dans le presse-papiers.</string>
+<string name="simple_edit_write_failed">Impossible de modifier ce champ. Texte copié dans le presse-papiers.</string>
+<string name="simple_edit_no_text">Aucun texte à modifier</string>
+<string name="simple_edit_password">Non disponible dans les champs de mot de passe</string>
+<string name="simple_edit_none_selected">Aucune sélection</string>
+<string name="simple_edit_edit_word">Modifier le mot</string>
+<string name="simple_edit_edit_sentence">Modifier la phrase</string>
+<plurals name="simple_edit_selected_count">
+<item quantity="one">%d sélectionné</item>
+<item quantity="many">%d sélectionnés</item>
+<item quantity="other">%d sélectionnés</item>
+</plurals>
+<string name="simple_edit_already_open">La modification de texte simple est déjà ouverte</string>
+<string name="simple_edit_copy_failed">Impossible de copier le texte</string>
 </resources>
