@@ -373,7 +373,7 @@
     <string name="assistant_only_simple">The description model is not installed. In this version I can only do simple tasks: call a contact, set an alarm, open an app, or tell the time and battery level.</string>
     <string name="assistant_send_button">Send</string>
     <string name="assistant_time_is">The time is %1$s.</string>
-    <string name="assistant_title">NVMA Assistant</string>
+    <string name="assistant_title">Lightning Assistant</string>
     <string name="assistant_typing">Assistant is writing…</string>
     <string name="gemini_no_api_key">Gemini API key is not set</string>
     <string name="gemini_no_focus">No focused item</string>
@@ -652,7 +652,7 @@
     <string name="braille_first_line">First line</string>
     <string name="braille_hold_title_multi_fmt">Hold dots %1$s</string>
     <string name="braille_hold_title_single_fmt">Hold dot %1$s</string>
-    <string name="braille_ime_label">NVMA Braille Keyboard</string>
+    <string name="braille_ime_label">Lightning Braille Keyboard</string>
     <string name="braille_keyboard_closed">Keyboard closed</string>
     <string name="braille_keyboard_ready">Braille keyboard ready</string>
     <string name="braille_lang_ar_g1">Arabic Grade 1</string>
@@ -890,8 +890,8 @@
     <string name="restore_confirm_title">Restore backup?</string>
     <string name="restore_confirm_message">Current settings, sound themes, labels and dictionaries will be overwritten.</string>
     <string name="shortcut_clear_edit_text">Clear text field</string>
-    <string name="telegram_group_turkiye">NVMA users - official Turkiye group</string>
-    <string name="telegram_group_global">NVMA - official global group</string>
+    <string name="telegram_group_turkiye">Lightning users - official Turkiye group</string>
+    <string name="telegram_group_global">Lightning - official global group</string>
     <string name="pref_play_store_title">View on Google Play</string>
     <string name="pref_play_store_summary">Open this app\'s page on Google Play to check for updates, rate it or share it with others</string>
     <string name="braille_emoji_act_search">Emoji search on/off</string>
@@ -925,7 +925,7 @@
     <string name="eklenti_guncelleme_surum">Update: %1$s → %2$s</string>
     <string name="eklenti_paket_dilleri">Languages: %1$s</string>
     <string name="eklenti_ceviri_bozuk">%1$s translation file could not be read and will be ignored.</string>
-    <string name="eklenti_degil">This is not an NVMA plugin.</string>
+    <string name="eklenti_degil">This is not a Lightning plugin.</string>
     <string name="eklenti_klasorden_paketle">Pack from folder</string>
     <string name="eklenti_klasorden_paketle_ozet">Turns a folder with manifest.json and main.lua into a .dgp package</string>
     <string name="eklenti_paketlendi">%1$s packed.</string>

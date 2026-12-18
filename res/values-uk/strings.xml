@@ -3,7 +3,7 @@
     <string name="search_menu_title">Пошук</string>
     <string name="status_bar_notification_info_overflow">999+</string>
     <string name="accessibility_pad_subtitle">Торкніться на будь-якій ділянці екрана.</string>
-    <string name="accessibility_pad_title">Тестова панель NVMA</string>
+    <string name="accessibility_pad_title">Тестова панель Lightning</string>
     <string name="axis_character">Деталізацію налаштовано на «Перехід за символами­».</string>
     <string name="axis_document">Навігація по документам</string>
     <string name="axis_heading">Навігація по заголовкам</string>
@@ -83,7 +83,7 @@
     <string name="label_dialog_title_edit">Редагувати надпис</string>
     <string name="label_dialog_title_remove">Видалити напис</string>
     <string name="label_edit_dialog_text">Створити або змінити надписи для настроюваних елементів.</string>
-    <string name="label_manager_no_packages_message">Налаштовані надписи відображатимуться тут. Щоб створити налаштований надпис, торкніться значка, кнопки або вкладки, коли ввімкнено NVMA, а потім двічі торкніться екрана 3 пальцями та утримуйте їх.</string>
+    <string name="label_manager_no_packages_message">Налаштовані надписи відображатимуться тут. Щоб створити налаштований надпис, торкніться значка, кнопки або вкладки, коли ввімкнено Lightning, а потім двічі торкніться екрана 3 пальцями та утримуйте їх.</string>
     <string name="label_manager_package_title">Керування підписами в %1$s</string>
     <string name="label_manager_summary_title">Керування налашт. надписами</string>
     <string name="label_manager_timestamp_text">Дата останнього змінення: %s</string>
@@ -170,10 +170,10 @@
     <string name="pad_two_finger_triple_tap">Торкніться тричі двома пальцями.</string>
     <string name="pad_two_finger_triple_tap_summary">Буде озвучено інформацію зі строки стану, зокрема час і дату, потужність сигналу, Bluetooth та заряд батареї.</string>
     <string name="pad_two_finger_triple_tap_summary_china">Буде озвучено інформацію зі строки стану, зокрема час і дату, потужність сигналу, Bluetooth та заряд батареї.</string>
-    <string name="permission_labeling_desc">Ця програма має доступ до міток користувачів, які озвучує NVMA, може змінювати та видаляти їх.</string>
-    <string name="permission_labeling_label">Керування настроюваними написами NVMA</string>
-    <string name="permission_talkback_desc">Ця програма може визначати жести для NVMA та надавати користувачам голосовий зворотний зв’язок.</string>
-    <string name="permission_talkback_label">Керування NVMA</string>
+    <string name="permission_labeling_desc">Ця програма має доступ до міток користувачів, які озвучує Lightning, може змінювати та видаляти їх.</string>
+    <string name="permission_labeling_label">Керування настроюваними написами Lightning</string>
+    <string name="permission_talkback_desc">Ця програма може визначати жести для Lightning та надавати користувачам голосовий зворотний зв’язок.</string>
+    <string name="permission_talkback_label">Керування Lightning</string>
     <string name="pref_keyboard_shortcut_title">Клавіші швидкого доступу</string>
     <string name="pref_keyboard_shortcut_summary">Перегляд і зміна дії кожної комбінації клавіш, зокрема фіксованих системних сполучень клавіш, які не можна перепризначити</string>
     <string name="pref_keycombo_shortcut_context_function_updown_summary">Зміна налаштування поточного параметра меню швидкого доступу.</string>
@@ -250,12 +250,12 @@
     <string name="summary_pref_context_menu_setting">Вибір функцій та налаштувань, які будуть відображатися, коли ви проводите 3 пальцями по екрану праворуч або ліворуч.</string>
     <string name="summary_pref_hw_double_tap">Читання вголос назви клавіш під час натискання. Для використання клавіші натисніть її двічі.</string>
     <string name="summary_pref_intonation">Налаштування використання іншого тону голосового зворотного зв’язку під час введення тексту із клавіатури.</string>
-    <string name="summary_pref_pad_category_summary">Тренуйтеся виконувати жести NVMA на тестовій панелі.</string>
+    <string name="summary_pref_pad_category_summary">Тренуйтеся виконувати жести Lightning на тестовій панелі.</string>
     <string name="summary_pref_phonetic_letters">Використання відповідного слова з фонетичного алфавіту замість назви букви під час читання літер вголос.</string>
     <string name="summary_pref_proximity">Вимикати звук голосового зворотного зв’язку, коли закрито датчик зближення.</string>
     <string name="summary_pref_shake_to_read_threshold">Струшування телефону для безперервного читання тексту на екрані вголос.</string>
     <string name="summary_pref_speak_screenoff">Читання вголос сповіщень, якщо екран вимкнено.</string>
-    <string name="summary_pref_use_audio_focus">Зменшення гучності іншого звуку, поки NVMA читає вміст вголос.</string>
+    <string name="summary_pref_use_audio_focus">Зменшення гучності іншого звуку, поки Lightning читає вміст вголос.</string>
     <string name="summary_pref_wrap_around">Коли ви досягнете останнього елемента, читання продовжиться з першого елемента</string>
     <string name="title_pref_scroll_page_at_list_end">Змінювати сторінку в кінці вмісту</string>
     <string name="summary_pref_scroll_page_at_list_end">Коли вміст більше не гортається, гортається сторінка або вкладка, що його містить</string>
@@ -399,9 +399,8 @@
     <string name="talkback_noti_summary">Торкніться, щоб перейти до налаштувань спеціальних можливостей.</string>
     <string name="talkback_off">%s вимкнено</string>
     <string name="talkback_on">%s увімкнено</string>
-    <string name="talkback_preferences_title">Налаштування NVMA</string>
+    <string name="talkback_preferences_title">Налаштування Lightning</string>
     <string name="talkback_service_description">Надання голосового зворотного зв’язку. Наприклад, ця функція підкаже вам, з якими об’єктами можна взаємодіяти на тому чи іншому екрані. Торкайтеся елементів, щоб вибирати їх та чути інформацію про них. Щоб виконати відповідну дію, двічі торкніться об’єкта. Прокручуйте екран 2 пальцями.</string>
-    <string name="talkback_title">Non Visual Mobile Access</string>
     <string name="template_alert_dialog_template">Попередження %s</string>
     <string name="template_button">Кнопка %1$s</string>
     <string name="template_capital_letter">Велика літера %s</string>
@@ -520,8 +519,8 @@
     <string name="value_volume_75_percent">75% гучності звуку</string>
     <string name="value_volume_n_percent">%s гучності відтворення медіа</string>
     <string name="vibration_context_string">"Зворотній віброзв'язок"</string>
-    <string name="warning_notification_text">NVMA увімкнено. Буде працювати голосовий зворотній зв’язок.</string>
-    <string name="wraning_notification_text_for_dream">Увімкнено функцію NVMA. Щоб вимкнути її, одночасно швидко натисніть і відпустіть клавіші живлення та збільшення гучності.</string>
+    <string name="warning_notification_text">Lightning увімкнено. Буде працювати голосовий зворотній зв’язок.</string>
+    <string name="wraning_notification_text_for_dream">Увімкнено функцію Lightning. Щоб вимкнути її, одночасно швидко натисніть і відпустіть клавіші живлення та збільшення гучності.</string>
     <string name="custom_action_activate">Активувати</string>
     <string name="one_finger_gestures_title">1 палець</string>
     <string name="two_finger_gestures_title">2 пальці</string>
@@ -593,8 +592,8 @@
     <string name="context_menu_setting_store">context_menu_setting_store</string>
     <string name="cursor_color_string">@string/title_pref_cursor_color</string>
     <string name="custom_action_context_string">Особлива дія</string>
-    <string name="dialog_message_suspend_talkback">Ви впевнені? Пристрій не надаватиме зворотного зв’язку, а функцію «Дослідження дотиком» буде вимкнено. Ви можете відновити TalkBack зі сповіщень, повернувшись на екран блокування або за допомогою комбінації клавіш гучності.</string>
-    <string name="dialog_title_suspend_talkback">Призупинити TalkBack?</string>
+    <string name="dialog_message_suspend_talkback">Ви впевнені? Пристрій не надаватиме зворотного зв’язку, а функцію «Дослідження дотиком» буде вимкнено. Ви можете відновити Lightning зі сповіщень, повернувшись на екран блокування або за допомогою комбінації клавіш гучності.</string>
+    <string name="dialog_title_suspend_talkback">Призупинити Lightning?</string>
     <string name="dim_screen_timer">%1$d:%2$s</string>
     <string name="focus_on_speech_context_string">@string/title_pref_use_audio_focus</string>
     <string name="global_context_menu_title">Глобальне контекстне меню</string>
@@ -621,7 +620,7 @@
     <string name="keycombo_menu_global_home">Головний екран</string>
     <string name="keycombo_menu_global_notifications">Сповіщення</string>
     <string name="keycombo_menu_global_recent">Останні програми</string>
-    <string name="keycombo_menu_global_suspend">Призупинити TalkBack</string>
+    <string name="keycombo_menu_global_suspend">Призупинити Lightning</string>
     <string name="keycombo_menu_granularity_decrease">Попереднє налаштування навігації</string>
     <string name="keycombo_menu_granularity_increase">Наступне налаштування навігації</string>
     <string name="keycombo_menu_navigate_first">Перейти до першого елемента</string>
@@ -668,7 +667,7 @@
     <string name="keycombo_shortcut_speak_statusbar_info">keycombo_shortcut_speak_statusbar_info</string>
     <string name="keycombo_unassigned">Не призначено</string>
     <string name="keys_feedback_context_string">@string/title_pref_hw_double_tap</string>
-    <string name="label_talkback_context_menu">Глобальне контекстне меню TalkBack</string>
+    <string name="label_talkback_context_menu">Глобальне контекстне меню Lightning</string>
     <string name="local_context_menu_title">Локальне контекстне меню</string>
     <string name="logging_help_chaging_granularity_page">4953</string>
     <string name="logging_help_editing_text_page">4954</string>
@@ -716,13 +715,13 @@
     <string name="logging_settings_quick_menu_event_speech_rate">4924</string>
     <string name="logging_settings_quick_menu_event_vibration_feedback">4931</string>
     <string name="logging_settings_quick_menu_page">4922</string>
-    <string name="message_resume_keyguard">Ви можете відновити TalkBack зі шторки сповіщень або повернувшись на екран блокування.</string>
-    <string name="message_resume_manual">Ви можете відновити TalkBack зі шторки сповіщень.</string>
-    <string name="message_resume_screen_on">Ви можете відновити TalkBack зі шторки сповіщень або увімкнувши екран.</string>
+    <string name="message_resume_keyguard">Ви можете відновити Lightning зі шторки сповіщень або повернувшись на екран блокування.</string>
+    <string name="message_resume_manual">Ви можете відновити Lightning зі шторки сповіщень.</string>
+    <string name="message_resume_screen_on">Ви можете відновити Lightning зі шторки сповіщень або увімкнувши екран.</string>
     <string name="notification_message_talkback_gestures_changed">Торкніться, щоб переглянути зміни жестів спеціальних можливостей</string>
     <string name="notification_message_talkback_suspended">Торкніться, щоб відновити</string>
-    <string name="notification_title_talkback_gestures_changed">Жести TalkBack змінено</string>
-    <string name="notification_title_talkback_suspended">TalkBack призупинено</string>
+    <string name="notification_title_talkback_gestures_changed">Жести Lightning змінено</string>
+    <string name="notification_title_talkback_suspended">Lightning призупинено</string>
     <string name="override_keycombo">Клавішу вже використано</string>
     <string name="override_keycombo_message_two_params">"Цю комбінацію клавіш використано для дії «%1$s». Очистити її та призначити цю комбінацію дії «%2$s»?"</string>
     <string name="pad_finger_triple_tap_summary">Масштабування в Google</string>
@@ -759,9 +758,9 @@
     <string name="resume_screen_on">SCREEN_ON</string>
     <string name="screen_brightness_restored">Яскравість екрана відновлено</string>
     <string name="screen_dimmed">Екран затемнено</string>
-    <string name="screen_dimming_exit_instruction_line1">Служба спеціальних можливостей TalkBack затемнила екран.</string>
+    <string name="screen_dimming_exit_instruction_line1">Служба спеціальних можливостей Lightning затемнила екран.</string>
     <string name="screen_dimming_exit_instruction_line2">Скасуйте, швидко тричі натиснувши разом клавіші збільшення та зменшення гучності.</string>
-    <string name="screen_dimming_exit_instruction_line3">Затемненням екрана можна керувати в налаштуваннях TalkBack.</string>
+    <string name="screen_dimming_exit_instruction_line3">Затемненням екрана можна керувати в налаштуваннях Lightning.</string>
     <string name="seek_control_context_string">Регулятор</string>
     <string name="shortcut_first_in_screen">Зафокусувати перший елемент на екрані</string>
     <string name="shortcut_last_in_screen">Зафокусувати останній елемент на екрані</string>
@@ -786,19 +785,19 @@
     <string name="shortcut_talkback_breakout">Відкрити глобальне контекстне меню</string>
     <string name="show_suspend_warning_label">Завжди показувати це попередження</string>
     <string name="summary_pref_web_scripts">Завантажувати дані спеціальних можливостей для веб-вмісту.</string>
-    <string name="talkback_built_in_gesture_change_details">"Ця версія TalkBack містить зміни типових жестів спеціальних можливостей.
+    <string name="talkback_built_in_gesture_change_details">"Ця версія Lightning містить зміни типових жестів спеціальних можливостей.
 
 Жест «вгору, потім вниз» дозволить вам перейти до першого елемента на екрані, а жест «вниз, потім вгору» перемістить до останнього елемента.
 
 Деталізацію читання тепер можна змінити, зафокусувавши елемент, а потім вибравши деталізацію в локальному контекстному меню.
 
-Ви можете змінити дії цих жестів у налаштуваннях TalkBack."</string>
-    <string name="talkback_gesture_change_details">"Ця версія TalkBack містить зміни типових жестів спеціальних можливостей. Дії, пов’язані з цими жестами, можна налаштувати в налаштуваннях TalkBack. Коли ввімкнено «Дослідження дотиком», ви можете використовувати наведені нижче жести для виконання певних дій.
+Ви можете змінити дії цих жестів у налаштуваннях Lightning."</string>
+    <string name="talkback_gesture_change_details">"Ця версія Lightning містить зміни типових жестів спеціальних можливостей. Дії, пов’язані з цими жестами, можна налаштувати в налаштуваннях Lightning. Коли ввімкнено «Дослідження дотиком», ви можете використовувати наведені нижче жести для виконання певних дій.
 
 %1$s"</string>
     <string name="talkback_preferences_subtitle">Версія %1$s</string>
-    <string name="talkback_resumed">TalkBack відновлено</string>
-    <string name="talkback_suspended">TalkBack призупинено</string>
+    <string name="talkback_resumed">Lightning відновлено</string>
+    <string name="talkback_suspended">Lightning призупинено</string>
     <string name="tap_sensitivity_high">Висока</string>
     <string name="tap_sensitivity_low">Низька</string>
     <string name="tap_sensitivity_lowest">Найнижча</string>
@@ -882,8 +881,8 @@
     <string name="pref_general_app_language_title">Мова застосунку</string>
     <string name="pref_general_app_language_system">Системне значення за умовчанням</string>
     <string name="title_pref_night_mode">Тема</string>
-    <string name="title_pref_dim_bright_on_start">Яскравий екран під час запуску NVMA</string>
-    <string name="summary_pref_dim_bright_on_start">Темний екран вимикається щоразу під час запуску NVMA, зокрема після перезавантаження телефона. Ви все одно можете ввімкнути його в меню.</string>
+    <string name="title_pref_dim_bright_on_start">Яскравий екран під час запуску Lightning</string>
+    <string name="summary_pref_dim_bright_on_start">Темний екран вимикається щоразу під час запуску Lightning, зокрема після перезавантаження телефона. Ви все одно можете ввімкнути його в меню.</string>
     <string name="pref_general_accessibility_settings_title">Налаштування спеціальних можливостей</string>
     <string name="pref_general_accessibility_settings_summary">Відкрити системні налаштування спеціальних можливостей</string>
     <string name="pref_general_app_info_title">Інформація про застосунок</string>
@@ -1592,7 +1591,7 @@
     <string name="braille_hold_title_multi_fmt">Утримуйте точки %1$s</string>
     <string name="braille_hold_title_single_fmt">Утримуйте точку %1$s</string>
     <string name="braille_hs_title_fmt">Утримуючи %1$d, проведіть %2$d %3$s</string>
-    <string name="braille_ime_label">Клавіатура Брайля NVMA</string>
+    <string name="braille_ime_label">Клавіатура Брайля Lightning</string>
     <string name="braille_keyboard_closed">Клавіатура закрита</string>
     <string name="braille_keyboard_ready">Клавіатура Брайля готова</string>
     <string name="braille_lang_ar_g1">Арабська мова 1-го класу</string>
@@ -1768,8 +1767,8 @@
     <string name="title_pref_braille_vibrate">Вібрація</string>
     <string name="title_pref_braille_welcome">Вітальне повідомлення</string>
     <string name="undo_failed">Не вдалося\'скасувати</string>
-    <string name="telegram_group_turkiye">Користувачі NVMA - офіційна група Turkiye</string>
-    <string name="telegram_group_global">NVMA - офіційна глобальна група</string>
+    <string name="telegram_group_turkiye">Користувачі Lightning - офіційна група Turkiye</string>
+    <string name="telegram_group_global">Lightning - офіційна глобальна група</string>
     <string name="pref_play_store_title">Переглянути в Google Play</string>
     <string name="pref_play_store_summary">Відкрийте сторінку цієї програми в Google Play, щоб перевірити наявність оновлень, оцінити її або поділитися нею з іншими</string>
     <string name="title_pref_fast_swipe">Швидке проведення</string>
@@ -1843,7 +1842,7 @@
     <string name="assistant_only_simple">Опис моделі не встановлено. У цій версії я можу виконувати лише прості завдання: дзвонити контакту, ставити будильник, відкривати програму або повідомляти час і рівень заряду акумулятора.</string>
     <string name="assistant_send_button">Надіслати</string>
     <string name="assistant_time_is">Час %1$s.</string>
-    <string name="assistant_title">NVMA Помічник</string>
+    <string name="assistant_title">Lightning Помічник</string>
     <string name="assistant_typing">Помічник пише…</string>
     <string name="audio_stream_accessibility">Доступність</string>
     <string name="audio_stream_music">ЗМІ</string>
@@ -2349,7 +2348,7 @@
     <string name="eklenti_izin_microphone">Мікрофон</string>
     <string name="eklenti_izin_desteklenmiyor">Непідтримуваний дозвіл: %1$s</string>
     <string name="eklenti_izin_sor">Плагін %1$s хоче: %2$s. Дозволити?</string>
-    <string name="eklenti_izin_ayarlar">Дозвіл заблоковано. Відкрити налаштування застосунку NVMA?</string>
+    <string name="eklenti_izin_ayarlar">Дозвіл заблоковано. Відкрити налаштування застосунку Lightning?</string>
     <string name="eklenti_magaza_izin_sor">Цей плагін зможе: %1$s. Установити?</string>
     <string name="eklenti_ceviri_bozuk">Не вдалося прочитати файл перекладу %1$s, його буде проігноровано.</string>
     <string name="eklenti_guvenlik_uyarisi">Цей плагін може робити що завгодно на вашому телефоні: читати з екрана, виходити в Інтернет і торкатися від вашого імені. Встановлюйте його лише з джерел, яким ви довіряєте.</string>
@@ -2357,7 +2356,7 @@
     <string name="eklenti_kuruldu">%1$s installed</string>
     <string name="eklenti_kurulamadi">Could not install the plugin: %1$s</string>
     <string name="eklenti_paket_gecersiz">This is not a valid plugin package. Problem: %1$s</string>
-    <string name="eklenti_degil">Це не плагін NVMA.</string>
+    <string name="eklenti_degil">Це не плагін Lightning.</string>
     <string name="eklenti_surum_yeni">This plugin needs a newer version of the app (version code %1$d or later).</string>
     <string name="eklenti_betik_calistir">Запустити сценарій</string>
     <string name="eklenti_etkinlestir">Увімкнути</string>
@@ -2396,13 +2395,13 @@
     <string name="store_tab_installed">Встановлені додатки</string>
     <string name="store_action_install">Встановити</string>
     <string name="store_disclaimer_title">Магазин плагінів: спочатку прочитайте це</string>
-    <string name="store_disclaimer_intro">Плагіни запускаються всередині NVMA з повними привілеями. Плагін, який ви встановлюєте, може:</string>
+    <string name="store_disclaimer_intro">Плагіни запускаються всередині Lightning з повними привілеями. Плагін, який ви встановлюєте, може:</string>
     <string name="store_disclaimer_risk_1">Він може читати все на вашому екрані, включно з вашими повідомленнями, паролями, реквізитами банків і карток.</string>
     <string name="store_disclaimer_risk_2">Він може натискати, вводити, відкривати та закривати програми, надсилати повідомлення та здійснювати дзвінки від вашого імені.</string>
     <string name="store_disclaimer_risk_3">Він може надсилати прочитане в інші місця через Інтернет.</string>
-    <string name="store_disclaimer_risk_4">Він може змінити або заглушити те, що читає NVMA. Несправний плагін може спричинити неочікувану поведінку програми зчитування з екрана, уповільнити роботу або стати непридатною для використання.</string>
+    <string name="store_disclaimer_risk_4">Він може змінити або заглушити те, що читає Lightning. Несправний плагін може спричинити неочікувану поведінку програми зчитування з екрана, уповільнити роботу або стати непридатною для використання.</string>
     <string name="store_disclaimer_risk_5">Це може використовувати ваш акумулятор і резерв даних.</string>
-    <string name="store_disclaimer_liability">Встановлюючи плагін, ви приймаєте, що відповідальність за будь-які проблеми, які він може спричинити, належить вам і автору плагіна. Це включає втрату даних, витік особистої інформації, фінансові збитки, а також неправильну роботу телефону чи програми зчитування з екрана. Розробник NVMA не несе відповідальності за ці проблеми.</string>
+    <string name="store_disclaimer_liability">Встановлюючи плагін, ви приймаєте, що відповідальність за будь-які проблеми, які він може спричинити, належить вам і автору плагіна. Це включає втрату даних, витік особистої інформації, фінансові збитки, а також неправильну роботу телефону чи програми зчитування з екрана. Розробник Lightning не несе відповідальності за ці проблеми.</string>
     <string name="store_disclaimer_advice">Встановлюйте плагіни лише від авторів, яких ви знаєте та яким довіряєте. Перед установкою ви можете прочитати опис плагіна та перевірити його код за допомогою дії Переглянути джерело.</string>
     <string name="store_disclaimer_remedy">Якщо плагін викликає проблеми, ви можете вимкнути або видалити його на екрані плагінів.</string>
     <string name="store_disclaimer_accept_check">Я прочитав ці ризики та приймаю відповідальність</string>
@@ -2455,7 +2454,7 @@
     <string name="store_disabled">%1$s вимкнено</string>
     <string name="store_refreshing">Оновлення списку</string>
     <string name="store_refreshed">Список оновлено</string>
-    <string name="store_requires_version">Потрібен NVMA %1$d або пізнішої версії</string>
+    <string name="store_requires_version">Потрібен Lightning %1$d або пізнішої версії</string>
     <string name="store_detail_author">Автор: %1$s</string>
     <string name="store_detail_owner">Власник GitHub: %1$s</string>
     <string name="store_detail_installed">Встановлена ​​версія: %1$s</string>
@@ -2463,7 +2462,7 @@
     <string name="store_detail_changelog">Що нового: %1$s</string>
     <string name="store_detail_size">Розмір: %1$s</string>
     <string name="store_downloads">Завантаження: %1$s</string>
-    <string name="store_detail_min_version">Мінімальна версія NVMA: %1$d</string>
+    <string name="store_detail_min_version">Мінімальна версія Lightning: %1$d</string>
     <string name="store_detail_languages">Мови: %1$s</string>
     <string name="store_detail_not_in_store">Встановлено вручну, не в магазині</string>
     <string name="store_menu_refresh">Оновити список</string>
@@ -2477,7 +2476,7 @@
     <string name="store_updated_to">%1$s оновлено до версії %2$s</string>
     <string name="store_auto_update_failed">Не вдалося оновити плагін</string>
     <string name="store_updates_failed_list">Помилка: %s</string>
-    <string name="store_disclaimer_no_review">NVMA не переглядає та не перевіряє код доповнень. Авторів схвалено, коли вони публікують уперше, але це не означає, що доповнення безпечне.</string>
+    <string name="store_disclaimer_no_review">Lightning не переглядає та не перевіряє код доповнень. Авторів схвалено, коли вони публікують уперше, але це не означає, що доповнення безпечне.</string>
     <string name="custom_action_gone">Ця дія більше не доступна</string>
     <string name="plugin_notification_reader_off">Програму зчитування з екрана вимкнено</string>
     <string name="plugin_notification_channel_quiet">%s (тихо)</string>
@@ -2653,8 +2652,8 @@
     <string name="title_pref_braille_display_typing">Введення з брайлівського дисплея</string>
     <string name="summary_pref_braille_display_typing">Як текст, набраний на дисплеї, потрапляє в текстове поле</string>
     <string name="braille_display_typing_auto">Автоматично</string>
-    <string name="braille_display_typing_keyboard">Брайлівська клавіатура NVMA</string>
-    <string name="bd_typing_enable_keyboard">Увімкніть брайлівську клавіатуру NVMA в налаштуваннях клавіатури</string>
+    <string name="braille_display_typing_keyboard">Брайлівська клавіатура Lightning</string>
+    <string name="bd_typing_enable_keyboard">Увімкніть брайлівську клавіатуру Lightning в налаштуваннях клавіатури</string>
     <string name="assistant_yes_keywords">так|підтвердити|ок</string>
     <string name="assistant_no_keywords">ні|скасувати</string>
     <string name="assistant_time_phrases">котра година|який час</string>
@@ -2766,4 +2765,9 @@
 </plurals>
 <string name="simple_edit_already_open">Просте редагування тексту вже відкрито</string>
 <string name="simple_edit_copy_failed">Не вдалося скопіювати текст</string>
+<string name="title_pref_ses_uyanik">Не давати аудіовиходу засинати</string>
+<string name="ses_uyanik_kisa">Ненадовго після мовлення</string>
+<string name="summary_pref_ses_uyanik">Деякі телефони переводять аудіовихід у режим сну, тому мовлення починається із затримкою після кожного свайпу. Ненадовго після мовлення: активний від дотику до 3 секунд після завершення мовлення. Завжди: поки використовується програма зчитування з екрана. Ніколи з вимкненим екраном, під час дзвінків або коли застосунок записує звук, тож голосові помічники й надалі вас чують.</string>
+<string name="title_pref_tim_durum_hilesi">Швидкий стан дотику (експериментально)</string>
+<string name="summary_pref_tim_durum_hilesi">Одразу оновлює стан дотику, не чекаючи на систему, як роблять деякі інші програми зчитування з екрана. Використовує прихований інтерфейс Android; вимкніть, якщо дотики чи жести працюють неправильно. Потрібне розширене розпізнавання жестів.</string>
 </resources>

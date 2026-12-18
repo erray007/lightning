@@ -3,7 +3,7 @@
     <string name="search_menu_title">Zoeken</string>
     <string name="status_bar_notification_info_overflow">999+</string>
     <string name="accessibility_pad_subtitle">Tik op een willekeurige plek op het scherm.</string>
-    <string name="accessibility_pad_title">NVMA-testpad</string>
+    <string name="accessibility_pad_title">Lightning-testpad</string>
     <string name="axis_character">Gedetailleerdheid ingesteld op Navigeren op teken.</string>
     <string name="axis_document">Per document navigeren</string>
     <string name="axis_heading">Per kop navigeren</string>
@@ -83,7 +83,7 @@
     <string name="label_dialog_title_edit">Label bewerken</string>
     <string name="label_dialog_title_remove">Label verwijderen</string>
     <string name="label_edit_dialog_text">Maak of bewerk labels voor aanpasbare items.</string>
-    <string name="label_manager_no_packages_message">Aangepaste labels worden hier weergegeven. Wanneer NVMA is ingeschakeld, maakt u een aangepast label door te tikken op een pictogram, knop of tabblad. Tik vervolgens met 3 vingers twee keer op het scherm en houdt dit vast.</string>
+    <string name="label_manager_no_packages_message">Aangepaste labels worden hier weergegeven. Wanneer Lightning is ingeschakeld, maakt u een aangepast label door te tikken op een pictogram, knop of tabblad. Tik vervolgens met 3 vingers twee keer op het scherm en houdt dit vast.</string>
     <string name="label_manager_package_title">Labels voor %1$s beheren</string>
     <string name="label_manager_summary_title">Aangepaste labels beheren</string>
     <string name="label_manager_timestamp_text">Laatst gewijzigd op %s</string>
@@ -170,10 +170,10 @@
     <string name="pad_two_finger_triple_tap">Tik drie keer met twee vingers.</string>
     <string name="pad_two_finger_triple_tap_summary">Statusbalkinformatie zoals tijd en datum, signaalsterkte, Bluetooth en batterijvoeding worden voorgelezen.</string>
     <string name="pad_two_finger_triple_tap_summary_china">Statusbalkinformatie zoals tijd en datum, signaalsterkte, Bluetooth en batterijvoeding worden voorgelezen.</string>
-    <string name="permission_labeling_desc">Deze app kan aangepaste labels die zijn uitgesproken door NVMA, openen, wijzigen en verwijderen.</string>
-    <string name="permission_labeling_label">Aangepaste labels NVMA beheren</string>
-    <string name="permission_talkback_desc">Deze app kan gebaren voor NVMA detecteren en gesproken feedback geven aan gebruikers.</string>
-    <string name="permission_talkback_label">Bediening NVMA</string>
+    <string name="permission_labeling_desc">Deze app kan aangepaste labels die zijn uitgesproken door Lightning, openen, wijzigen en verwijderen.</string>
+    <string name="permission_labeling_label">Aangepaste labels Lightning beheren</string>
+    <string name="permission_talkback_desc">Deze app kan gebaren voor Lightning detecteren en gesproken feedback geven aan gebruikers.</string>
+    <string name="permission_talkback_label">Bediening Lightning</string>
     <string name="pref_keyboard_shortcut_title">Sneltoetsen</string>
     <string name="pref_keyboard_shortcut_summary">Bekijk en wijzig wat elke toetscombinatie doet, inclusief vaste systeemsneltoetsen die niet opnieuw kunnen worden toegewezen</string>
     <string name="pref_keycombo_shortcut_context_function_updown_summary">Wijzig de instelling voor de momenteel geselecteerde optie van het Snelmenu.</string>
@@ -251,12 +251,12 @@ stand"</string>
     <string name="summary_pref_context_menu_setting">Selecteer functies en instellingen die worden weergegeven wanneer u naar links of rechts veegt met 3 vingers.</string>
     <string name="summary_pref_hw_double_tap">Lees de toetsnaam hardop voor wanneer hierop wordt gedrukt. Druk twee keer om de toets te gebruiken.</string>
     <string name="summary_pref_intonation">Stel gesproken feedback in om een andere toonhoogte te gebruiken wanneer u tekst invoert met het toetsenbord.</string>
-    <string name="summary_pref_pad_category_summary">Oefen NVMA-gebaren op het testpad.</string>
+    <string name="summary_pref_pad_category_summary">Oefen Lightning-gebaren op het testpad.</string>
     <string name="summary_pref_phonetic_letters">Als u letters voorleest, gebruikt u het overeenkomstige woord uit het fonetische alfabet in plaats van de naam van de letter.</string>
     <string name="summary_pref_proximity">Spraakfeedback dempen wanneer nabijheidssensor wordt afgedekt.</string>
     <string name="summary_pref_shake_to_read_threshold">Schud uw telefoon om tekst doorlopend te laten voorlezen.</string>
     <string name="summary_pref_speak_screenoff">Lees meldingen hardop voor terwijl het scherm uit is.</string>
-    <string name="summary_pref_use_audio_focus">Verminder het volume van andere audio terwijl NVMA hardop voorleest.</string>
+    <string name="summary_pref_use_audio_focus">Verminder het volume van andere audio terwijl Lightning hardop voorleest.</string>
     <string name="summary_pref_wrap_around">Wanneer u het laatste item bereikt, wordt verdergegaan met het eerste item</string>
     <string name="title_pref_scroll_page_at_list_end">Van pagina wisselen aan het einde van de inhoud</string>
     <string name="summary_pref_scroll_page_at_list_end">Wanneer de inhoud niet verder kan scrollen, wordt de pagina of het tabblad met die inhoud gescrold</string>
@@ -400,9 +400,8 @@ stand"</string>
     <string name="talkback_noti_summary">Tik om naar toegankelijkheidsinstellingen te gaan.</string>
     <string name="talkback_off">%s uit</string>
     <string name="talkback_on">%s aan</string>
-    <string name="talkback_preferences_title">Instellingen NVMA</string>
+    <string name="talkback_preferences_title">Instellingen Lightning</string>
     <string name="talkback_service_description">Hoor gesproken feedback die bijvoorbeeld aangeeft wat u op elk scherm kunt doen. Tik op items om deze te selecteren en te horen waarvoor ze dienen. Tik twee keer op een item om de samenhangende actie uit te voeren. Scrol met 2 vingers.</string>
-    <string name="talkback_title">Non Visual Mobile Access</string>
     <string name="template_alert_dialog_template">Waarschuwing %s</string>
     <string name="template_button">Knop %1$s</string>
     <string name="template_capital_letter">Hoofdletter %s</string>
@@ -521,8 +520,8 @@ stand"</string>
     <string name="value_volume_75_percent">75% mediavolume</string>
     <string name="value_volume_n_percent">%s van mediavolume</string>
     <string name="vibration_context_string">Feedback trilsignaal</string>
-    <string name="warning_notification_text">NVMA ingeschakeld. Gesproken feedback is nu beschikbaar.</string>
-    <string name="wraning_notification_text_for_dream">NVMA ingeschakeld. Druk snel tegelijk op de toetsen Volume omhoog en Aan/uit en laat los om dit uit te schakelen.</string>
+    <string name="warning_notification_text">Lightning ingeschakeld. Gesproken feedback is nu beschikbaar.</string>
+    <string name="wraning_notification_text_for_dream">Lightning ingeschakeld. Druk snel tegelijk op de toetsen Volume omhoog en Aan/uit en laat los om dit uit te schakelen.</string>
     <string name="custom_action_activate">Activeren</string>
     <string name="one_finger_gestures_title">1 vinger</string>
     <string name="two_finger_gestures_title">2 vingers</string>
@@ -594,8 +593,8 @@ stand"</string>
     <string name="context_menu_setting_store">context_menu_setting_store</string>
     <string name="cursor_color_string">@string/title_pref_cursor_color</string>
     <string name="custom_action_context_string">Aangepaste actie</string>
-    <string name="dialog_message_suspend_talkback">Weet je het zeker? Je apparaat geeft geen feedback meer en Verkennen via aanraking wordt uitgeschakeld. Je kunt TalkBack hervatten vanuit de meldingen, door terug te keren naar het vergrendelscherm, of via de snelkoppeling met de volumeknop.</string>
-    <string name="dialog_title_suspend_talkback">TalkBack onderbreken?</string>
+    <string name="dialog_message_suspend_talkback">Weet je het zeker? Je apparaat geeft geen feedback meer en Verkennen via aanraking wordt uitgeschakeld. Je kunt Lightning hervatten vanuit de meldingen, door terug te keren naar het vergrendelscherm, of via de snelkoppeling met de volumeknop.</string>
+    <string name="dialog_title_suspend_talkback">Lightning onderbreken?</string>
     <string name="dim_screen_timer">%1$d:%2$s</string>
     <string name="focus_on_speech_context_string">@string/title_pref_use_audio_focus</string>
     <string name="global_context_menu_title">Algemeen contextmenu</string>
@@ -622,7 +621,7 @@ stand"</string>
     <string name="keycombo_menu_global_home">Home</string>
     <string name="keycombo_menu_global_notifications">Notifications</string>
     <string name="keycombo_menu_global_recent">Recente apps</string>
-    <string name="keycombo_menu_global_suspend">TalkBack pauzeren</string>
+    <string name="keycombo_menu_global_suspend">Lightning pauzeren</string>
     <string name="keycombo_menu_granularity_decrease">Vorige navigatie-instelling</string>
     <string name="keycombo_menu_granularity_increase">Volgende navigatie-instelling</string>
     <string name="keycombo_menu_navigate_first">Naar het eerste item gaan</string>
@@ -669,7 +668,7 @@ stand"</string>
     <string name="keycombo_shortcut_speak_statusbar_info">keycombo_shortcut_speak_statusbar_info</string>
     <string name="keycombo_unassigned">Niet toegewezen</string>
     <string name="keys_feedback_context_string">@string/title_pref_hw_double_tap</string>
-    <string name="label_talkback_context_menu">Algemeen contextmenu van TalkBack</string>
+    <string name="label_talkback_context_menu">Algemeen contextmenu van Lightning</string>
     <string name="local_context_menu_title">Lokaal contextmenu</string>
     <string name="logging_help_chaging_granularity_page">4953</string>
     <string name="logging_help_editing_text_page">4954</string>
@@ -717,13 +716,13 @@ stand"</string>
     <string name="logging_settings_quick_menu_event_speech_rate">4924</string>
     <string name="logging_settings_quick_menu_event_vibration_feedback">4931</string>
     <string name="logging_settings_quick_menu_page">4922</string>
-    <string name="message_resume_keyguard">Je kunt TalkBack hervatten vanuit het meldingenpaneel of door terug te keren naar het vergrendelscherm.</string>
-    <string name="message_resume_manual">Je kunt TalkBack hervatten vanuit het meldingenpaneel.</string>
-    <string name="message_resume_screen_on">Je kunt TalkBack hervatten vanuit het meldingenpaneel of door het scherm in te schakelen.</string>
+    <string name="message_resume_keyguard">Je kunt Lightning hervatten vanuit het meldingenpaneel of door terug te keren naar het vergrendelscherm.</string>
+    <string name="message_resume_manual">Je kunt Lightning hervatten vanuit het meldingenpaneel.</string>
+    <string name="message_resume_screen_on">Je kunt Lightning hervatten vanuit het meldingenpaneel of door het scherm in te schakelen.</string>
     <string name="notification_message_talkback_gestures_changed">Tik om wijzigingen aan toegankelijkheidsgebaren te bekijken</string>
     <string name="notification_message_talkback_suspended">Tik om te hervatten</string>
-    <string name="notification_title_talkback_gestures_changed">TalkBack-gebaren gewijzigd</string>
-    <string name="notification_title_talkback_suspended">TalkBack is onderbroken</string>
+    <string name="notification_title_talkback_gestures_changed">Lightning-gebaren gewijzigd</string>
+    <string name="notification_title_talkback_suspended">Lightning is onderbroken</string>
     <string name="override_keycombo">Toets al in gebruik</string>
     <string name="override_keycombo_message_two_params">"Deze toetsencombinatie wordt gebruikt voor de actie \'%1$s\'. Wil je deze wissen en de snelkoppeling toewijzen aan \'%2$s\'?"</string>
     <string name="pad_finger_triple_tap_summary">Inzoomen in Google</string>
@@ -760,9 +759,9 @@ stand"</string>
     <string name="resume_screen_on">SCREEN_ON</string>
     <string name="screen_brightness_restored">Schermhelderheid hersteld</string>
     <string name="screen_dimmed">Scherm gedimd</string>
-    <string name="screen_dimming_exit_instruction_line1">De TalkBack-toegankelijkheidsservice heeft het scherm gedimd.</string>
+    <string name="screen_dimming_exit_instruction_line1">De Lightning-toegankelijkheidsservice heeft het scherm gedimd.</string>
     <string name="screen_dimming_exit_instruction_line2">Maak dit ongedaan door de toetsen Volume omhoog en Volume omlaag drie keer snel tegelijk in te drukken.</string>
-    <string name="screen_dimming_exit_instruction_line3">Het dimmen van het scherm kan worden geregeld via de TalkBack-instellingen.</string>
+    <string name="screen_dimming_exit_instruction_line3">Het dimmen van het scherm kan worden geregeld via de Lightning-instellingen.</string>
     <string name="seek_control_context_string">Schuifregelaar</string>
     <string name="shortcut_first_in_screen">Eerste item op het scherm focussen</string>
     <string name="shortcut_last_in_screen">Laatste item op het scherm focussen</string>
@@ -787,19 +786,19 @@ stand"</string>
     <string name="shortcut_talkback_breakout">Algemeen contextmenu openen</string>
     <string name="show_suspend_warning_label">Deze waarschuwing altijd tonen</string>
     <string name="summary_pref_web_scripts">Toegankelijkheidsgegevens voor webinhoud downloaden.</string>
-    <string name="talkback_built_in_gesture_change_details">"Deze versie van TalkBack bevat wijzigingen in de standaard toegankelijkheidsgebaren.
+    <string name="talkback_built_in_gesture_change_details">"Deze versie van Lightning bevat wijzigingen in de standaard toegankelijkheidsgebaren.
 
 Met het gebaar omhoog-dan-omlaag ga je naar het eerste item op het scherm, en met het gebaar omlaag-dan-omhoog ga je naar het laatste item.
 
 Het detailniveau van het voorlezen kan nu worden gewijzigd door een item te focussen en vervolgens een granulariteit te kiezen in het lokale contextmenu.
 
-Je kunt de acties die door deze gebaren worden uitgevoerd wijzigen in de TalkBack-instellingen."</string>
-    <string name="talkback_gesture_change_details">"Deze versie van TalkBack bevat wijzigingen in de standaard toegankelijkheidsgebaren. De acties die aan deze gebaren zijn gekoppeld, kunnen worden aangepast in de TalkBack-instellingen. Wanneer Verkennen via aanraking is ingeschakeld, kun je de volgende gebaren gebruiken om bepaalde acties uit te voeren.
+Je kunt de acties die door deze gebaren worden uitgevoerd wijzigen in de Lightning-instellingen."</string>
+    <string name="talkback_gesture_change_details">"Deze versie van Lightning bevat wijzigingen in de standaard toegankelijkheidsgebaren. De acties die aan deze gebaren zijn gekoppeld, kunnen worden aangepast in de Lightning-instellingen. Wanneer Verkennen via aanraking is ingeschakeld, kun je de volgende gebaren gebruiken om bepaalde acties uit te voeren.
 
 %1$s"</string>
     <string name="talkback_preferences_subtitle">Versie %1$s</string>
-    <string name="talkback_resumed">TalkBack hervat</string>
-    <string name="talkback_suspended">TalkBack onderbroken</string>
+    <string name="talkback_resumed">Lightning hervat</string>
+    <string name="talkback_suspended">Lightning onderbroken</string>
     <string name="tap_sensitivity_high">High</string>
     <string name="tap_sensitivity_low">Low</string>
     <string name="tap_sensitivity_lowest">Lowest</string>
@@ -883,8 +882,8 @@ Je kunt de acties die door deze gebaren worden uitgevoerd wijzigen in de TalkBac
     <string name="pref_general_app_language_title">Apptaal</string>
     <string name="pref_general_app_language_system">Systeemstandaard</string>
     <string name="title_pref_night_mode">Thema</string>
-    <string name="title_pref_dim_bright_on_start">Helder scherm bij starten van NVMA</string>
-    <string name="summary_pref_dim_bright_on_start">Donker scherm wordt uitgeschakeld telkens wanneer NVMA start, ook na het herstarten van de telefoon. Je kunt het nog steeds via het menu inschakelen.</string>
+    <string name="title_pref_dim_bright_on_start">Helder scherm bij starten van Lightning</string>
+    <string name="summary_pref_dim_bright_on_start">Donker scherm wordt uitgeschakeld telkens wanneer Lightning start, ook na het herstarten van de telefoon. Je kunt het nog steeds via het menu inschakelen.</string>
     <string name="pref_general_accessibility_settings_title">Toegankelijkheidsinstellingen</string>
     <string name="pref_general_accessibility_settings_summary">Systeeminstellingen voor toegankelijkheid openen</string>
     <string name="pref_general_app_info_title">App-info</string>
@@ -1673,7 +1672,7 @@ Je kunt de acties die door deze gebaren worden uitgevoerd wijzigen in de TalkBac
     <string name="braille_first_line">Eerste regel</string>
     <string name="braille_hold_title_multi_fmt">Houd punten %1$s vast</string>
     <string name="braille_hold_title_single_fmt">Houd punt %1$s vast</string>
-    <string name="braille_ime_label">NVMA-brailletoetsenbord</string>
+    <string name="braille_ime_label">Lightning-brailletoetsenbord</string>
     <string name="braille_keyboard_closed">Toetsenbord gesloten</string>
     <string name="braille_keyboard_ready">Brailletoetsenbord gereed</string>
     <string name="braille_lang_ar_g1">Arabisch Graad 1</string>
@@ -1913,8 +1912,8 @@ Je kunt de acties die door deze gebaren worden uitgevoerd wijzigen in de TalkBac
     <string name="shortcut_clear_edit_text">Tekstveld wissen</string>
     <string name="title_pref_scroll_position">Scroll positie aankondigen</string>
     <string name="summary_pref_scroll_position">Terwijl u een lijst scrolt, kunt u zeggen welke items op het scherm staan, zoals \"items 10 tot 15 van 25 weergeven\".</string>
-    <string name="telegram_group_turkiye">NVMA-gebruikers - officiële Turkiye-groep</string>
-    <string name="telegram_group_global">NVMA - officiële wereldwijde groep</string>
+    <string name="telegram_group_turkiye">Lightning-gebruikers - officiële Turkiye-groep</string>
+    <string name="telegram_group_global">Lightning - officiële wereldwijde groep</string>
     <string name="pref_play_store_title">Bekijken in Google Play</string>
     <string name="pref_play_store_summary">Opent de Google Play-pagina van deze app om te controleren op updates, te beoordelen of te delen met anderen</string>
     <string name="title_pref_fast_swipe">Snelle veegbeweging</string>
@@ -2350,7 +2349,7 @@ Je kunt de acties die door deze gebaren worden uitgevoerd wijzigen in de TalkBac
     <string name="eklenti_izin_microphone">Microfoon</string>
     <string name="eklenti_izin_desteklenmiyor">Niet-ondersteunde machtiging: %1$s</string>
     <string name="eklenti_izin_sor">%1$s wil: %2$s. Toestaan?</string>
-    <string name="eklenti_izin_ayarlar">De machtiging is geblokkeerd. De app-instellingen van NVMA openen?</string>
+    <string name="eklenti_izin_ayarlar">De machtiging is geblokkeerd. De app-instellingen van Lightning openen?</string>
     <string name="eklenti_magaza_izin_sor">Deze plugin kan het volgende: %1$s. Installeren?</string>
     <string name="eklenti_ceviri_bozuk">Het vertaalbestand %1$s kon niet worden gelezen en wordt genegeerd.</string>
     <string name="eklenti_guvenlik_uyarisi">Deze plug-in kan alles op je telefoon doen: het scherm lezen, toegang krijgen tot internet en namens jou aanraken. Installeer het alleen van bronnen die u vertrouwt.</string>
@@ -2358,7 +2357,7 @@ Je kunt de acties die door deze gebaren worden uitgevoerd wijzigen in de TalkBac
     <string name="eklenti_kuruldu">%1$s installed</string>
     <string name="eklenti_kurulamadi">Could not install the plugin: %1$s</string>
     <string name="eklenti_paket_gecersiz">This is not a valid plugin package. Problem: %1$s</string>
-    <string name="eklenti_degil">Dit is geen NVMA-plug-in.</string>
+    <string name="eklenti_degil">Dit is geen Lightning-plug-in.</string>
     <string name="eklenti_surum_yeni">This plugin needs a newer version of the app (version code %1$d or later).</string>
     <string name="eklenti_betik_calistir">Een script uitvoeren</string>
     <string name="eklenti_etkinlestir">Inschakelen</string>
@@ -2445,9 +2444,9 @@ Je kunt de acties die door deze gebaren worden uitgevoerd wijzigen in de TalkBac
     <string name="store_auto_update_off">Automatische plug-in-updates uitgeschakeld</string>
     <string name="store_updates_channel">Plug-in-updates</string>
     <string name="store_auto_update_failed">Plugin-updates zijn mislukt</string>
-    <string name="store_disclaimer_intro">Plug-ins draaien binnen NVMA met volledige rechten. Een plug-in die u installeert, kan het volgende doen:</string>
-    <string name="store_disclaimer_risk_4">Het kan veranderen of stilleggen wat NVMA leest. Een defecte plug-in kan ervoor zorgen dat de schermlezer zich onverwacht gedraagt, langzamer gaat werken of onbruikbaar wordt.</string>
-    <string name="store_disclaimer_liability">Door een plug-in te installeren, aanvaardt u dat de verantwoordelijkheid voor elk probleem dat deze kan veroorzaken, bij u en de auteur van de plug-in ligt. Dit omvat gegevensverlies, het lekken van persoonlijke gegevens, financieel verlies en het niet goed werken van uw telefoon of schermlezer. De NVMA-ontwikkelaar kan niet verantwoordelijk worden gehouden voor deze problemen.</string>
+    <string name="store_disclaimer_intro">Plug-ins draaien binnen Lightning met volledige rechten. Een plug-in die u installeert, kan het volgende doen:</string>
+    <string name="store_disclaimer_risk_4">Het kan veranderen of stilleggen wat Lightning leest. Een defecte plug-in kan ervoor zorgen dat de schermlezer zich onverwacht gedraagt, langzamer gaat werken of onbruikbaar wordt.</string>
+    <string name="store_disclaimer_liability">Door een plug-in te installeren, aanvaardt u dat de verantwoordelijkheid voor elk probleem dat deze kan veroorzaken, bij u en de auteur van de plug-in ligt. Dit omvat gegevensverlies, het lekken van persoonlijke gegevens, financieel verlies en het niet goed werken van uw telefoon of schermlezer. De Lightning-ontwikkelaar kan niet verantwoordelijk worden gehouden voor deze problemen.</string>
     <string name="store_disclaimer_advice">Installeer alleen plug-ins van auteurs die u kent en vertrouwt. Voordat u de plug-in installeert, kunt u de beschrijving van de plug-in lezen en de code inspecteren met de actie Bron bekijken.</string>
     <string name="store_disclaimer_dont_show">Laat dit bericht niet meer zien</string>
     <string name="store_row">%1$s, %2$s, %3$s, %4$s</string>
@@ -2465,7 +2464,7 @@ Je kunt de acties die door deze gebaren worden uitgevoerd wijzigen in de TalkBac
     <string name="store_skipped">Versie %1$s van %2$s wordt overgeslagen</string>
     <string name="store_enabled">%1$s ingeschakeld</string>
     <string name="store_disabled">%1$s uitgeschakeld</string>
-    <string name="store_requires_version">NVMA %1$d of hoger is vereist</string>
+    <string name="store_requires_version">Lightning %1$d of hoger is vereist</string>
     <string name="store_detail_author">Auteur: %1$s</string>
     <string name="store_detail_owner">GitHub-eigenaar: %1$s</string>
     <string name="store_detail_installed">Geïnstalleerde versie: %1$s</string>
@@ -2473,12 +2472,12 @@ Je kunt de acties die door deze gebaren worden uitgevoerd wijzigen in de TalkBac
     <string name="store_detail_changelog">Wat is er nieuw: %1$s</string>
     <string name="store_detail_size">Maat: %1$s</string>
     <string name="store_downloads">Downloads: %1$s</string>
-    <string name="store_detail_min_version">Minimale NVMA-versie: %1$d</string>
+    <string name="store_detail_min_version">Minimale Lightning-versie: %1$d</string>
     <string name="store_detail_languages">Talen: %1$s</string>
     <string name="store_auto_update_warning">Updates worden geïnstalleerd zonder dat u erom vraagt. Als het account van een auteur wordt overgenomen, kan er ook ongevraagd een schadelijke versie worden geïnstalleerd.</string>
     <string name="store_updated_to">%1$s bijgewerkt naar versie %2$s</string>
     <string name="store_updates_failed_list">Mislukt: %s</string>
-    <string name="store_disclaimer_no_review">NVMA beoordeelt of inspecteert de code van add-ons niet. Auteurs worden goedgekeurd wanneer ze voor de eerste keer publiceren, maar dat betekent niet dat een add-on veilig is.</string>
+    <string name="store_disclaimer_no_review">Lightning beoordeelt of inspecteert de code van add-ons niet. Auteurs worden goedgekeurd wanneer ze voor de eerste keer publiceren, maar dat betekent niet dat een add-on veilig is.</string>
     <string name="custom_action_gone">Deze actie is niet langer beschikbaar</string>
     <string name="plugin_notification_reader_off">Schermlezer staat uit</string>
     <string name="plugin_notification_channel_quiet">%s (stil)</string>
@@ -2650,8 +2649,8 @@ Je kunt de acties die door deze gebaren worden uitgevoerd wijzigen in de TalkBac
     <string name="title_pref_braille_display_typing">Typen vanaf de brailleleesregel</string>
     <string name="summary_pref_braille_display_typing">Hoe tekst die op de leesregel wordt getypt in het tekstveld komt</string>
     <string name="braille_display_typing_auto">Automatisch</string>
-    <string name="braille_display_typing_keyboard">NVMA-brailletoetsenbord</string>
-    <string name="bd_typing_enable_keyboard">Zet het NVMA-brailletoetsenbord aan in de toetsenbordinstellingen</string>
+    <string name="braille_display_typing_keyboard">Lightning-brailletoetsenbord</string>
+    <string name="bd_typing_enable_keyboard">Zet het Lightning-brailletoetsenbord aan in de toetsenbordinstellingen</string>
     <string name="assistant_yes_keywords">ja|bevestig|oké</string>
     <string name="assistant_no_keywords">nee|annuleer|stop</string>
     <string name="assistant_time_phrases">hoe laat|hoe laat is het|tijd</string>
@@ -2761,4 +2760,9 @@ Je kunt de acties die door deze gebaren worden uitgevoerd wijzigen in de TalkBac
 </plurals>
 <string name="simple_edit_already_open">Eenvoudig tekst bewerken is al geopend</string>
 <string name="simple_edit_copy_failed">De tekst kon niet worden gekopieerd</string>
+<string name="title_pref_ses_uyanik">Audio-uitvoer wakker houden</string>
+<string name="ses_uyanik_kisa">Kort na spraak</string>
+<string name="summary_pref_ses_uyanik">Sommige telefoons laten de audio-uitvoer slapen, waardoor spraak na elke veeg te laat begint. Kort na spraak: wakker vanaf een aanraking tot 3 seconden na de spraak. Altijd: zolang de schermlezer wordt gebruikt. Nooit met het scherm uit, tijdens gesprekken of als een app opneemt, zodat spraakassistenten je blijven horen.</string>
+<string name="title_pref_tim_durum_hilesi">Snelle aanraakstatus (experimenteel)</string>
+<string name="summary_pref_tim_durum_hilesi">Werkt de aanraakstatus meteen bij in plaats van op het systeem te wachten, zoals sommige andere schermlezers doen. Gebruikt een verborgen Android-interface; zet dit uit als aanrakingen of gebaren niet goed werken. Vereist geavanceerde gebarendetectie.</string>
 </resources>

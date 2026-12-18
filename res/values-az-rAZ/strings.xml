@@ -3,7 +3,7 @@
     <string name="search_menu_title">Axtarış</string>
     <string name="status_bar_notification_info_overflow">999+</string>
     <string name="accessibility_pad_subtitle">Ekranın istənilən yerində vur.</string>
-    <string name="accessibility_pad_title">NVMA test paneli</string>
+    <string name="accessibility_pad_title">Lightning test paneli</string>
     <string name="axis_character">Parçalanma dərəcəsi Simvola görə Naviqasiyaya quruldu.</string>
     <string name="axis_document">Sənədə görə naviqasiya et</string>
     <string name="axis_heading">İstiqamətə görə naviqasiya et</string>
@@ -86,7 +86,7 @@
     <string name="label_dialog_title_edit">Leybli redaktə et</string>
     <string name="label_dialog_title_remove">Leybli sil</string>
     <string name="label_edit_dialog_text">Fərdiləşdirilə bilən elementlər üçün leyb yaradın və redaktə edin.</string>
-    <string name="label_manager_no_packages_message">Fərdi leybllər burada görünəcək. NVMA yanılı olan zaman nişan, düymə və ya tab-vərəqə vurmaqla, sonra iki dəfə vurub 3 barmağınızı ekranın istənilən yerində saxlamaqla fərdi etiket yaradın.</string>
+    <string name="label_manager_no_packages_message">Fərdi leybllər burada görünəcək. Lightning yanılı olan zaman nişan, düymə və ya tab-vərəqə vurmaqla, sonra iki dəfə vurub 3 barmağınızı ekranın istənilən yerində saxlamaqla fərdi etiket yaradın.</string>
     <string name="label_manager_package_title">%1$s üçün Leyblləri İdarə et</string>
     <string name="label_manager_summary_title">Fərdi etiketləri idarə et</string>
     <string name="label_manager_timestamp_text">Son dəyişdirilən %s</string>
@@ -173,10 +173,10 @@
     <string name="pad_two_finger_triple_tap">İki barmağınla üç dəfə vur.</string>
     <string name="pad_two_finger_triple_tap_summary">Vaxt və tarix, siqnalın gücü, Bluetooth və batareya enerjisi kimi status panel məlumatı ucadan oxunacaq.</string>
     <string name="pad_two_finger_triple_tap_summary_china">Vaxt və tarix, siqnalın gücü, Bluetooth və batareya enerjisi kimi status panel məlumatı ucadan oxunacaq.</string>
-    <string name="permission_labeling_desc">Bu proqram NVMA tərəfindən deyilən leybllərə çıxa, dəyişə və silə bilər.</string>
-    <string name="permission_labeling_label">NVMA-nın fərdi leyblləri idarə et</string>
-    <string name="permission_talkback_desc">Bu proqram NVMA üçün jestləri silə və istifadəçilərə səsli rəy verə bilər.</string>
-    <string name="permission_talkback_label">NVMA idarə et</string>
+    <string name="permission_labeling_desc">Bu proqram Lightning tərəfindən deyilən leybllərə çıxa, dəyişə və silə bilər.</string>
+    <string name="permission_labeling_label">Lightning-in fərdi leyblləri idarə et</string>
+    <string name="permission_talkback_desc">Bu proqram Lightning üçün jestləri silə və istifadəçilərə səsli rəy verə bilər.</string>
+    <string name="permission_talkback_label">Lightning idarə et</string>
     <string name="pref_keyboard_shortcut_title">Klaviatura qısayolları</string>
     <string name="pref_keyboard_shortcut_summary">Hər düymə birləşməsinin nə etdiyinə baxın və dəyişin, yenidən təyin edilə bilməyən sabit sistem qısayolları da daxil olmaqla</string>
     <string name="pref_keycombo_shortcut_context_function_updown_summary">Hazırda seçilən Cəld menyu seçimi üçün parametri dəyişin.</string>
@@ -253,12 +253,12 @@
     <string name="summary_pref_context_menu_setting">3 barmaqla sola və ya sağa sürüşdürən zaman görünməli olan funksiya və parametrləri seçin.</string>
     <string name="summary_pref_hw_double_tap">Sıxılan zaman düymənin adını ucadan oxuyun. Düymədən istifadə etmək üçün iki dəfə vurun.</string>
     <string name="summary_pref_intonation">Mətni klaviatura ilə daxil edən zaman fərqli yerdən istifadə etmək üçün səsli rəyi qurun.</string>
-    <string name="summary_pref_pad_category_summary">Test panelində NVMA jestlərini sınayın.</string>
+    <string name="summary_pref_pad_category_summary">Test panelində Lightning jestlərini sınayın.</string>
     <string name="summary_pref_phonetic_letters">Hərfləri ucadan oxuyan zaman hərfin adı əvəzinə fonetik əlifbadan əlaqədar sözdən istifadə edin.</string>
     <string name="summary_pref_proximity">Təqribilik sensoru örtüləndə səsli əks-əlaqəni səssizləşdir.</string>
     <string name="summary_pref_shake_to_read_threshold">Ekrandakı mətni davamlı olaraq ucadan eşitmək üçün telefonu yelləyin.</string>
     <string name="summary_pref_speak_screenoff">Ekran sönülü olan zaman bildirişləri ucadan oxu.</string>
-    <string name="summary_pref_use_audio_focus">NVMA ucadan oxunan zaman digər audio səsi azalt.</string>
+    <string name="summary_pref_use_audio_focus">Lightning ucadan oxunan zaman digər audio səsi azalt.</string>
     <string name="summary_pref_wrap_around">Son elementə çatdıqda, ilk elementdən davam edir</string>
     <string name="title_pref_scroll_page_at_list_end">Məzmun bitəndə səhifəni çevir</string>
     <string name="summary_pref_scroll_page_at_list_end">Məzmun daha sürüşdürülə bilmədikdə, onu saxlayan səhifə və ya tab sürüşdürülür</string>
@@ -402,9 +402,8 @@
     <string name="talkback_noti_summary">Xüsusi imkanlar parametrlərinə keçmək üçün vurun.</string>
     <string name="talkback_off">%s sön</string>
     <string name="talkback_on">%s yan</string>
-    <string name="talkback_preferences_title">NVMA parametrləri</string>
+    <string name="talkback_preferences_title">Lightning parametrləri</string>
     <string name="talkback_service_description">Səsli rəy bildir. Məsələn, hər ekranda əlaqə yarada biləcəklərinizi dinləyin. Elementləri seçmək və nə olduqlarını eşitmək üçün onlara vurun. Əlaqədar əməliyyatı keçirmək üçün element üzərində iki dəfə vurun. 2 barmağınızla sürüşdürün.</string>
-    <string name="talkback_title">Non Visual Mobile Access</string>
     <string name="template_alert_dialog_template">Siqnal %s</string>
     <string name="template_button">%1$s düymə</string>
     <string name="template_capital_letter">Böyük %s</string>
@@ -523,8 +522,8 @@
     <string name="value_volume_75_percent">75% media səs</string>
     <string name="value_volume_n_percent">%s media səs</string>
     <string name="vibration_context_string">Titrəyişli əks-əlaqə</string>
-    <string name="warning_notification_text">NVMA yandı. Səsli əks əlaqə indi təmin edildi.</string>
-    <string name="wraning_notification_text_for_dream">NVMA yandırıldı. Söndürmək üçün Enerji və Yüksək səs düymələrinə tez vurub buraxın.</string>
+    <string name="warning_notification_text">Lightning yandı. Səsli əks əlaqə indi təmin edildi.</string>
+    <string name="wraning_notification_text_for_dream">Lightning yandırıldı. Söndürmək üçün Enerji və Yüksək səs düymələrinə tez vurub buraxın.</string>
     <string name="custom_action_activate">Aktivləşdirin</string>
     <string name="one_finger_gestures_title">1 barmaq</string>
     <string name="two_finger_gestures_title">2 barmaq</string>
@@ -577,8 +576,8 @@
     <string name="pref_general_app_language_title">Proqram dili</string>
     <string name="pref_general_app_language_system">Sistem standartı</string>
     <string name="title_pref_night_mode">Mövzu</string>
-    <string name="title_pref_dim_bright_on_start">NVMA başlayanda işıqlı ekran</string>
-    <string name="summary_pref_dim_bright_on_start">Tünd ekran NVMA hər dəfə başlayanda, o cümlədən telefon yenidən başladıldıqdan sonra söndürülür. Onu yenə də menyudan aça bilərsiniz.</string>
+    <string name="title_pref_dim_bright_on_start">Lightning başlayanda işıqlı ekran</string>
+    <string name="summary_pref_dim_bright_on_start">Tünd ekran Lightning hər dəfə başlayanda, o cümlədən telefon yenidən başladıldıqdan sonra söndürülür. Onu yenə də menyudan aça bilərsiniz.</string>
     <string name="pref_general_accessibility_settings_title">Əlçatanlıq parametrləri</string>
     <string name="pref_general_accessibility_settings_summary">Sistem əlçatanlıq parametrlərini açın</string>
     <string name="pref_general_app_info_title">Tətbiq məlumatı</string>
@@ -966,7 +965,7 @@
     <string name="assistant_only_simple">Təsvir modeli quraşdırılmayıb. Bu versiyada yalnız sadə işləri görə bilərəm: kontakta zəng etmək, zəngli saat qurmaq, tətbiq açmaq, saatı və batareya səviyyəsini demək.</string>
     <string name="assistant_send_button">Göndərin</string>
     <string name="assistant_time_is">Saat %1$s.</string>
-    <string name="assistant_title">NVMA Köməkçi</string>
+    <string name="assistant_title">Lightning Köməkçi</string>
     <string name="assistant_typing">Köməkçi yazır…</string>
     <string name="gemini_no_api_key">Gemini API düyməsi təyin edilməyib</string>
     <string name="gemini_no_focus">Fokuslanmış element yoxdur</string>
@@ -1250,7 +1249,7 @@
     <string name="braille_first_line">İlk sətir</string>
     <string name="braille_hold_title_multi_fmt">Nöqtələr %1$s basılı tut</string>
     <string name="braille_hold_title_single_fmt">Nöqtə %1$s basılı tut</string>
-    <string name="braille_ime_label">NVMA Brayl Klaviaturası</string>
+    <string name="braille_ime_label">Lightning Brayl Klaviaturası</string>
     <string name="braille_keyboard_closed">Klaviatura bağlandı</string>
     <string name="braille_keyboard_ready">Brayl klaviaturası hazırdır</string>
     <string name="braille_lang_ar_g1">Ərəb dili 1-ci dərəcə</string>
@@ -1490,8 +1489,8 @@
     <string name="shortcut_clear_edit_text">Mətn sahəsini təmizlə</string>
     <string name="title_pref_scroll_position">Kaydırma mövqeyini elan edin</string>
     <string name="summary_pref_scroll_position">Siyahıya baxarkən ekranda hansı maddələrin göründüyünü göstərin, məsələn\"10-dan 15-ə qədər 25-ə qədər maddələr göstərilir\".</string>
-    <string name="telegram_group_turkiye">NVMA istifadəçiləri - rəsmi Türkiyə qrupu</string>
-    <string name="telegram_group_global">NVMA - rəsmi qlobal qrup</string>
+    <string name="telegram_group_turkiye">Lightning istifadəçiləri - rəsmi Türkiyə qrupu</string>
+    <string name="telegram_group_global">Lightning - rəsmi qlobal qrup</string>
     <string name="pref_play_store_title">Google Play-də bax</string>
     <string name="pref_play_store_summary">Yeniləmələri yoxlamaq, qiymətləndirmək və ya başqaları ilə paylaşmaq üçün bu tətbiqin Google Play səhifəsini açır</string>
     <string name="title_pref_fast_swipe">Sürətli sürüşdürmə</string>
@@ -1548,8 +1547,8 @@
     <string name="context_menu_setting_store">context_menu_setting_store</string>
     <string name="cursor_color_string">@string/title_pref_cursor_color</string>
     <string name="custom_action_context_string">Fərdi fəaliyyət</string>
-    <string name="dialog_message_suspend_talkback">əminsən? Cihazınız rəy bildirməyəcək və Toxunaraq Kəşf et funksiyası deaktiv ediləcək. Siz TalkBack-ni bildirişlərdən, kilid ekranına qayıtmaqla və ya səs səviyyəsi düyməsi qısayolu vasitəsilə davam etdirə bilərsiniz.</string>
-    <string name="dialog_title_suspend_talkback">TalkBack dayandırılsın?</string>
+    <string name="dialog_message_suspend_talkback">əminsən? Cihazınız rəy bildirməyəcək və Toxunaraq Kəşf et funksiyası deaktiv ediləcək. Siz Lightning-i bildirişlərdən, kilid ekranına qayıtmaqla və ya səs səviyyəsi düyməsi qısayolu vasitəsilə davam etdirə bilərsiniz.</string>
+    <string name="dialog_title_suspend_talkback">Lightning dayandırılsın?</string>
     <string name="dim_screen_timer">%1$d:%2$s</string>
     <string name="dolasim_oge_bulunamadi">Artıq yoxdur: %1$s</string>
     <string name="edge_gestures_title">Kənar sürüşmələri</string>
@@ -1579,7 +1578,7 @@
     <string name="keycombo_menu_global_home">Ev</string>
     <string name="keycombo_menu_global_notifications">Bildirişlər</string>
     <string name="keycombo_menu_global_recent">Ən son tətbiqlər</string>
-    <string name="keycombo_menu_global_suspend">TalkBack-ni dayandırın</string>
+    <string name="keycombo_menu_global_suspend">Lightning-i dayandırın</string>
     <string name="keycombo_menu_granularity_decrease">Əvvəlki naviqasiya parametri</string>
     <string name="keycombo_menu_granularity_increase">Növbəti naviqasiya parametri</string>
     <string name="keycombo_menu_navigate_first">Birinci elementə keçin</string>
@@ -1626,7 +1625,7 @@
     <string name="keycombo_shortcut_speak_statusbar_info">keycombo_shortcut_speak_statusbar_info</string>
     <string name="keycombo_unassigned">Təyin edilməyib</string>
     <string name="keys_feedback_context_string">@string/title_pref_hw_double_tap</string>
-    <string name="label_talkback_context_menu">TalkBack qlobal kontekst menyusu</string>
+    <string name="label_talkback_context_menu">Lightning qlobal kontekst menyusu</string>
     <string name="local_context_menu_title">Yerli kontekst menyusu</string>
     <string name="logging_help_chaging_granularity_page">4953</string>
     <string name="logging_help_editing_text_page">4954</string>
@@ -1676,17 +1675,17 @@
     <string name="logging_settings_quick_menu_page">4922</string>
     <string name="message_pref_typing_method_postfix">İstənilən vaxt yazmaq üçün split-tapdan da istifadə edə bilərsiniz. Bunu etmək üçün hər hansı düyməni seçmək üçün bir barmağınızı saxlayın və ekrana toxunmaq üçün digər barmağınızdan istifadə edin.</string>
     <string name="message_pref_typing_method_prefix">Yazarkən ən az gecikmə üçün \"Hər hansı düyməni seçmək üçün barmağınızı saxlayın, sonra qaldırın\" seçin</string>
-    <string name="message_resume_keyguard">Siz bildirişlər kölgəsindən və ya kilid ekranına qayıdaraq TalkBack-ni davam etdirə bilərsiniz.</string>
-    <string name="message_resume_manual">TalkBack-i bildirişlər kölgəsindən davam etdirə bilərsiniz.</string>
-    <string name="message_resume_screen_on">Siz bildirişlər kölgəsindən və ya ekranı yandırmaqla TalkBack-ni davam etdirə bilərsiniz.</string>
+    <string name="message_resume_keyguard">Siz bildirişlər kölgəsindən və ya kilid ekranına qayıdaraq Lightning-i davam etdirə bilərsiniz.</string>
+    <string name="message_resume_manual">Lightning-i bildirişlər kölgəsindən davam etdirə bilərsiniz.</string>
+    <string name="message_resume_screen_on">Siz bildirişlər kölgəsindən və ya ekranı yandırmaqla Lightning-i davam etdirə bilərsiniz.</string>
     <string name="nav_activation_direct">Birbaşa toxunun</string>
     <string name="nav_activation_double_tap">İki dəfə vurun</string>
     <string name="nav_activation_lift">Barmağı qaldırın</string>
     <string name="notification_message_talkback_gestures_changed">Əlçatımlılıq jestlərində edilən dəyişiklikləri nəzərdən keçirmək üçün toxunun</string>
     <string name="notification_message_talkback_suspended">Davam etmək üçün toxunun</string>
     <string name="notification_stream_default">Defolt (əsas mühərriki izləyin)</string>
-    <string name="notification_title_talkback_gestures_changed">TalkBack jestləri dəyişdirildi</string>
-    <string name="notification_title_talkback_suspended">TalkBack dayandırılıb</string>
+    <string name="notification_title_talkback_gestures_changed">Lightning jestləri dəyişdirildi</string>
+    <string name="notification_title_talkback_suspended">Lightning dayandırılıb</string>
     <string name="override_keycombo">Açar artıq istifadə olunur</string>
     <string name="override_keycombo_message_two_params">"Bu düymə kombinasiyası '%1$s' əməliyyatı üçün istifadə olunur. Onu təmizləmək və bu qısayolu "%2$s" üçün təyin etmək istəyirsiniz?"</string>
     <string name="pad_finger_triple_tap_summary">Google ilə böyüdülür</string>
@@ -1727,9 +1726,9 @@
     <string name="ringer_mode_needs_dnd_access">Zəngin səsini susdurmaq üçün \"Narahat Etməyin\" rejiminə giriş tələb olunur</string>
     <string name="screen_brightness_restored">Ekran parlaqlığı bərpa edildi</string>
     <string name="screen_dimmed">Ekran qaraldı</string>
-    <string name="screen_dimming_exit_instruction_line1">TalkBack əlçatanlıq xidməti ekranı tutqunlaşdırdı.</string>
+    <string name="screen_dimming_exit_instruction_line1">Lightning əlçatanlıq xidməti ekranı tutqunlaşdırdı.</string>
     <string name="screen_dimming_exit_instruction_line2">Səs artırma və azaltma düymələrini birlikdə üç dəfə tez basaraq geri qaytarın.</string>
-    <string name="screen_dimming_exit_instruction_line3">Ekranın qaralmasına TalkBack Parametrlərindən nəzarət etmək olar.</string>
+    <string name="screen_dimming_exit_instruction_line3">Ekranın qaralmasına Lightning Parametrlərindən nəzarət etmək olar.</string>
     <string name="seek_control_context_string">Nəzarət axtarın</string>
     <string name="selection_copied_length_format">%1$d simvolları kopyalandı</string>
     <string name="selection_copied_text_format">Kopyalandı: %1$s</string>
@@ -1927,19 +1926,19 @@
     <string name="symbol_currency_peso">Peso işarəsi</string>
     <string name="symbol_mathematical_left_angle_bracket">Riyazi sol bucaq mötərizəsi</string>
     <string name="symbol_mathematical_right_angle_bracket">Riyazi düzbucaqlı mötərizə</string>
-    <string name="talkback_built_in_gesture_change_details">"TalkBack-nin bu versiyası defolt əlçatanlıq jestlərinə dəyişiklikləri ehtiva edir.
+    <string name="talkback_built_in_gesture_change_details">"Lightning-in bu versiyası defolt əlçatanlıq jestlərinə dəyişiklikləri ehtiva edir.
 
 Yuxarı-sonra-aşağı jesti ekrandakı ilk elementə, aşağı-sonra yuxarı jesti isə sonuncu elementə keçməyə imkan verəcək.
 
 Oxu qranularlığı indi bir elementə fokuslanaraq, sonra yerli kontekst menyusundan qranularlığı seçməklə dəyişdirilə bilər.
 
-Bu jestlərin yerinə yetirdiyi hərəkətləri TalkBack Parametrlərində dəyişə bilərsiniz."</string>
-    <string name="talkback_gesture_change_details">"TalkBack-nin bu versiyası defolt əlçatımlılıq jestlərinə dəyişiklikləri ehtiva edir. Bu jestlərlə əlaqəli hərəkətlər TalkBack parametrlərində fərdiləşdirilə bilər. Toxunmaqla kəşf et aktiv olduqda, müəyyən hərəkətləri yerinə yetirmək üçün aşağıdakı jestlərdən istifadə edə bilərsiniz.
+Bu jestlərin yerinə yetirdiyi hərəkətləri Lightning Parametrlərində dəyişə bilərsiniz."</string>
+    <string name="talkback_gesture_change_details">"Lightning-in bu versiyası defolt əlçatımlılıq jestlərinə dəyişiklikləri ehtiva edir. Bu jestlərlə əlaqəli hərəkətlər Lightning parametrlərində fərdiləşdirilə bilər. Toxunmaqla kəşf et aktiv olduqda, müəyyən hərəkətləri yerinə yetirmək üçün aşağıdakı jestlərdən istifadə edə bilərsiniz.
 
 %1$s"</string>
     <string name="talkback_preferences_subtitle">%1$s versiyası</string>
-    <string name="talkback_resumed">TalkBack davam etdi</string>
-    <string name="talkback_suspended">TalkBack dayandırıldı</string>
+    <string name="talkback_resumed">Lightning davam etdi</string>
+    <string name="talkback_suspended">Lightning dayandırıldı</string>
     <string name="talking_clock_chime_pick_file">Fayllardan seçin</string>
     <string name="talking_clock_chime_pick_system">Sistem səsləri</string>
     <string name="talking_clock_chime_pick_title">Bildiriş səsini seçin</string>
@@ -2349,7 +2348,7 @@ Bu jestlərin yerinə yetirdiyi hərəkətləri TalkBack Parametrlərində dəyi
     <string name="eklenti_izin_microphone">Mikrofon</string>
     <string name="eklenti_izin_desteklenmiyor">Dəstəklənməyən icazə: %1$s</string>
     <string name="eklenti_izin_sor">%1$s plaqini bunu etmək istəyir: %2$s. İcazə verilsin?</string>
-    <string name="eklenti_izin_ayarlar">İcazə bloklanıb. NVMA-nın tətbiq ayarları açılsın?</string>
+    <string name="eklenti_izin_ayarlar">İcazə bloklanıb. Lightning-in tətbiq ayarları açılsın?</string>
     <string name="eklenti_magaza_izin_sor">Bu plaqin bunları edə biləcək: %1$s. Quraşdırılsın?</string>
     <string name="eklenti_ceviri_bozuk">%1$s tərcümə faylı oxuna bilmədi və nəzərə alınmayacaq.</string>
     <string name="eklenti_guvenlik_uyarisi">Bu plagin telefonunuzda hər şeyi edə bilər: ekranı oxuyun, internetə daxil olun və sizin adınıza toxunun. Onu yalnız etibar etdiyiniz mənbələrdən quraşdırın.</string>
@@ -2357,7 +2356,7 @@ Bu jestlərin yerinə yetirdiyi hərəkətləri TalkBack Parametrlərində dəyi
     <string name="eklenti_kuruldu">%1$s installed</string>
     <string name="eklenti_kurulamadi">Could not install the plugin: %1$s</string>
     <string name="eklenti_paket_gecersiz">This is not a valid plugin package. Problem: %1$s</string>
-    <string name="eklenti_degil">Bu NVMA əlavəsi deyil.</string>
+    <string name="eklenti_degil">Bu Lightning əlavəsi deyil.</string>
     <string name="eklenti_surum_yeni">This plugin needs a newer version of the app (version code %1$d or later).</string>
     <string name="eklenti_betik_calistir">Skript işlədin</string>
     <string name="eklenti_etkinlestir">Aktivləşdirin</string>
@@ -2444,9 +2443,9 @@ Bu jestlərin yerinə yetirdiyi hərəkətləri TalkBack Parametrlərində dəyi
     <string name="store_auto_update_off">Avtomatik plagin yeniləmələri deaktivdir</string>
     <string name="store_updates_channel">Plugin yeniləmələri</string>
     <string name="store_auto_update_failed">Plugin yeniləmələri uğursuz oldu</string>
-    <string name="store_disclaimer_intro">Pluginlər NVMA daxilində tam imtiyazlarla işləyir. Quraşdırdığınız plagin aşağıdakıları edə bilər:</string>
-    <string name="store_disclaimer_risk_4">O, NVMA oxuduqlarını dəyişdirə və ya susdura bilər. Qüsurlu plagin ekran oxuyucusunun gözlənilmədən davranmasına, yavaşlamasına və ya yararsız hala düşməsinə səbəb ola bilər.</string>
-    <string name="store_disclaimer_liability">Plugini quraşdırmaqla, onun səbəb ola biləcəyi hər hansı problemə görə məsuliyyəti qəbul edirsiniz ki, sizə və plaqinin müəllifinə aiddir. Buraya məlumat itkisi, şəxsi məlumatların sızması, maliyyə itkisi və telefonunuzun və ya ekran oxuyucunuzun düzgün işləməməsi daxildir. NVMA tərtibatçısı bu problemlərə görə məsuliyyət daşıya bilməz.</string>
+    <string name="store_disclaimer_intro">Pluginlər Lightning daxilində tam imtiyazlarla işləyir. Quraşdırdığınız plagin aşağıdakıları edə bilər:</string>
+    <string name="store_disclaimer_risk_4">O, Lightning oxuduqlarını dəyişdirə və ya susdura bilər. Qüsurlu plagin ekran oxuyucusunun gözlənilmədən davranmasına, yavaşlamasına və ya yararsız hala düşməsinə səbəb ola bilər.</string>
+    <string name="store_disclaimer_liability">Plugini quraşdırmaqla, onun səbəb ola biləcəyi hər hansı problemə görə məsuliyyəti qəbul edirsiniz ki, sizə və plaqinin müəllifinə aiddir. Buraya məlumat itkisi, şəxsi məlumatların sızması, maliyyə itkisi və telefonunuzun və ya ekran oxuyucunuzun düzgün işləməməsi daxildir. Lightning tərtibatçısı bu problemlərə görə məsuliyyət daşıya bilməz.</string>
     <string name="store_disclaimer_advice">Yalnız tanıdığınız və etibar etdiyiniz müəlliflərin plaginlərini quraşdırın. Quraşdırmadan əvvəl siz plaqinin təsvirini oxuya və mənbəyə baxmaq əməliyyatı ilə kodunu yoxlaya bilərsiniz.</string>
     <string name="store_disclaimer_dont_show">Bu mesajı bir daha göstərməyin</string>
     <string name="store_row">%1$s, %2$s, %3$s, %4$s</string>
@@ -2464,7 +2463,7 @@ Bu jestlərin yerinə yetirdiyi hərəkətləri TalkBack Parametrlərində dəyi
     <string name="store_skipped">%2$s-in %1$s versiyası atlanacaq</string>
     <string name="store_enabled">%1$s aktivdir</string>
     <string name="store_disabled">%1$s deaktiv edilib</string>
-    <string name="store_requires_version">NVMA %1$d və ya sonrakı tələb olunur</string>
+    <string name="store_requires_version">Lightning %1$d və ya sonrakı tələb olunur</string>
     <string name="store_detail_author">Müəllif: %1$s</string>
     <string name="store_detail_owner">GitHub sahibi: %1$s</string>
     <string name="store_detail_installed">Quraşdırılmış versiya: %1$s</string>
@@ -2472,12 +2471,12 @@ Bu jestlərin yerinə yetirdiyi hərəkətləri TalkBack Parametrlərində dəyi
     <string name="store_detail_changelog">Yeniliklər: %1$s</string>
     <string name="store_detail_size">Ölçü: %1$s</string>
     <string name="store_downloads">Endirmə: %1$s</string>
-    <string name="store_detail_min_version">Minimum NVMA versiyası: %1$d</string>
+    <string name="store_detail_min_version">Minimum Lightning versiyası: %1$d</string>
     <string name="store_detail_languages">Dillər: %1$s</string>
     <string name="store_auto_update_warning">Yeniləmələr sizdən soruşmadan quraşdırılacaq. Müəllifin hesabı ələ keçirilərsə, zərərli versiya da soruşmadan quraşdırıla bilər.</string>
     <string name="store_updated_to">%1$s %2$s versiyasına yeniləndi</string>
     <string name="store_updates_failed_list">Uğursuz: %s</string>
-    <string name="store_disclaimer_no_review">NVMA əlavələrin kodunu nəzərdən keçirmir və yoxlamır. Müəlliflər ilk dəfə dərc etdikdə təsdiqlənir, lakin bu, əlavənin təhlükəsiz olması demək deyil.</string>
+    <string name="store_disclaimer_no_review">Lightning əlavələrin kodunu nəzərdən keçirmir və yoxlamır. Müəlliflər ilk dəfə dərc etdikdə təsdiqlənir, lakin bu, əlavənin təhlükəsiz olması demək deyil.</string>
     <string name="custom_action_gone">Bu əməliyyat artıq əlçatan deyil</string>
     <string name="plugin_notification_reader_off">Ekran oxuyucusu söndürülüb</string>
     <string name="plugin_notification_channel_quiet">%s (sakit)</string>
@@ -2649,8 +2648,8 @@ Bu jestlərin yerinə yetirdiyi hərəkətləri TalkBack Parametrlərində dəyi
     <string name="title_pref_braille_display_typing">Brayl displeyindən yazma</string>
     <string name="summary_pref_braille_display_typing">Displeydə yazılan mətnin mətn sahəsinə necə çatdığı</string>
     <string name="braille_display_typing_auto">Avtomatik</string>
-    <string name="braille_display_typing_keyboard">NVMA brayl klaviaturası</string>
-    <string name="bd_typing_enable_keyboard">Klaviatura ayarlarında NVMA brayl klaviaturasını aktiv edin</string>
+    <string name="braille_display_typing_keyboard">Lightning brayl klaviaturası</string>
+    <string name="bd_typing_enable_keyboard">Klaviatura ayarlarında Lightning brayl klaviaturasını aktiv edin</string>
     <string name="assistant_yes_keywords">bəli|hə|təsdiq et|oldu</string>
     <string name="assistant_no_keywords">xeyr|yox|ləğv et|vaz keç</string>
     <string name="assistant_time_phrases">saat neçədir|saat neçə</string>
@@ -2760,4 +2759,9 @@ Bu jestlərin yerinə yetirdiyi hərəkətləri TalkBack Parametrlərində dəyi
 </plurals>
 <string name="simple_edit_already_open">Sadə mətn redaktəsi artıq açıqdır</string>
 <string name="simple_edit_copy_failed">Mətn kopyalana bilmədi</string>
+<string name="title_pref_ses_uyanik">Səs çıxışını oyaq saxla</string>
+<string name="ses_uyanik_kisa">Danışıqdan sonra qısa müddət</string>
+<string name="summary_pref_ses_uyanik">Bəzi telefonlar səs çıxışını yuxu rejiminə keçirir, buna görə hər sürüşdürmədən sonra danışıq gec başlayır. Danışıqdan sonra qısa müddət: toxunuşdan danışıq bitdikdən 3 saniyə sonraya qədər oyaq saxlanılır. Həmişə: ekran oxuyucusu istifadə olunarkən. Ekran sönülü olanda, zəng zamanı və ya bir tətbiq səs yazarkən heç vaxt işləmir, ona görə səsli köməkçilər sizi yenə eşidir.</string>
+<string name="title_pref_tim_durum_hilesi">Sürətli toxunma vəziyyəti (eksperimental)</string>
+<string name="summary_pref_tim_durum_hilesi">Toxunma vəziyyətini sistemi gözləmədən dərhal yeniləyir, bəzi digər ekran oxuyucularının etdiyi kimi. Android-in gizli interfeysindən istifadə edir; toxunuşlar və ya jestlər problem yaradarsa söndürün. Təkmil jest aşkarlanması tələb olunur.</string>
 </resources>

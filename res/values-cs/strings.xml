@@ -3,7 +3,7 @@
     <string name="search_menu_title">Hledat</string>
     <string name="status_bar_notification_info_overflow">999+</string>
     <string name="accessibility_pad_subtitle">Klepněte kdekoli na obrazovce.</string>
-    <string name="accessibility_pad_title">Testovací pad NVMA</string>
+    <string name="accessibility_pad_title">Testovací pad Lightning</string>
     <string name="axis_character">Zrnitost byla nastavena na Navigace podle znaku.</string>
     <string name="axis_document">Navigace podle dokumentu</string>
     <string name="axis_heading">Navigace podle nadpisu</string>
@@ -83,7 +83,7 @@
     <string name="label_dialog_title_edit">Upravit štítek</string>
     <string name="label_dialog_title_remove">Odebrat štítek</string>
     <string name="label_edit_dialog_text">Vytvořte nebo upravte štítky pro přizpůsobené položky.</string>
-    <string name="label_manager_no_packages_message">Zde se zobrazí vlastní štítky. Když je zapnutá funkce NVMA, vytvoříte vlastní štítek klepnutím na ikonu, tlačítko nebo kartu, a následným poklepáním a přidržením kdekoli na obrazovce třemi prsty.</string>
+    <string name="label_manager_no_packages_message">Zde se zobrazí vlastní štítky. Když je zapnutá funkce Lightning, vytvoříte vlastní štítek klepnutím na ikonu, tlačítko nebo kartu, a následným poklepáním a přidržením kdekoli na obrazovce třemi prsty.</string>
     <string name="label_manager_package_title">Správa štítků pro %1$s</string>
     <string name="label_manager_summary_title">Správa vlastních štítků</string>
     <string name="label_manager_timestamp_text">Poslední změna %s</string>
@@ -170,10 +170,10 @@
     <string name="pad_two_finger_triple_tap">Klepněte třikrát dvěma prsty.</string>
     <string name="pad_two_finger_triple_tap_summary">Nahlas budou přečteny informace ze stavového panelu, například čas a datum, intenzita signálu, Bluetooth a energie baterie.</string>
     <string name="pad_two_finger_triple_tap_summary_china">Nahlas budou přečteny informace ze stavového panelu, například čas a datum, intenzita signálu, Bluetooth a energie baterie.</string>
-    <string name="permission_labeling_desc">Aplikace může používat, upravovat a odstraňovat vlastní popisky vyslovené funkcí NVMA.</string>
-    <string name="permission_labeling_label">Správa přizpůsobených štítků NVMA</string>
-    <string name="permission_talkback_desc">Aplikace může detekovat gesta pro funkci NVMA a poskytovat uživatelům hlasovou zpětnou vazbu.</string>
-    <string name="permission_talkback_label">Ovládat NVMA</string>
+    <string name="permission_labeling_desc">Aplikace může používat, upravovat a odstraňovat vlastní popisky vyslovené funkcí Lightning.</string>
+    <string name="permission_labeling_label">Správa přizpůsobených štítků Lightning</string>
+    <string name="permission_talkback_desc">Aplikace může detekovat gesta pro funkci Lightning a poskytovat uživatelům hlasovou zpětnou vazbu.</string>
+    <string name="permission_talkback_label">Ovládat Lightning</string>
     <string name="pref_keyboard_shortcut_title">Klávesové zkratky</string>
     <string name="pref_keyboard_shortcut_summary">Zobrazte a změňte funkci každé klávesové zkratky, včetně pevných systémových zkratek, které nelze přeřadit</string>
     <string name="pref_keycombo_shortcut_context_function_updown_summary">Změňte nastavení pro aktuálně vybranou možnost Rychlého menu.</string>
@@ -250,12 +250,12 @@
     <string name="summary_pref_context_menu_setting">Zvolte funkce a nastavení, které se zobrazí při potažení doleva nebo doprava třemi prsty.</string>
     <string name="summary_pref_hw_double_tap">Přečte nahlas název stisknutého tlačítka. Tlačítko použijete dvojím stisknutím.</string>
     <string name="summary_pref_intonation">Nastavte hlasovou zpětnou vazbu tak, aby se během zadávání textu pomocí klávesnice použila jiná výška.</string>
-    <string name="summary_pref_pad_category_summary">Procvičte si gesta funkce NVMA na testovacím padu.</string>
+    <string name="summary_pref_pad_category_summary">Procvičte si gesta funkce Lightning na testovacím padu.</string>
     <string name="summary_pref_phonetic_letters">Při čtení písmen nahlas použijte místo názvu písmena odpovídající slovo z fonetické abecedy.</string>
     <string name="summary_pref_proximity">Hlasovou zpětnou vazbu ztlumíte zakrytím čidla přiblížení.</string>
     <string name="summary_pref_shake_to_read_threshold">Zatřeste telefonem, abyste slyšeli souvisle nahlas přečtený text na obrazovce.</string>
     <string name="summary_pref_speak_screenoff">Přečte nahlas oznámení při vypnutém displeji.</string>
-    <string name="summary_pref_use_audio_focus">Sníží hlasitost ostatního zvuku, když NVMA čte nahlas.</string>
+    <string name="summary_pref_use_audio_focus">Sníží hlasitost ostatního zvuku, když Lightning čte nahlas.</string>
     <string name="summary_pref_wrap_around">Když dojdete k poslední položce, pokračuje od první položky</string>
     <string name="title_pref_scroll_page_at_list_end">Na konci obsahu přejít na další stránku</string>
     <string name="summary_pref_scroll_page_at_list_end">Když už obsah nelze dále posouvat, posune se stránka nebo karta, která jej obsahuje</string>
@@ -399,9 +399,8 @@
     <string name="talkback_noti_summary">Klepnutím přejdete na nastavení usnadnění.</string>
     <string name="talkback_off">Funkce %s vypnuta</string>
     <string name="talkback_on">Funkce %s zapnuta</string>
-    <string name="talkback_preferences_title">Nastavení NVMA</string>
+    <string name="talkback_preferences_title">Nastavení Lightning</string>
     <string name="talkback_service_description">Získáte hlasovou zpětnou vazbu. Například uslyšíte, jaké jsou možné interakce na jednotlivých obrazovkách. Klepnutím na položky je vyberete a poslechnete si co jsou zač. Poklepáním na položku provedete související akci. Potáhněte 2 prsty.</string>
-    <string name="talkback_title">Non Visual Mobile Access</string>
     <string name="template_alert_dialog_template">Výstraha %s</string>
     <string name="template_button">Tlačítko %1$s</string>
     <string name="template_capital_letter">Velké %s</string>
@@ -520,8 +519,8 @@
     <string name="value_volume_75_percent">75 % hlas. média</string>
     <string name="value_volume_n_percent">%s hlasitosti média</string>
     <string name="vibration_context_string">Vibrační zpětná vazba</string>
-    <string name="warning_notification_text">Funkce NVMA je zapnutá. Nyní je poskytována hlasová zpětná vazba.</string>
-    <string name="wraning_notification_text_for_dream">Funkce NVMA je zapnutá. Chcete-li funkci vypnout, současně rychle stiskněte a uvolněte vypínač a tlačítko pro zvýšení hlasitosti.</string>
+    <string name="warning_notification_text">Funkce Lightning je zapnutá. Nyní je poskytována hlasová zpětná vazba.</string>
+    <string name="wraning_notification_text_for_dream">Funkce Lightning je zapnutá. Chcete-li funkci vypnout, současně rychle stiskněte a uvolněte vypínač a tlačítko pro zvýšení hlasitosti.</string>
     <string name="custom_action_activate">Aktivovat</string>
     <string name="one_finger_gestures_title">1 prst</string>
     <string name="two_finger_gestures_title">2 prsty</string>
@@ -593,8 +592,8 @@
     <string name="context_menu_setting_store">context_menu_setting_store</string>
     <string name="cursor_color_string">@string/title_pref_cursor_color</string>
     <string name="custom_action_context_string">Vlastní akce</string>
-    <string name="dialog_message_suspend_talkback">Jste si jisti? Vaše zařízení nebude poskytovat zpětnou vazbu a Prozkoumávání dotykem bude vypnuto. TalkBack můžete obnovit z oznámení, návratem na zamykací obrazovku nebo pomocí zkratky tlačítkem hlasitosti.</string>
-    <string name="dialog_title_suspend_talkback">Pozastavit TalkBack?</string>
+    <string name="dialog_message_suspend_talkback">Jste si jisti? Vaše zařízení nebude poskytovat zpětnou vazbu a Prozkoumávání dotykem bude vypnuto. Lightning můžete obnovit z oznámení, návratem na zamykací obrazovku nebo pomocí zkratky tlačítkem hlasitosti.</string>
+    <string name="dialog_title_suspend_talkback">Pozastavit Lightning?</string>
     <string name="dim_screen_timer">%1$d:%2$s</string>
     <string name="focus_on_speech_context_string">@string/title_pref_use_audio_focus</string>
     <string name="global_context_menu_title">Globální kontextová nabídka</string>
@@ -621,7 +620,7 @@
     <string name="keycombo_menu_global_home">Domovská obrazovka</string>
     <string name="keycombo_menu_global_notifications">Oznámení</string>
     <string name="keycombo_menu_global_recent">Nedávné aplikace</string>
-    <string name="keycombo_menu_global_suspend">Pozastavit TalkBack</string>
+    <string name="keycombo_menu_global_suspend">Pozastavit Lightning</string>
     <string name="keycombo_menu_granularity_decrease">Předchozí nastavení navigace</string>
     <string name="keycombo_menu_granularity_increase">Další nastavení navigace</string>
     <string name="keycombo_menu_navigate_first">Přejít na první položku</string>
@@ -668,7 +667,7 @@
     <string name="keycombo_shortcut_speak_statusbar_info">keycombo_shortcut_speak_statusbar_info</string>
     <string name="keycombo_unassigned">Nepřiřazeno</string>
     <string name="keys_feedback_context_string">@string/title_pref_hw_double_tap</string>
-    <string name="label_talkback_context_menu">Globální kontextová nabídka TalkBacku</string>
+    <string name="label_talkback_context_menu">Globální kontextová nabídka Lightningu</string>
     <string name="local_context_menu_title">Místní kontextová nabídka</string>
     <string name="logging_help_chaging_granularity_page">4953</string>
     <string name="logging_help_editing_text_page">4954</string>
@@ -716,13 +715,13 @@
     <string name="logging_settings_quick_menu_event_speech_rate">4924</string>
     <string name="logging_settings_quick_menu_event_vibration_feedback">4931</string>
     <string name="logging_settings_quick_menu_page">4922</string>
-    <string name="message_resume_keyguard">TalkBack můžete obnovit z panelu oznámení nebo návratem na zamykací obrazovku.</string>
-    <string name="message_resume_manual">TalkBack můžete obnovit z panelu oznámení.</string>
-    <string name="message_resume_screen_on">TalkBack můžete obnovit z panelu oznámení nebo zapnutím obrazovky.</string>
+    <string name="message_resume_keyguard">Lightning můžete obnovit z panelu oznámení nebo návratem na zamykací obrazovku.</string>
+    <string name="message_resume_manual">Lightning můžete obnovit z panelu oznámení.</string>
+    <string name="message_resume_screen_on">Lightning můžete obnovit z panelu oznámení nebo zapnutím obrazovky.</string>
     <string name="notification_message_talkback_gestures_changed">Klepnutím zkontrolujte změny gest přístupnosti</string>
     <string name="notification_message_talkback_suspended">Klepnutím obnovíte</string>
-    <string name="notification_title_talkback_gestures_changed">Gesta TalkBacku byla změněna</string>
-    <string name="notification_title_talkback_suspended">TalkBack je pozastaven</string>
+    <string name="notification_title_talkback_gestures_changed">Gesta Lightningu byla změněna</string>
+    <string name="notification_title_talkback_suspended">Lightning je pozastaven</string>
     <string name="override_keycombo">Klávesa se již používá</string>
     <string name="override_keycombo_message_two_params">"Tato kombinace kláves se používá pro akci '%1$s'. Chcete ji vymazat a přiřadit tuto zkratku akci '%2$s'?"</string>
     <string name="pad_finger_triple_tap_summary">Přiblížení v Google</string>
@@ -759,9 +758,9 @@
     <string name="resume_screen_on">SCREEN_ON</string>
     <string name="screen_brightness_restored">Jas obrazovky obnoven</string>
     <string name="screen_dimmed">Obrazovka ztlumena</string>
-    <string name="screen_dimming_exit_instruction_line1">Služba přístupnosti TalkBack ztlumila obrazovku.</string>
+    <string name="screen_dimming_exit_instruction_line1">Služba přístupnosti Lightning ztlumila obrazovku.</string>
     <string name="screen_dimming_exit_instruction_line2">Zrušte rychlým trojnásobným současným stisknutím tlačítek zvýšení a snížení hlasitosti.</string>
-    <string name="screen_dimming_exit_instruction_line3">Ztlumení obrazovky lze ovládat z Nastavení TalkBacku.</string>
+    <string name="screen_dimming_exit_instruction_line3">Ztlumení obrazovky lze ovládat z Nastavení Lightningu.</string>
     <string name="seek_control_context_string">Ovládání posuvníku</string>
     <string name="shortcut_first_in_screen">Zaměřit první položku na obrazovce</string>
     <string name="shortcut_last_in_screen">Zaměřit poslední položku na obrazovce</string>
@@ -786,19 +785,19 @@
     <string name="shortcut_talkback_breakout">Otevřít globální kontextovou nabídku</string>
     <string name="show_suspend_warning_label">Vždy zobrazit toto varování</string>
     <string name="summary_pref_web_scripts">Stáhnout data přístupnosti pro webový obsah.</string>
-    <string name="talkback_built_in_gesture_change_details">"Tato verze TalkBacku obsahuje změny výchozích gest přístupnosti.
+    <string name="talkback_built_in_gesture_change_details">"Tato verze Lightningu obsahuje změny výchozích gest přístupnosti.
 
 Gesto nahoru-pak-dolů vám umožní přejít na první položku na obrazovce a gesto dolů-pak-nahoru přejde na poslední položku.
 
 Podrobnost čtení lze nyní změnit zaměřením položky a následným výběrem podrobnosti z místní kontextové nabídky.
 
-Akce prováděné těmito gesty můžete změnit v Nastavení TalkBacku."</string>
-    <string name="talkback_gesture_change_details">"Tato verze TalkBacku obsahuje změny výchozích gest přístupnosti. Akce spojené s těmito gesty lze přizpůsobit v nastavení TalkBacku. Když je zapnuto Prozkoumávání dotykem, můžete pro provedení určitých akcí použít následující gesta.
+Akce prováděné těmito gesty můžete změnit v Nastavení Lightningu."</string>
+    <string name="talkback_gesture_change_details">"Tato verze Lightningu obsahuje změny výchozích gest přístupnosti. Akce spojené s těmito gesty lze přizpůsobit v nastavení Lightningu. Když je zapnuto Prozkoumávání dotykem, můžete pro provedení určitých akcí použít následující gesta.
 
 %1$s"</string>
     <string name="talkback_preferences_subtitle">Verze %1$s</string>
-    <string name="talkback_resumed">TalkBack obnoven</string>
-    <string name="talkback_suspended">TalkBack pozastaven</string>
+    <string name="talkback_resumed">Lightning obnoven</string>
+    <string name="talkback_suspended">Lightning pozastaven</string>
     <string name="tap_sensitivity_high">Vysoká</string>
     <string name="tap_sensitivity_low">Nízká</string>
     <string name="tap_sensitivity_lowest">Nejnižší</string>
@@ -882,8 +881,8 @@ Akce prováděné těmito gesty můžete změnit v Nastavení TalkBacku."</strin
     <string name="pref_general_app_language_title">Jazyk aplikace</string>
     <string name="pref_general_app_language_system">Výchozí nastavení systému</string>
     <string name="title_pref_night_mode">Motiv</string>
-    <string name="title_pref_dim_bright_on_start">Rozsvícená obrazovka při spuštění NVMA</string>
-    <string name="summary_pref_dim_bright_on_start">Funkce Vypnutý displej se vypne při každém spuštění NVMA, a to i po restartu telefonu. Stále ji můžete zapnout z nabídky.</string>
+    <string name="title_pref_dim_bright_on_start">Rozsvícená obrazovka při spuštění Lightning</string>
+    <string name="summary_pref_dim_bright_on_start">Funkce Vypnutý displej se vypne při každém spuštění Lightning, a to i po restartu telefonu. Stále ji můžete zapnout z nabídky.</string>
     <string name="pref_general_accessibility_settings_title">Nastavení přístupnosti</string>
     <string name="pref_general_accessibility_settings_summary">Otevřít systémové nastavení přístupnosti</string>
     <string name="pref_general_app_info_title">Informace o aplikaci</string>
@@ -1590,7 +1589,7 @@ Akce prováděné těmito gesty můžete změnit v Nastavení TalkBacku."</strin
     <string name="braille_hold_title_multi_fmt">Podržte body %1$s</string>
     <string name="braille_hold_title_single_fmt">Podržte bod %1$s</string>
     <string name="braille_hs_title_fmt">Podržte %1$d, přejeďte %2$d %3$s</string>
-    <string name="braille_ime_label">Braillská klávesnice NVMA</string>
+    <string name="braille_ime_label">Braillská klávesnice Lightning</string>
     <string name="braille_keyboard_closed">Klávesnice zavřená</string>
     <string name="braille_keyboard_ready">Braillská klávesnice připravena</string>
     <string name="braille_lang_ar_g1">arabský stupeň 1</string>
@@ -1769,8 +1768,8 @@ Akce prováděné těmito gesty můžete změnit v Nastavení TalkBacku."</strin
     <string name="shortcut_clear_edit_text">Vymazat textové pole</string>
     <string name="title_pref_scroll_position">Oznámit pozici posouvání</string>
     <string name="summary_pref_scroll_position">Při posouvání seznamu řekněte, které položky jsou na obrazovce, například \"zobrazení položek 10 až 15 z 25\".</string>
-    <string name="telegram_group_turkiye">Uživatelé NVMA - oficiální skupina Turkiye</string>
-    <string name="telegram_group_global">NVMA - oficiální globální skupina</string>
+    <string name="telegram_group_turkiye">Uživatelé Lightning - oficiální skupina Turkiye</string>
+    <string name="telegram_group_global">Lightning - oficiální globální skupina</string>
     <string name="pref_play_store_title">Zobrazit na Google Play</string>
     <string name="pref_play_store_summary">Otevřete stránku této aplikace na Google Play a zkontrolujte aktualizace, ohodnoťte ji nebo ji sdílejte s ostatními</string>
     <string name="title_pref_fast_swipe">Rychlé přejetí</string>
@@ -1844,7 +1843,7 @@ Akce prováděné těmito gesty můžete změnit v Nastavení TalkBacku."</strin
     <string name="assistant_only_simple">Popisný model není nainstalován. V této verzi mohu dělat pouze jednoduché úkoly: zavolat kontaktu, nastavit budík, otevřít aplikaci nebo sdělit čas a úroveň baterie.</string>
     <string name="assistant_send_button">Poslat</string>
     <string name="assistant_time_is">Čas je %1$s.</string>
-    <string name="assistant_title">Asistent NVMA</string>
+    <string name="assistant_title">Asistent Lightning</string>
     <string name="assistant_typing">Asistent píše…</string>
     <string name="audio_stream_accessibility">Přístupnost</string>
     <string name="audio_stream_music">Média</string>
@@ -2349,7 +2348,7 @@ Akce prováděné těmito gesty můžete změnit v Nastavení TalkBacku."</strin
     <string name="eklenti_izin_microphone">Mikrofon</string>
     <string name="eklenti_izin_desteklenmiyor">Nepodporované oprávnění: %1$s</string>
     <string name="eklenti_izin_sor">Plugin %1$s chce: %2$s. Povolit?</string>
-    <string name="eklenti_izin_ayarlar">Oprávnění je zablokováno. Otevřít nastavení aplikace NVMA?</string>
+    <string name="eklenti_izin_ayarlar">Oprávnění je zablokováno. Otevřít nastavení aplikace Lightning?</string>
     <string name="eklenti_magaza_izin_sor">Tento plugin bude moci: %1$s. Nainstalovat?</string>
     <string name="eklenti_ceviri_bozuk">Soubor překladu %1$s se nepodařilo přečíst a bude ignorován.</string>
     <string name="eklenti_guvenlik_uyarisi">Tento plugin může na vašem telefonu dělat cokoli: číst obrazovku, přistupovat k internetu a dotýkat se vaším jménem. Nainstalujte jej pouze ze zdrojů, kterým důvěřujete.</string>
@@ -2357,7 +2356,7 @@ Akce prováděné těmito gesty můžete změnit v Nastavení TalkBacku."</strin
     <string name="eklenti_kuruldu">%1$s installed</string>
     <string name="eklenti_kurulamadi">Could not install the plugin: %1$s</string>
     <string name="eklenti_paket_gecersiz">This is not a valid plugin package. Problem: %1$s</string>
-    <string name="eklenti_degil">Toto není doplněk NVMA.</string>
+    <string name="eklenti_degil">Toto není doplněk Lightning.</string>
     <string name="eklenti_surum_yeni">This plugin needs a newer version of the app (version code %1$d or later).</string>
     <string name="eklenti_betik_calistir">Spusťte skript</string>
     <string name="eklenti_etkinlestir">Umožnit</string>
@@ -2444,9 +2443,9 @@ Akce prováděné těmito gesty můžete změnit v Nastavení TalkBacku."</strin
     <string name="store_auto_update_off">Automatické aktualizace pluginu jsou vypnuté</string>
     <string name="store_updates_channel">Aktualizace pluginů</string>
     <string name="store_auto_update_failed">Aktualizace pluginu se nezdařila</string>
-    <string name="store_disclaimer_intro">Pluginy běží uvnitř NVMA s plnými právy. Plugin, který nainstalujete, může provádět následující:</string>
-    <string name="store_disclaimer_risk_4">Může změnit nebo ztišit to, co čte NVMA. Vadný plugin může způsobit, že se čtečka obrazovky bude chovat neočekávaně, zpomalí se nebo se stane nepoužitelnou.</string>
-    <string name="store_disclaimer_liability">Instalací pluginu přijímáte, že odpovědnost za jakýkoli problém, který může způsobit, náleží vám a autorovi pluginu. Patří sem ztráta dat, únik osobních údajů, finanční ztráta a nesprávné fungování telefonu nebo čtečky obrazovky. Vývojář NVMA nemůže být odpovědný za tyto problémy.</string>
+    <string name="store_disclaimer_intro">Pluginy běží uvnitř Lightning s plnými právy. Plugin, který nainstalujete, může provádět následující:</string>
+    <string name="store_disclaimer_risk_4">Může změnit nebo ztišit to, co čte Lightning. Vadný plugin může způsobit, že se čtečka obrazovky bude chovat neočekávaně, zpomalí se nebo se stane nepoužitelnou.</string>
+    <string name="store_disclaimer_liability">Instalací pluginu přijímáte, že odpovědnost za jakýkoli problém, který může způsobit, náleží vám a autorovi pluginu. Patří sem ztráta dat, únik osobních údajů, finanční ztráta a nesprávné fungování telefonu nebo čtečky obrazovky. Vývojář Lightning nemůže být odpovědný za tyto problémy.</string>
     <string name="store_disclaimer_advice">Instalujte pouze pluginy od autorů, které znáte a kterým důvěřujete. Před instalací si můžete přečíst popis pluginu a zkontrolovat jeho kód pomocí akce Zobrazit zdrojový kód.</string>
     <string name="store_disclaimer_dont_show">Tuto zprávu již nezobrazovat</string>
     <string name="store_row">%1$s, %2$s, %3$s, %4$s</string>
@@ -2464,7 +2463,7 @@ Akce prováděné těmito gesty můžete změnit v Nastavení TalkBacku."</strin
     <string name="store_skipped">Verze %1$s nebo %2$s bude přeskočena</string>
     <string name="store_enabled">%1$s povoleno</string>
     <string name="store_disabled">%1$s zakázáno</string>
-    <string name="store_requires_version">Je vyžadován NVMA %1$d nebo novější</string>
+    <string name="store_requires_version">Je vyžadován Lightning %1$d nebo novější</string>
     <string name="store_detail_author">Autor: %1$s</string>
     <string name="store_detail_owner">Vlastník GitHubu: %1$s</string>
     <string name="store_detail_installed">Instalovaná verze: %1$s</string>
@@ -2472,12 +2471,12 @@ Akce prováděné těmito gesty můžete změnit v Nastavení TalkBacku."</strin
     <string name="store_detail_changelog">Co je nového: %1$s</string>
     <string name="store_detail_size">Velikost: %1$s</string>
     <string name="store_downloads">Stažení: %1$s</string>
-    <string name="store_detail_min_version">Minimální verze NVMA: %1$d</string>
+    <string name="store_detail_min_version">Minimální verze Lightning: %1$d</string>
     <string name="store_detail_languages">Jazyky: %1$s</string>
     <string name="store_auto_update_warning">Aktualizace budou nainstalovány bez dotazu. Pokud je převzat autorský účet, lze bez ptaní nainstalovat i škodlivou verzi.</string>
     <string name="store_updated_to">%1$s aktualizován na verzi %2$s</string>
     <string name="store_updates_failed_list">Selhalo: %s</string>
-    <string name="store_disclaimer_no_review">NVMA nekontroluje ani nekontroluje kód doplňků. Autoři jsou schváleni, když publikují poprvé, ale to neznamená, že je doplněk bezpečný.</string>
+    <string name="store_disclaimer_no_review">Lightning nekontroluje ani nekontroluje kód doplňků. Autoři jsou schváleni, když publikují poprvé, ale to neznamená, že je doplněk bezpečný.</string>
     <string name="custom_action_gone">Tato akce již není k dispozici</string>
     <string name="plugin_notification_reader_off">Čtečka obrazovky je vypnutá</string>
     <string name="plugin_notification_channel_quiet">%s (tichý)</string>
@@ -2653,8 +2652,8 @@ Akce prováděné těmito gesty můžete změnit v Nastavení TalkBacku."</strin
     <string name="title_pref_braille_display_typing">Psaní z braillského řádku</string>
     <string name="summary_pref_braille_display_typing">Jak se text napsaný na řádku dostane do textového pole</string>
     <string name="braille_display_typing_auto">Automaticky</string>
-    <string name="braille_display_typing_keyboard">Braillská klávesnice NVMA</string>
-    <string name="bd_typing_enable_keyboard">Zapněte braillskou klávesnici NVMA v nastavení klávesnice</string>
+    <string name="braille_display_typing_keyboard">Braillská klávesnice Lightning</string>
+    <string name="bd_typing_enable_keyboard">Zapněte braillskou klávesnici Lightning v nastavení klávesnice</string>
     <string name="assistant_yes_keywords">ano|potvrdit|ok</string>
     <string name="assistant_no_keywords">ne|zrušit</string>
     <string name="assistant_time_phrases">kolik je hodin|jaký je čas</string>
@@ -2766,4 +2765,9 @@ Akce prováděné těmito gesty můžete změnit v Nastavení TalkBacku."</strin
 </plurals>
 <string name="simple_edit_already_open">Jednoduchá úprava textu je již otevřená</string>
 <string name="simple_edit_copy_failed">Text nelze zkopírovat</string>
+<string name="title_pref_ses_uyanik">Udržovat zvukový výstup aktivní</string>
+<string name="ses_uyanik_kisa">Krátce po řeči</string>
+<string name="summary_pref_ses_uyanik">Některé telefony uspávají zvukový výstup, takže řeč začíná po každém přejetí se zpožděním. Krátce po řeči: aktivní od dotyku do 3 sekund po skončení řeči. Vždy: během používání čtečky obrazovky. Nikdy při vypnuté obrazovce, během hovoru ani když aplikace nahrává zvuk, takže vás hlasoví asistenti stále slyší.</string>
+<string name="title_pref_tim_durum_hilesi">Rychlý stav dotyku (experimentální)</string>
+<string name="summary_pref_tim_durum_hilesi">Aktualizuje stav dotyku okamžitě místo čekání na systém, jako to dělají některé jiné čtečky obrazovky. Používá skryté rozhraní Androidu; pokud dotyky nebo gesta nefungují správně, vypněte jej. Vyžaduje pokročilé rozpoznávání gest.</string>
 </resources>

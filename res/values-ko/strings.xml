@@ -3,7 +3,7 @@
     <string name="search_menu_title">검색</string>
     <string name="status_bar_notification_info_overflow">999+</string>
     <string name="accessibility_pad_subtitle">화면 아무 곳이나 눌러 사용할 수 있습니다.</string>
-    <string name="accessibility_pad_title">NVMA 테스트 패드</string>
+    <string name="accessibility_pad_title">Lightning 테스트 패드</string>
     <string name="axis_character">읽는 단위를 글자 단위로 설정합니다.</string>
     <string name="axis_document">문서별로 탐색</string>
     <string name="axis_heading">제목별로 탐색</string>
@@ -83,7 +83,7 @@
     <string name="label_dialog_title_edit">라벨 편집</string>
     <string name="label_dialog_title_remove">라벨 삭제</string>
     <string name="label_edit_dialog_text">직접 설정한 항목의 라벨을 추가하거나 편집하세요.</string>
-    <string name="label_manager_no_packages_message">직접 설정한 라벨이 여기에 나타납니다. NVMA 실행 중일 때 세 손가락으로 아이콘, 버튼, 탭을 누른 후 화면을 아무 곳이나 두 번 누르면 라벨을 만들 수 있습니다.</string>
+    <string name="label_manager_no_packages_message">직접 설정한 라벨이 여기에 나타납니다. Lightning 실행 중일 때 세 손가락으로 아이콘, 버튼, 탭을 누른 후 화면을 아무 곳이나 두 번 누르면 라벨을 만들 수 있습니다.</string>
     <string name="label_manager_package_title">%1$s의 라벨 관리</string>
     <string name="label_manager_summary_title">직접 설정한 라벨 관리</string>
     <string name="label_manager_timestamp_text">최종 수정 %s</string>
@@ -170,10 +170,10 @@
     <string name="pad_two_finger_triple_tap">두 손가락으로 세 번 누르기.</string>
     <string name="pad_two_finger_triple_tap_summary">날짜 및 시간, 신호 세기, 블루투스, 배터리 사용량 등 상태표시줄에 표시된 정보를 읽어줍니다.</string>
     <string name="pad_two_finger_triple_tap_summary_china">날짜 및 시간, 신호 세기, 블루투스, 배터리 사용량 등 상태표시줄에 표시된 정보를 읽어줍니다.</string>
-    <string name="permission_labeling_desc">이 앱은 NVMA에서 사용되는 직접 설정한 라벨에 접근하거나, 라벨을 수정하거나 삭제할 수 있습니다.</string>
-    <string name="permission_labeling_label">NVMA 직접 설정한 라벨 관리</string>
-    <string name="permission_talkback_desc">이 앱은 NVMA를 위한 제스처를 감지하고 사용자에게 음성 피드백을 제공할 수 있습니다.</string>
-    <string name="permission_talkback_label">NVMA 제어</string>
+    <string name="permission_labeling_desc">이 앱은 Lightning에서 사용되는 직접 설정한 라벨에 접근하거나, 라벨을 수정하거나 삭제할 수 있습니다.</string>
+    <string name="permission_labeling_label">Lightning 직접 설정한 라벨 관리</string>
+    <string name="permission_talkback_desc">이 앱은 Lightning을 위한 제스처를 감지하고 사용자에게 음성 피드백을 제공할 수 있습니다.</string>
+    <string name="permission_talkback_label">Lightning 제어</string>
     <string name="pref_keyboard_shortcut_title">키보드 단축키</string>
     <string name="pref_keyboard_shortcut_summary">다시 지정할 수 없는 고정 시스템 단축키를 포함하여 각 키 조합의 동작을 확인하고 변경합니다</string>
     <string name="pref_keycombo_shortcut_context_function_updown_summary">현재 빠른 실행 메뉴 옵션으로 선택된 설정을 변경합니다.</string>
@@ -250,12 +250,12 @@
     <string name="summary_pref_context_menu_setting">세 손가락으로 화면을 왼쪽 또는 오른쪽으로 밀었을 때 표시할 기능 또는 설정을 선택합니다.</string>
     <string name="summary_pref_hw_double_tap">한 번 누르면 버튼의 명칭을 읽어주고 두 번 누르면 실행됩니다.</string>
     <string name="summary_pref_intonation">키보드를 입력할 때는 다른 목소리 톤으로 음성 피드백을 받습니다.</string>
-    <string name="summary_pref_pad_category_summary">테스트 패드 위에서 NVMA 제스처를 연습하세요.</string>
+    <string name="summary_pref_pad_category_summary">테스트 패드 위에서 Lightning 제스처를 연습하세요.</string>
     <string name="summary_pref_phonetic_letters">글자를 읽어줄 때 글자 이름 대신 음성기호에 해당하는 단어를 읽어줍니다.</string>
     <string name="summary_pref_proximity">근접 센서 사용 중에는 음성 피드백을 중지합니다.</string>
     <string name="summary_pref_shake_to_read_threshold">휴대전화를 흔들면 화면에 나타난 글자를 계속 읽어줍니다.</string>
     <string name="summary_pref_speak_screenoff">화면이 꺼져 있을 때 알림을 읽어줍니다.</string>
-    <string name="summary_pref_use_audio_focus">NVMA가 읽어주는 동안 다른 오디오 음량을 낮춥니다.</string>
+    <string name="summary_pref_use_audio_focus">Lightning이 읽어주는 동안 다른 오디오 음량을 낮춥니다.</string>
     <string name="summary_pref_wrap_around">마지막 항목에 도달하면 첫 번째 항목부터 계속됩니다</string>
     <string name="title_pref_scroll_page_at_list_end">콘텐츠가 끝나면 페이지 넘기기</string>
     <string name="summary_pref_scroll_page_at_list_end">콘텐츠를 더 이상 스크롤할 수 없으면 콘텐츠가 포함된 페이지 또는 탭을 스크롤합니다</string>
@@ -399,9 +399,8 @@
     <string name="talkback_noti_summary">접근성 설정으로 이동하려면 누르세요.</string>
     <string name="talkback_off">%s 꺼짐</string>
     <string name="talkback_on">%s 켜짐</string>
-    <string name="talkback_preferences_title">NVMA 설정</string>
+    <string name="talkback_preferences_title">Lightning 설정</string>
     <string name="talkback_service_description">음성 피드백으로 각 화면에서 조작할 수 있는 것을 말해줍니다. 항목을 한 번 누르면 항목에 대한 정보를 읽어주고, 두 번 누르면 관련 항목의 작업을 수행합니다. 두 손가락으로 스크롤 할 수 있습니다.</string>
-    <string name="talkback_title">Non Visual Mobile Access</string>
     <string name="template_alert_dialog_template">알림, %s</string>
     <string name="template_button">%1$s 버튼</string>
     <string name="template_capital_letter">대문자 %s</string>
@@ -520,8 +519,8 @@
     <string name="value_volume_75_percent">미디어 음량의 75%</string>
     <string name="value_volume_n_percent">미디어 음량의 %s</string>
     <string name="vibration_context_string">진동 피드백</string>
-    <string name="warning_notification_text">NVMA 기능을 실행하여 음성 피드백 기능이 제공됩니다.</string>
-    <string name="wraning_notification_text_for_dream">NVMA 기능을 실행했습니다. NVMA 기능을 해제하려면 전원 버튼과 음량 올리기 버튼을 동시에 빠르게 누르세요.</string>
+    <string name="warning_notification_text">Lightning 기능을 실행하여 음성 피드백 기능이 제공됩니다.</string>
+    <string name="wraning_notification_text_for_dream">Lightning 기능을 실행했습니다. Lightning 기능을 해제하려면 전원 버튼과 음량 올리기 버튼을 동시에 빠르게 누르세요.</string>
     <string name="custom_action_activate">활성화</string>
     <string name="one_finger_gestures_title">손가락 1개</string>
     <string name="two_finger_gestures_title">손가락 2개</string>
@@ -593,8 +592,8 @@
     <string name="context_menu_setting_store">context_menu_setting_store</string>
     <string name="cursor_color_string">@string/title_pref_cursor_color</string>
     <string name="custom_action_context_string">맞춤 동작</string>
-    <string name="dialog_message_suspend_talkback">계속하시겠습니까? 기기가 피드백을 제공하지 않으며 터치하여 탐색이 사용 중지됩니다. 알림에서, 잠금 화면으로 돌아가서, 또는 볼륨 키 단축키로 TalkBack을 다시 시작할 수 있습니다.</string>
-    <string name="dialog_title_suspend_talkback">TalkBack을 일시중지하시겠습니까?</string>
+    <string name="dialog_message_suspend_talkback">계속하시겠습니까? 기기가 피드백을 제공하지 않으며 터치하여 탐색이 사용 중지됩니다. 알림에서, 잠금 화면으로 돌아가서, 또는 볼륨 키 단축키로 Lightning을 다시 시작할 수 있습니다.</string>
+    <string name="dialog_title_suspend_talkback">Lightning을 일시중지하시겠습니까?</string>
     <string name="dim_screen_timer">%1$d:%2$s</string>
     <string name="focus_on_speech_context_string">@string/title_pref_use_audio_focus</string>
     <string name="global_context_menu_title">전체 컨텍스트 메뉴</string>
@@ -621,7 +620,7 @@
     <string name="keycombo_menu_global_home">홈 화면</string>
     <string name="keycombo_menu_global_notifications">알림</string>
     <string name="keycombo_menu_global_recent">최근 앱</string>
-    <string name="keycombo_menu_global_suspend">TalkBack 일시중지</string>
+    <string name="keycombo_menu_global_suspend">Lightning 일시중지</string>
     <string name="keycombo_menu_granularity_decrease">이전 탐색 설정</string>
     <string name="keycombo_menu_granularity_increase">다음 탐색 설정</string>
     <string name="keycombo_menu_navigate_first">첫 번째 항목으로 이동</string>
@@ -668,7 +667,7 @@
     <string name="keycombo_shortcut_speak_statusbar_info">keycombo_shortcut_speak_statusbar_info</string>
     <string name="keycombo_unassigned">할당되지 않음</string>
     <string name="keys_feedback_context_string">@string/title_pref_hw_double_tap</string>
-    <string name="label_talkback_context_menu">TalkBack 전체 컨텍스트 메뉴</string>
+    <string name="label_talkback_context_menu">Lightning 전체 컨텍스트 메뉴</string>
     <string name="local_context_menu_title">로컬 컨텍스트 메뉴</string>
     <string name="logging_help_chaging_granularity_page">4953</string>
     <string name="logging_help_editing_text_page">4954</string>
@@ -716,13 +715,13 @@
     <string name="logging_settings_quick_menu_event_speech_rate">4924</string>
     <string name="logging_settings_quick_menu_event_vibration_feedback">4931</string>
     <string name="logging_settings_quick_menu_page">4922</string>
-    <string name="message_resume_keyguard">알림 창에서 또는 잠금 화면으로 돌아가서 TalkBack을 다시 시작할 수 있습니다.</string>
-    <string name="message_resume_manual">알림 창에서 TalkBack을 다시 시작할 수 있습니다.</string>
-    <string name="message_resume_screen_on">알림 창에서 또는 화면을 켜서 TalkBack을 다시 시작할 수 있습니다.</string>
+    <string name="message_resume_keyguard">알림 창에서 또는 잠금 화면으로 돌아가서 Lightning을 다시 시작할 수 있습니다.</string>
+    <string name="message_resume_manual">알림 창에서 Lightning을 다시 시작할 수 있습니다.</string>
+    <string name="message_resume_screen_on">알림 창에서 또는 화면을 켜서 Lightning을 다시 시작할 수 있습니다.</string>
     <string name="notification_message_talkback_gestures_changed">접근성 제스처 변경사항을 검토하려면 탭하세요</string>
     <string name="notification_message_talkback_suspended">다시 시작하려면 탭하세요</string>
-    <string name="notification_title_talkback_gestures_changed">TalkBack 제스처가 변경됨</string>
-    <string name="notification_title_talkback_suspended">TalkBack이 일시중지됨</string>
+    <string name="notification_title_talkback_gestures_changed">Lightning 제스처가 변경됨</string>
+    <string name="notification_title_talkback_suspended">Lightning이 일시중지됨</string>
     <string name="override_keycombo">이미 사용 중인 키</string>
     <string name="override_keycombo_message_two_params">"이 키 조합은 '%1$s' 동작에 사용됩니다. 이를 지우고 이 단축키를 '%2$s' 동작에 할당하시겠습니까?"</string>
     <string name="pad_finger_triple_tap_summary">Google에서 확대</string>
@@ -759,9 +758,9 @@
     <string name="resume_screen_on">SCREEN_ON</string>
     <string name="screen_brightness_restored">화면 밝기가 복원됨</string>
     <string name="screen_dimmed">화면이 어두워짐</string>
-    <string name="screen_dimming_exit_instruction_line1">TalkBack 접근성 서비스가 화면을 어둡게 했습니다.</string>
+    <string name="screen_dimming_exit_instruction_line1">Lightning 접근성 서비스가 화면을 어둡게 했습니다.</string>
     <string name="screen_dimming_exit_instruction_line2">볼륨 크게 및 볼륨 작게 키를 함께 세 번 빠르게 눌러 실행 취소하세요.</string>
-    <string name="screen_dimming_exit_instruction_line3">화면 어둡게는 TalkBack 설정에서 제어할 수 있습니다.</string>
+    <string name="screen_dimming_exit_instruction_line3">화면 어둡게는 Lightning 설정에서 제어할 수 있습니다.</string>
     <string name="seek_control_context_string">탐색 컨트롤</string>
     <string name="shortcut_first_in_screen">화면의 첫 번째 항목에 포커스</string>
     <string name="shortcut_last_in_screen">화면의 마지막 항목에 포커스</string>
@@ -786,19 +785,19 @@
     <string name="shortcut_talkback_breakout">전체 컨텍스트 메뉴 열기</string>
     <string name="show_suspend_warning_label">이 경고를 항상 표시</string>
     <string name="summary_pref_web_scripts">웹 콘텐츠의 접근성 데이터를 다운로드합니다.</string>
-    <string name="talkback_built_in_gesture_change_details">"이 버전의 TalkBack에는 기본 접근성 제스처에 대한 변경사항이 포함되어 있습니다.
+    <string name="talkback_built_in_gesture_change_details">"이 버전의 Lightning에는 기본 접근성 제스처에 대한 변경사항이 포함되어 있습니다.
 
 위로 그런 다음 아래로 제스처를 사용하면 화면의 첫 번째 항목으로 이동할 수 있고, 아래로 그런 다음 위로 제스처를 사용하면 마지막 항목으로 이동합니다.
 
 이제 항목에 포커스한 다음 로컬 컨텍스트 메뉴에서 세부 수준을 선택하여 읽기 세부 수준을 변경할 수 있습니다.
 
-TalkBack 설정에서 이러한 제스처가 수행하는 동작을 변경할 수 있습니다."</string>
-    <string name="talkback_gesture_change_details">"이 버전의 TalkBack에는 기본 접근성 제스처에 대한 변경사항이 포함되어 있습니다. 이러한 제스처와 연결된 동작은 TalkBack 설정에서 맞춤설정할 수 있습니다. 터치하여 탐색이 사용 설정되면 다음 제스처를 사용하여 특정 동작을 수행할 수 있습니다.
+Lightning 설정에서 이러한 제스처가 수행하는 동작을 변경할 수 있습니다."</string>
+    <string name="talkback_gesture_change_details">"이 버전의 Lightning에는 기본 접근성 제스처에 대한 변경사항이 포함되어 있습니다. 이러한 제스처와 연결된 동작은 Lightning 설정에서 맞춤설정할 수 있습니다. 터치하여 탐색이 사용 설정되면 다음 제스처를 사용하여 특정 동작을 수행할 수 있습니다.
 
 %1$s"</string>
     <string name="talkback_preferences_subtitle">버전 %1$s</string>
-    <string name="talkback_resumed">TalkBack이 다시 시작됨</string>
-    <string name="talkback_suspended">TalkBack이 일시중지됨</string>
+    <string name="talkback_resumed">Lightning이 다시 시작됨</string>
+    <string name="talkback_suspended">Lightning이 일시중지됨</string>
     <string name="tap_sensitivity_high">높음</string>
     <string name="tap_sensitivity_low">낮음</string>
     <string name="tap_sensitivity_lowest">가장 낮음</string>
@@ -882,8 +881,8 @@ TalkBack 설정에서 이러한 제스처가 수행하는 동작을 변경할 �
     <string name="pref_general_app_language_title">앱 언어</string>
     <string name="pref_general_app_language_system">시스템 기본값</string>
     <string name="title_pref_night_mode">테마</string>
-    <string name="title_pref_dim_bright_on_start">NVMA 시작 시 화면 밝게 유지</string>
-    <string name="summary_pref_dim_bright_on_start">NVMA가 시작될 때마다(휴대전화를 다시 시작한 후 포함) 정보보호 화면이 꺼집니다. 메뉴에서 다시 켤 수 있습니다.</string>
+    <string name="title_pref_dim_bright_on_start">Lightning 시작 시 화면 밝게 유지</string>
+    <string name="summary_pref_dim_bright_on_start">Lightning이 시작될 때마다(휴대전화를 다시 시작한 후 포함) 정보보호 화면이 꺼집니다. 메뉴에서 다시 켤 수 있습니다.</string>
     <string name="pref_general_accessibility_settings_title">접근성 설정</string>
     <string name="pref_general_accessibility_settings_summary">시스템 접근성 설정 열기</string>
     <string name="pref_general_app_info_title">앱 정보</string>
@@ -1592,7 +1591,7 @@ TalkBack 설정에서 이러한 제스처가 수행하는 동작을 변경할 �
     <string name="braille_hold_title_multi_fmt">점 %1$s 길게 터치</string>
     <string name="braille_hold_title_single_fmt">점 %1$s 길게 터치</string>
     <string name="braille_hs_title_fmt">%1$d 길게 터치, %2$d %3$s 스와이프</string>
-    <string name="braille_ime_label">NVMA 점자 키보드</string>
+    <string name="braille_ime_label">Lightning 점자 키보드</string>
     <string name="braille_keyboard_closed">키보드 닫힘</string>
     <string name="braille_keyboard_ready">점자 키보드 준비됨</string>
     <string name="braille_lang_ar_g1">아랍어 1 등급</string>
@@ -1768,8 +1767,8 @@ TalkBack 설정에서 이러한 제스처가 수행하는 동작을 변경할 �
     <string name="title_pref_braille_vibrate">진동 피드백</string>
     <string name="title_pref_braille_welcome">환영 메시지</string>
     <string name="undo_failed">Couldn\'t undo</string>
-    <string name="telegram_group_turkiye">NVMA 사용자 - 공식 Turkiye 그룹</string>
-    <string name="telegram_group_global">NVMA - 공식 글로벌 그룹</string>
+    <string name="telegram_group_turkiye">Lightning 사용자 - 공식 Turkiye 그룹</string>
+    <string name="telegram_group_global">Lightning - 공식 글로벌 그룹</string>
     <string name="pref_play_store_title">Google Play에서 보기</string>
     <string name="pref_play_store_summary">Google Play에서 이 앱의 페이지를 열어 업데이트를 확인하고 평가하거나 다른 사람과 공유하세요.</string>
     <string name="title_pref_fast_swipe">빠른 쓸기</string>
@@ -1843,7 +1842,7 @@ TalkBack 설정에서 이러한 제스처가 수행하는 동작을 변경할 �
     <string name="assistant_only_simple">설명 모델이 설치되지 않았습니다. 이 버전에서는 연락처에 전화 걸기, 알람 설정하기, 앱 열기, 시간 및 배터리 잔량 알리기 등 간단한 작업만 할 수 있습니다.</string>
     <string name="assistant_send_button">보내다</string>
     <string name="assistant_time_is">시간은 %1$s입니다.</string>
-    <string name="assistant_title">NVMA 어시스턴트</string>
+    <string name="assistant_title">Lightning 어시스턴트</string>
     <string name="assistant_typing">어시스턴트가 글을 쓰는 중…</string>
     <string name="audio_stream_accessibility">접근성</string>
     <string name="audio_stream_music">메디아</string>
@@ -2349,7 +2348,7 @@ TalkBack 설정에서 이러한 제스처가 수행하는 동작을 변경할 �
     <string name="eklenti_izin_microphone">마이크</string>
     <string name="eklenti_izin_desteklenmiyor">지원되지 않는 권한: %1$s</string>
     <string name="eklenti_izin_sor">%1$s에서 다음을 요청합니다: %2$s. 허용하시겠습니까?</string>
-    <string name="eklenti_izin_ayarlar">권한이 차단되었습니다. NVMA 앱 설정을 여시겠습니까?</string>
+    <string name="eklenti_izin_ayarlar">권한이 차단되었습니다. Lightning 앱 설정을 여시겠습니까?</string>
     <string name="eklenti_magaza_izin_sor">이 플러그인은 다음을 할 수 있게 됩니다: %1$s. 설치하시겠습니까?</string>
     <string name="eklenti_ceviri_bozuk">번역 파일 %1$s을(를) 읽을 수 없어 무시됩니다.</string>
     <string name="eklenti_guvenlik_uyarisi">이 플러그인은 화면을 읽고, 인터넷에 액세스하고, 사용자를 대신하여 터치하는 등 휴대 전화에서 무엇이든 할 수 있습니다. 신뢰할 수 있는 출처에서만 설치하십시오.</string>
@@ -2357,7 +2356,7 @@ TalkBack 설정에서 이러한 제스처가 수행하는 동작을 변경할 �
     <string name="eklenti_kuruldu">%1$s installed</string>
     <string name="eklenti_kurulamadi">Could not install the plugin: %1$s</string>
     <string name="eklenti_paket_gecersiz">This is not a valid plugin package. Problem: %1$s</string>
-    <string name="eklenti_degil">NVMA 플러그인이 아닙니다.</string>
+    <string name="eklenti_degil">Lightning 플러그인이 아닙니다.</string>
     <string name="eklenti_surum_yeni">This plugin needs a newer version of the app (version code %1$d or later).</string>
     <string name="eklenti_betik_calistir">스크립트 실행</string>
     <string name="eklenti_etkinlestir">활성화</string>
@@ -2444,9 +2443,9 @@ TalkBack 설정에서 이러한 제스처가 수행하는 동작을 변경할 �
     <string name="store_auto_update_off">자동 플러그인 업데이트 꺼짐</string>
     <string name="store_updates_channel">플러그인 업데이트</string>
     <string name="store_auto_update_failed">플러그인 업데이트 실패</string>
-    <string name="store_disclaimer_intro">플러그인은 NVMA 내에서 모든 권한으로 실행됩니다. 설치한 플러그인은 다음을 수행할 수 있습니다.</string>
-    <string name="store_disclaimer_risk_4">NVMA가 읽는 내용을 변경하거나 침묵시킬 수 있습니다. 잘못된 플러그인으로 인해 스크린 리더가 예기치 않게 작동하거나 속도가 느려지거나 사용할 수 없게 될 수 있습니다.</string>
-    <string name="store_disclaimer_liability">플러그인을 설치함으로써 귀하는 이로 인해 발생할 수 있는 모든 문제에 대한 책임이 귀하와 플러그인 작성자에게 있음을 인정합니다. 여기에는 데이터 손실, 개인 정보 유출, 금전적 손실, 휴대폰이나 화면 리더가 제대로 작동하지 않는 등이 포함됩니다. NVMA 개발자는 이러한 문제에 대해 책임을 질 수 없습니다.</string>
+    <string name="store_disclaimer_intro">플러그인은 Lightning 내에서 모든 권한으로 실행됩니다. 설치한 플러그인은 다음을 수행할 수 있습니다.</string>
+    <string name="store_disclaimer_risk_4">Lightning이 읽는 내용을 변경하거나 침묵시킬 수 있습니다. 잘못된 플러그인으로 인해 스크린 리더가 예기치 않게 작동하거나 속도가 느려지거나 사용할 수 없게 될 수 있습니다.</string>
+    <string name="store_disclaimer_liability">플러그인을 설치함으로써 귀하는 이로 인해 발생할 수 있는 모든 문제에 대한 책임이 귀하와 플러그인 작성자에게 있음을 인정합니다. 여기에는 데이터 손실, 개인 정보 유출, 금전적 손실, 휴대폰이나 화면 리더가 제대로 작동하지 않는 등이 포함됩니다. Lightning 개발자는 이러한 문제에 대해 책임을 질 수 없습니다.</string>
     <string name="store_disclaimer_advice">당신이 알고 신뢰하는 작성자의 플러그인만 설치하세요. 설치하기 전에 플러그인 설명을 읽고 소스 보기 작업으로 코드를 검사할 수 있습니다.</string>
     <string name="store_disclaimer_dont_show">이 메시지를 다시 표시하지 않음</string>
     <string name="store_row">%1$s, %2$s, %3$s, %4$s</string>
@@ -2464,7 +2463,7 @@ TalkBack 설정에서 이러한 제스처가 수행하는 동작을 변경할 �
     <string name="store_skipped">%2$s의 버전 %1$s는 건너뜁니다.</string>
     <string name="store_enabled">%1$s 활성화됨</string>
     <string name="store_disabled">%1$s 비활성화됨</string>
-    <string name="store_requires_version">NVMA %1$d 이상이 필요합니다</string>
+    <string name="store_requires_version">Lightning %1$d 이상이 필요합니다</string>
     <string name="store_detail_author">저자: %1$s</string>
     <string name="store_detail_owner">GitHub 소유자: %1$s</string>
     <string name="store_detail_installed">설치된 버전: %1$s</string>
@@ -2472,12 +2471,12 @@ TalkBack 설정에서 이러한 제스처가 수행하는 동작을 변경할 �
     <string name="store_detail_changelog">새로운 기능: %1$s</string>
     <string name="store_detail_size">크기: %1$s</string>
     <string name="store_downloads">다운로드: %1$s</string>
-    <string name="store_detail_min_version">최소 NVMA 버전: %1$d</string>
+    <string name="store_detail_min_version">최소 Lightning 버전: %1$d</string>
     <string name="store_detail_languages">언어: %1$s</string>
     <string name="store_auto_update_warning">사용자에게 묻지 않고 업데이트가 설치됩니다. 작성자의 계정이 탈취되면 묻지 않고도 유해한 버전이 설치될 수도 있습니다.</string>
     <string name="store_updated_to">%1$s가 %2$s 버전으로 업데이트되었습니다.</string>
     <string name="store_updates_failed_list">실패: %s</string>
-    <string name="store_disclaimer_no_review">NVMA는 애드온 코드를 검토하거나 검사하지 않습니다. 작성자는 처음으로 게시할 때 승인을 받지만 이것이 추가 기능이 안전하다는 의미는 아닙니다.</string>
+    <string name="store_disclaimer_no_review">Lightning은 애드온 코드를 검토하거나 검사하지 않습니다. 작성자는 처음으로 게시할 때 승인을 받지만 이것이 추가 기능이 안전하다는 의미는 아닙니다.</string>
     <string name="custom_action_gone">이 작업은 더 이상 수행할 수 없습니다.</string>
     <string name="plugin_notification_reader_off">스크린 리더가 꺼져 있습니다</string>
     <string name="plugin_notification_channel_quiet">%s(조용함)</string>
@@ -2647,8 +2646,8 @@ TalkBack 설정에서 이러한 제스처가 수행하는 동작을 변경할 �
     <string name="title_pref_braille_display_typing">점자 디스플레이에서 입력</string>
     <string name="summary_pref_braille_display_typing">디스플레이에서 입력한 텍스트가 텍스트 필드에 전달되는 방식</string>
     <string name="braille_display_typing_auto">자동</string>
-    <string name="braille_display_typing_keyboard">NVMA 점자 키보드</string>
-    <string name="bd_typing_enable_keyboard">키보드 설정에서 NVMA 점자 키보드를 켜세요</string>
+    <string name="braille_display_typing_keyboard">Lightning 점자 키보드</string>
+    <string name="bd_typing_enable_keyboard">키보드 설정에서 Lightning 점자 키보드를 켜세요</string>
     <string name="assistant_yes_keywords">예|확인|네</string>
     <string name="assistant_no_keywords">아니요|취소</string>
     <string name="assistant_time_phrases">몇 시|시간</string>
@@ -2757,4 +2756,9 @@ TalkBack 설정에서 이러한 제스처가 수행하는 동작을 변경할 �
 </plurals>
 <string name="simple_edit_already_open">간단한 텍스트 편집이 이미 열려 있습니다</string>
 <string name="simple_edit_copy_failed">텍스트를 복사할 수 없습니다</string>
+<string name="title_pref_ses_uyanik">오디오 출력 깨어 있게 유지</string>
+<string name="ses_uyanik_kisa">음성 후 잠시 동안</string>
+<string name="summary_pref_ses_uyanik">일부 휴대전화는 오디오 출력을 절전 상태로 전환하여 스와이프할 때마다 음성이 늦게 시작됩니다. 음성 후 잠시 동안: 터치부터 음성이 끝난 후 3초까지 유지합니다. 항상: 스크린 리더를 사용하는 동안. 화면이 꺼져 있거나 통화 중이거나 앱이 녹음 중일 때는 작동하지 않으므로 음성 어시스턴트가 계속 사용자의 말을 들을 수 있습니다.</string>
+<string name="title_pref_tim_durum_hilesi">빠른 터치 상태(실험적)</string>
+<string name="summary_pref_tim_durum_hilesi">일부 다른 스크린 리더처럼 시스템을 기다리지 않고 터치 상태를 즉시 업데이트합니다. Android의 숨겨진 인터페이스를 사용하므로 터치나 동작이 이상하면 끄세요. 고급 동작 감지가 필요합니다.</string>
 </resources>

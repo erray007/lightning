@@ -3,7 +3,7 @@
     <string name="search_menu_title">Search</string>
     <string name="status_bar_notification_info_overflow">999+</string>
     <string name="accessibility_pad_subtitle">Tap anywhere on the screen.</string>
-    <string name="accessibility_pad_title">NVMA test pad</string>
+    <string name="accessibility_pad_title">Lightning test pad</string>
     <string name="axis_character">Granularity set to Navigate by character.</string>
     <string name="axis_document">Navigate by document</string>
     <string name="axis_heading">Navigate by heading</string>
@@ -90,7 +90,7 @@
     <string name="label_dialog_title_edit">Edit label</string>
     <string name="label_dialog_title_remove">Remove label</string>
     <string name="label_edit_dialog_text">Create or edit labels for customisable items.</string>
-    <string name="label_manager_no_packages_message">Custom labels will be shown here. While NVMA is on, create a custom label by tapping an icon, button, or tab, then double tapping and holding with 3 fingers anywhere on the screen.</string>
+    <string name="label_manager_no_packages_message">Custom labels will be shown here. While Lightning is on, create a custom label by tapping an icon, button, or tab, then double tapping and holding with 3 fingers anywhere on the screen.</string>
     <string name="label_manager_package_title">Manage Labels for %1$s</string>
     <string name="label_manager_summary_title">Manage custom labels</string>
     <string name="label_manager_timestamp_text">Last modified %s</string>
@@ -177,10 +177,10 @@
     <string name="pad_two_finger_triple_tap">Triple tap with two fingers</string>
     <string name="pad_two_finger_triple_tap_summary">Status bar information such as time and date, signal strength, Bluetooth, and battery power will be read aloud.</string>
     <string name="pad_two_finger_triple_tap_summary_china">Status bar information such as time and date, signal strength, Bluetooth, and battery power will be read aloud.</string>
-    <string name="permission_labeling_desc">This app can access, modify, and delete custom labels spoken by NVMA.</string>
-    <string name="permission_labeling_label">Manage TalkBack customised labels</string>
-    <string name="permission_talkback_desc">This app can detect gestures for NVMA and give voice feedback to users.</string>
-    <string name="permission_talkback_label">Control NVMA</string>
+    <string name="permission_labeling_desc">This app can access, modify, and delete custom labels spoken by Lightning.</string>
+    <string name="permission_labeling_label">Manage Lightning customised labels</string>
+    <string name="permission_talkback_desc">This app can detect gestures for Lightning and give voice feedback to users.</string>
+    <string name="permission_talkback_label">Control Lightning</string>
     <string name="pref_keyboard_shortcut_title">Keyboard shortcuts</string>
     <string name="pref_keyboard_shortcut_summary">List and change what each key combination does, including fixed system shortcuts that cannot be reassigned</string>
     <string name="pref_keycombo_shortcut_context_function_updown_summary">Change the setting for the currently selected Quick menu option.</string>
@@ -258,13 +258,13 @@
     <string name="summary_pref_global_menu">Choose which items appear in the global context menu</string>
     <string name="summary_pref_hw_double_tap">Read the key name aloud when pressed. Double press to use the key.</string>
     <string name="summary_pref_intonation">"Set voice feedback to use a different pitch when you're entering text with the keyboard."</string>
-    <string name="summary_pref_pad_category_summary">Practise NVMA gestures on the test pad.</string>
+    <string name="summary_pref_pad_category_summary">Practise Lightning gestures on the test pad.</string>
     <string name="summary_pref_phonetic_letters">When reading letters aloud, use the corresponding word from the phonetic alphabet instead of the letter name.</string>
     <string name="summary_pref_proximity">Mute voice feedback when the proximity sensor is covered.</string>
     <string name="summary_pref_reading_controls">Choose which reading levels are available</string>
     <string name="summary_pref_shake_to_read_threshold">Shake your phone to hear screen text read aloud continuously.</string>
     <string name="summary_pref_speak_screenoff">Read notifications aloud while the screen is off.</string>
-    <string name="summary_pref_use_audio_focus">Reduce the volume of other audio while NVMA reads aloud.</string>
+    <string name="summary_pref_use_audio_focus">Reduce the volume of other audio while Lightning reads aloud.</string>
     <string name="symbol_almost_equals">Almost equal to</string>
     <string name="symbol_ampersand">And</string>
     <string name="symbol_angle_bracket_left">Less than</string>
@@ -404,9 +404,8 @@
     <string name="talkback_noti_summary">Tap to go to accessibility settings.</string>
     <string name="talkback_off">%s off</string>
     <string name="talkback_on">%s on</string>
-    <string name="talkback_preferences_title">NVMA settings</string>
+    <string name="talkback_preferences_title">Lightning settings</string>
     <string name="talkback_service_description">Get voice feedback. For example, hear what you can interact with on each screen. Tap items to select them and hear what they are. Double tap an item to perform the related action.</string>
-    <string name="talkback_title">Non Visual Mobile Access</string>
     <string name="template_alert_dialog_template">Alert %s</string>
     <string name="template_button">%1$s button</string>
     <string name="template_capital_letter">Capital %s</string>
@@ -644,8 +643,8 @@
     <string name="value_volume_75_percent">75% of media volume</string>
     <string name="value_volume_n_percent">%s of media volume</string>
     <string name="vibration_context_string">Vibration feedback</string>
-    <string name="warning_notification_text">NVMA turned on. Voice feedback now provided.</string>
-    <string name="wraning_notification_text_for_dream">NVMA turned on. Voice feedback now provided. To turn off, press Volume up and Power keys.</string>
+    <string name="warning_notification_text">Lightning turned on. Voice feedback now provided.</string>
+    <string name="wraning_notification_text_for_dream">Lightning turned on. Voice feedback now provided. To turn off, press Volume up and Power keys.</string>
     <string name="app_name">Executor</string>
     <string name="axis_default_web_view_behavior">Navigate by default web view behavior.</string>
     <string name="button_accept_changed_gesture_mappings">Accept gestures</string>
@@ -654,8 +653,8 @@
     <string name="context_menu_setting_store">context_menu_setting_store</string>
     <string name="cursor_color_string">@string/title_pref_cursor_color</string>
     <string name="custom_action_context_string">Custom action</string>
-    <string name="dialog_message_suspend_talkback">Are you sure? Your device will not provide feedback and Explore by Touch will be disabled. You can resume TalkBack from notifications, by returning to the lockscreen, or through the volume key shortcut.</string>
-    <string name="dialog_title_suspend_talkback">Suspend TalkBack?</string>
+    <string name="dialog_message_suspend_talkback">Are you sure? Your device will not provide feedback and Explore by Touch will be disabled. You can resume Lightning from notifications, by returning to the lockscreen, or through the volume key shortcut.</string>
+    <string name="dialog_title_suspend_talkback">Suspend Lightning?</string>
     <string name="dim_screen_timer">%1$d:%2$s</string>
     <string name="focus_on_speech_context_string">@string/title_pref_use_audio_focus</string>
     <string name="global_context_menu_title">Global Context Menu</string>
@@ -682,7 +681,7 @@
     <string name="keycombo_menu_global_home">Home</string>
     <string name="keycombo_menu_global_notifications">Notifications</string>
     <string name="keycombo_menu_global_recent">Recent apps</string>
-    <string name="keycombo_menu_global_suspend">Pause TalkBack</string>
+    <string name="keycombo_menu_global_suspend">Pause Lightning</string>
     <string name="keycombo_menu_granularity_decrease">Previous navigation setting</string>
     <string name="keycombo_menu_granularity_increase">Next navigation setting</string>
     <string name="keycombo_menu_navigate_first">Navigate to first item</string>
@@ -729,7 +728,7 @@
     <string name="keycombo_shortcut_speak_statusbar_info">keycombo_shortcut_speak_statusbar_info</string>
     <string name="keycombo_unassigned">Unassigned</string>
     <string name="keys_feedback_context_string">@string/title_pref_hw_double_tap</string>
-    <string name="label_talkback_context_menu">TalkBack global context menu</string>
+    <string name="label_talkback_context_menu">Lightning global context menu</string>
     <string name="local_context_menu_title">Local Context Menu</string>
     <string name="logging_help_chaging_granularity_page">4953</string>
     <string name="logging_help_editing_text_page">4954</string>
@@ -777,13 +776,13 @@
     <string name="logging_settings_quick_menu_event_speech_rate">4924</string>
     <string name="logging_settings_quick_menu_event_vibration_feedback">4931</string>
     <string name="logging_settings_quick_menu_page">4922</string>
-    <string name="message_resume_keyguard">You can resume TalkBack from the notifications shade or by returning to the lock screen.</string>
-    <string name="message_resume_manual">You can resume TalkBack from the notifications shade.</string>
-    <string name="message_resume_screen_on">You can resume TalkBack from the notifications shade or by turning the screen on.</string>
+    <string name="message_resume_keyguard">You can resume Lightning from the notifications shade or by returning to the lock screen.</string>
+    <string name="message_resume_manual">You can resume Lightning from the notifications shade.</string>
+    <string name="message_resume_screen_on">You can resume Lightning from the notifications shade or by turning the screen on.</string>
     <string name="notification_message_talkback_gestures_changed">Tap to review changes to accessibility gestures</string>
     <string name="notification_message_talkback_suspended">Tap to resume</string>
-    <string name="notification_title_talkback_gestures_changed">TalkBack gestures changed</string>
-    <string name="notification_title_talkback_suspended">TalkBack is suspended</string>
+    <string name="notification_title_talkback_gestures_changed">Lightning gestures changed</string>
+    <string name="notification_title_talkback_suspended">Lightning is suspended</string>
     <string name="override_keycombo">Key already in use</string>
     <string name="override_keycombo_message_two_params">"This key combination is used for '%1$s' action. Do you want to clear it and assign this shortcut to '%2$s'?"</string>
     <string name="pad_finger_triple_tap_summary">Zooming in Google</string>
@@ -1194,9 +1193,9 @@
     <string name="resume_screen_on">SCREEN_ON</string>
     <string name="screen_brightness_restored">Screen brightness restored</string>
     <string name="screen_dimmed">Screen dimmed</string>
-    <string name="screen_dimming_exit_instruction_line1">TalkBack accessibility service has dimmed the screen.</string>
+    <string name="screen_dimming_exit_instruction_line1">Lightning accessibility service has dimmed the screen.</string>
     <string name="screen_dimming_exit_instruction_line2">Undo by pressing Volume Up and Volume Down keys together three times quickly.</string>
-    <string name="screen_dimming_exit_instruction_line3">Screen dim can be controlled from TalkBack Settings.</string>
+    <string name="screen_dimming_exit_instruction_line3">Screen dim can be controlled from Lightning Settings.</string>
     <string name="seek_control_context_string">Seek control</string>
     <string name="shortcut_first_in_screen">Focus first item on screen</string>
     <string name="shortcut_last_in_screen">Focus last item on screen</string>
@@ -1289,19 +1288,19 @@
     <string name="pref_text_edit_gestures_key" translatable="false">pref_text_edit_gestures</string>
     <string name="show_suspend_warning_label">Always show this warning</string>
     <string name="summary_pref_web_scripts">Download accessibility data for web content.</string>
-    <string name="talkback_built_in_gesture_change_details">"This version of TalkBack includes changes to the default accessibility gestures.
+    <string name="talkback_built_in_gesture_change_details">"This version of Lightning includes changes to the default accessibility gestures.
 
 The up-then-down gesture will allow you to move to the first item on the screen, and the down-then-up gesture will move to the last item.
 
 The reading granularity can now be changed by focusing an item, then selecting a granularity from the local context menu.
 
-You can change the actions performed by these gestures in TalkBack Settings."</string>
-    <string name="talkback_gesture_change_details">"This version of TalkBack includes changes to the default accessibility gestures. The actions associated with these gestures can be customized within TalkBack settings. When Explore by touch is enabled, you can use the following gestures to perform certain actions.
+You can change the actions performed by these gestures in Lightning Settings."</string>
+    <string name="talkback_gesture_change_details">"This version of Lightning includes changes to the default accessibility gestures. The actions associated with these gestures can be customized within Lightning settings. When Explore by touch is enabled, you can use the following gestures to perform certain actions.
 
 %1$s"</string>
     <string name="talkback_preferences_subtitle">Version %1$s</string>
-    <string name="talkback_resumed">TalkBack resumed</string>
-    <string name="talkback_suspended">TalkBack suspended</string>
+    <string name="talkback_resumed">Lightning resumed</string>
+    <string name="talkback_suspended">Lightning suspended</string>
     <string name="tap_sensitivity_high">High</string>
     <string name="tap_sensitivity_low">Low</string>
     <string name="tap_sensitivity_lowest">Lowest</string>
@@ -1397,8 +1396,8 @@ You can change the actions performed by these gestures in TalkBack Settings."</s
     <string name="pref_general_app_language_title">App language</string>
     <string name="pref_general_app_language_system">System default</string>
     <string name="title_pref_night_mode">Theme</string>
-<string name="title_pref_dim_bright_on_start">Bright screen when NVMA starts</string>
-<string name="summary_pref_dim_bright_on_start">Dark screen is turned off each time NVMA starts, including after a phone restart. You can still turn it on from the menu.</string>
+<string name="title_pref_dim_bright_on_start">Bright screen when Lightning starts</string>
+<string name="summary_pref_dim_bright_on_start">Dark screen is turned off each time Lightning starts, including after a phone restart. You can still turn it on from the menu.</string>
     <string name="pref_general_accessibility_settings_title">Accessibility settings</string>
     <string name="pref_general_accessibility_settings_summary">Open the system accessibility settings</string>
     <string name="pref_general_app_info_title">App info</string>
@@ -1409,8 +1408,8 @@ You can change the actions performed by these gestures in TalkBack Settings."</s
     <string name="summary_pref_autostart">On Xiaomi, Huawei, Oppo and similar phones you may need to enable auto-start so the screen reader can come back on its own after a swipe-away</string>
     <string name="pref_general_telegram_title">Join our groups</string>
     <string name="pref_general_telegram_summary">Pick one of our Telegram groups to share feedback and get help</string>
-    <string name="telegram_group_turkiye">NVMA users — official Türkiye group</string>
-    <string name="telegram_group_global">NVMA — official global group</string>
+    <string name="telegram_group_turkiye">Lightning users — official Türkiye group</string>
+    <string name="telegram_group_global">Lightning — official global group</string>
     <string name="pref_play_store_title">View on Google Play</string>
     <string name="pref_play_store_summary">Open this app\'s page on Google Play to check for updates, rate it or share it with others</string>
     <string name="title_pref_show_privacy_policy">Privacy policy</string>
@@ -2121,7 +2120,7 @@ You can change the actions performed by these gestures in TalkBack Settings."</s
     <string name="assistant_only_simple">The description model is not installed. In this version I can only do simple tasks: call a contact, set an alarm, open an app, or tell the time and battery level.</string>
     <string name="assistant_send_button">Send</string>
     <string name="assistant_time_is">The time is %1$s.</string>
-    <string name="assistant_title">NVMA Assistant</string>
+    <string name="assistant_title">Lightning Assistant</string>
     <string name="shortcut_dim_screen">Dim screen</string>
     <string name="shortcut_lock_screen">Lock screen</string>
     <string name="pref_ekolayzer_kategori_key" translatable="false">pref_ekolayzer_kategori</string>
@@ -2604,7 +2603,7 @@ You can change the actions performed by these gestures in TalkBack Settings."</s
     <string name="braille_first_line">First line</string>
     <string name="braille_hold_title_multi_fmt">Hold dots %1$s</string>
     <string name="braille_hold_title_single_fmt">Hold dot %1$s</string>
-    <string name="braille_ime_label">NVMA Braille Keyboard</string>
+    <string name="braille_ime_label">Lightning Braille Keyboard</string>
     <string name="braille_keyboard_closed">Keyboard closed</string>
     <string name="braille_keyboard_ready">Braille keyboard ready</string>
     <string name="braille_lang_ar_g1">Arabic Grade 1</string>
@@ -3155,7 +3154,7 @@ You can change the actions performed by these gestures in TalkBack Settings."</s
 <string name="eklenti_izin_microphone">Microphone</string>
 <string name="eklenti_izin_desteklenmiyor">Unsupported permission: %1$s</string>
 <string name="eklenti_izin_sor">%1$s wants to: %2$s. Allow?</string>
-<string name="eklenti_izin_ayarlar">Permission is blocked. Open NVMA\'s app settings?</string>
+<string name="eklenti_izin_ayarlar">Permission is blocked. Open Lightning\'s app settings?</string>
 <string name="eklenti_magaza_izin_sor">This plugin will be able to: %1$s. Install?</string>
     <string name="eklenti_ceviri_bozuk">%1$s translation file could not be read and will be ignored.</string>
     <string name="eklenti_guvenlik_uyarisi">This plugin can do anything on your phone: read the screen, access the internet and touch on your behalf. Install it only from sources you trust.</string>
@@ -3163,7 +3162,7 @@ You can change the actions performed by these gestures in TalkBack Settings."</s
     <string name="eklenti_kuruldu">%1$s installed</string>
     <string name="eklenti_kurulamadi">Could not install the plugin: %1$s</string>
     <string name="eklenti_paket_gecersiz">This is not a valid plugin package. Problem: %1$s</string>
-    <string name="eklenti_degil">This is not an NVMA plugin.</string>
+    <string name="eklenti_degil">This is not a Lightning plugin.</string>
     <string name="eklenti_surum_yeni">This plugin needs a newer version of the app (version code %1$d or later).</string>
     <string name="eklenti_betik_calistir">Run a script</string>
     <string name="eklenti_etkinlestir">Enable</string>
@@ -3204,14 +3203,14 @@ You can change the actions performed by these gestures in TalkBack Settings."</s
     <string name="eklenti_ceviri_eksik">%1$s: %2$d lines are not translated.</string>
     <string name="eklenti_dil_adi_gecersiz">%1$s is not a valid language name.</string>
 <string name="store_disclaimer_title">Plugin store: read this first</string>
-<string name="store_disclaimer_intro">Plugins run inside NVMA with full privileges. A plugin you install can do the following:</string>
+<string name="store_disclaimer_intro">Plugins run inside Lightning with full privileges. A plugin you install can do the following:</string>
 <string name="store_disclaimer_risk_1">It can read everything on your screen, including your messages, passwords, and bank and card details.</string>
 <string name="store_disclaimer_risk_2">It can tap, type, open and close apps, send messages, and make calls on your behalf.</string>
 <string name="store_disclaimer_risk_3">It can send what it reads to other places over the internet.</string>
-<string name="store_disclaimer_risk_4">It can change or silence what NVMA reads. A faulty plugin can make the screen reader behave unexpectedly, slow down, or become unusable.</string>
+<string name="store_disclaimer_risk_4">It can change or silence what Lightning reads. A faulty plugin can make the screen reader behave unexpectedly, slow down, or become unusable.</string>
 <string name="store_disclaimer_risk_5">It can use up your battery and data allowance.</string>
-<string name="store_disclaimer_no_review">NVMA does not review or inspect the code of add-ons. Authors are approved when they publish for the first time, but that does not mean an add-on is safe.</string>
-<string name="store_disclaimer_liability">By installing a plugin, you accept that responsibility for any problem it may cause belongs to you and the plugin\'s author. This includes data loss, leaking of personal information, financial loss, and your phone or screen reader not working properly. The NVMA developer cannot be held responsible for these problems.</string>
+<string name="store_disclaimer_no_review">Lightning does not review or inspect the code of add-ons. Authors are approved when they publish for the first time, but that does not mean an add-on is safe.</string>
+<string name="store_disclaimer_liability">By installing a plugin, you accept that responsibility for any problem it may cause belongs to you and the plugin\'s author. This includes data loss, leaking of personal information, financial loss, and your phone or screen reader not working properly. The Lightning developer cannot be held responsible for these problems.</string>
 <string name="store_disclaimer_advice">Only install plugins from authors you know and trust. Before installing, you can read the plugin\'s description and inspect its code with the View source action.</string>
 <string name="store_disclaimer_remedy">If a plugin causes problems, you can disable or remove it from the Plugins screen.</string>
 <string name="store_disclaimer_accept_check">I have read these risks and I accept responsibility</string>
@@ -3266,7 +3265,7 @@ You can change the actions performed by these gestures in TalkBack Settings."</s
 <string name="store_disabled">%1$s disabled</string>
 <string name="store_refreshing">Refreshing the list</string>
 <string name="store_refreshed">List refreshed</string>
-<string name="store_requires_version">NVMA %1$d or later is required</string>
+<string name="store_requires_version">Lightning %1$d or later is required</string>
 <string name="store_detail_author">Author: %1$s</string>
 <string name="store_detail_owner">GitHub owner: %1$s</string>
 <string name="store_detail_installed">Installed version: %1$s</string>
@@ -3274,7 +3273,7 @@ You can change the actions performed by these gestures in TalkBack Settings."</s
 <string name="store_detail_changelog">What\'s new: %1$s</string>
 <string name="store_detail_size">Size: %1$s</string>
 <string name="store_downloads">Downloads: %1$s</string>
-<string name="store_detail_min_version">Minimum NVMA version: %1$d</string>
+<string name="store_detail_min_version">Minimum Lightning version: %1$d</string>
 <string name="store_detail_languages">Languages: %1$s</string>
 <string name="store_detail_not_in_store">Installed manually, not in the store</string>
 <string name="store_menu_refresh">Refresh list</string>
@@ -3507,8 +3506,8 @@ You can change the actions performed by these gestures in TalkBack Settings."</s
 <string name="title_pref_braille_display_typing">Typing from the braille display</string>
 <string name="summary_pref_braille_display_typing">How text typed on the display reaches the text field</string>
 <string name="braille_display_typing_auto">Automatic</string>
-<string name="braille_display_typing_keyboard">NVMA braille keyboard</string>
-<string name="bd_typing_enable_keyboard">Turn on NVMA braille keyboard in keyboard settings</string>
+<string name="braille_display_typing_keyboard">Lightning braille keyboard</string>
+<string name="bd_typing_enable_keyboard">Turn on Lightning braille keyboard in keyboard settings</string>
 <string name="battery_power_connected">Charging, battery level %1$d percent.</string>
 <string name="battery_power_disconnected">Charging stopped, battery level %1$d percent.</string>
 <string name="assistant_yes_keywords">yes|confirm|ok</string>
@@ -3621,4 +3620,14 @@ You can change the actions performed by these gestures in TalkBack Settings."</s
 </plurals>
 <string name="simple_edit_already_open">Simple text editing is already open</string>
 <string name="simple_edit_copy_failed">The text could not be copied</string>
+<string name="pref_ses_uyanik_key" translatable="false">pref_ses_uyanik</string>
+<string name="ses_uyanik_deger_kapali" translatable="false">kapali</string>
+<string name="ses_uyanik_deger_kisa" translatable="false">kisa</string>
+<string name="ses_uyanik_deger_hep" translatable="false">hep</string>
+<string name="title_pref_ses_uyanik">Keep audio output awake</string>
+<string name="ses_uyanik_kisa">Briefly after speech</string>
+<string name="summary_pref_ses_uyanik">Some phones put the audio output to sleep, so speech starts late after each swipe. Briefly after speech: kept awake from a touch until 3 seconds after speech. Always: while the screen reader is in use. Never with the screen off, during calls or while an app records, so voice assistants still hear you.</string>
+<string name="pref_tim_durum_hilesi_key" translatable="false">pref_tim_durum_hilesi</string>
+<string name="title_pref_tim_durum_hilesi">Fast touch state (experimental)</string>
+<string name="summary_pref_tim_durum_hilesi">Updates the touch state at once instead of waiting for the system, as some other screen readers do. Uses a hidden Android interface; turn it off if touches or gestures misbehave. Needs advanced gesture detection.</string>
 </resources>

@@ -463,6 +463,16 @@
         <item>akilli</item>
         <item>hep</item>
     </string-array>
+<string-array name="ses_uyanik_entries" translatable="false">
+<item>@string/hizli_fiske_kapali</item>
+<item>@string/ses_uyanik_kisa</item>
+<item>@string/hizli_fiske_hep</item>
+</string-array>
+<string-array name="ses_uyanik_values" translatable="false">
+<item>@string/ses_uyanik_deger_kapali</item>
+<item>@string/ses_uyanik_deger_kisa</item>
+<item>@string/ses_uyanik_deger_hep</item>
+</string-array>
     <string-array name="pref_speech_rate_entries" translatable="false">
         <item>%400</item>
         <item>%350</item>

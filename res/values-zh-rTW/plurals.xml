@@ -14,8 +14,8 @@
         <item quantity="other">%d 秒</item>
     </plurals>
     <plurals name="template_list_item_count">
-    <item quantity="one">共 %1$d 個項目，Talkback 將略過其中 %2$d 個</item>
-    <item quantity="other">共 %1$d 個項目，Talkback 將略過其中 %2$d 個</item>
+    <item quantity="one">共 %1$d 個項目，Lightning 將略過其中 %2$d 個</item>
+    <item quantity="other">共 %1$d 個項目，Lightning 將略過其中 %2$d 個</item>
   </plurals>
     <plurals name="template_list_row_count">
     <item quantity="one">%1$d 個列</item>

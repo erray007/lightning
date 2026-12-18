@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="accessibility_pad_subtitle">Tap anywhere on the screen.</string>
-    <string name="accessibility_pad_title">NVMA test pad</string>
+    <string name="accessibility_pad_title">Lightning test pad</string>
     <string name="axis_character">Granularity set to Navigate by character.</string>
     <string name="axis_document">Navigate by document</string>
     <string name="axis_heading">Navigate by heading</string>
@@ -81,7 +81,7 @@
     <string name="label_dialog_title_edit">Edit label</string>
     <string name="label_dialog_title_remove">Remove label</string>
     <string name="label_edit_dialog_text">Create or edit labels for customizable items.</string>
-    <string name="label_manager_no_packages_message">Custom labels will be shown here. While NVMA is on, create a custom label by tapping an icon, button, or tab, then double tapping and holding with 3 fingers anywhere on the screen.</string>
+    <string name="label_manager_no_packages_message">Custom labels will be shown here. While Lightning is on, create a custom label by tapping an icon, button, or tab, then double tapping and holding with 3 fingers anywhere on the screen.</string>
     <string name="label_manager_package_title">Manage Labels for %1$s</string>
     <string name="label_manager_summary_title">Manage custom labels</string>
     <string name="label_manager_timestamp_text">Last modified %s</string>
@@ -168,10 +168,10 @@
     <string name="pad_two_finger_triple_tap">Triple tap with two fingers.</string>
     <string name="pad_two_finger_triple_tap_summary">Status bar information such as time and date, signal strength, Bluetooth, and battery power will be read aloud.</string>
     <string name="pad_two_finger_triple_tap_summary_china">Status bar information such as time and date, signal strength, Bluetooth, and battery power will be read aloud.</string>
-    <string name="permission_labeling_desc">This app can access, modify, and delete custom labels spoken by NVMA.</string>
-    <string name="permission_labeling_label">Manage NVMA custom labels</string>
-    <string name="permission_talkback_desc">This app can detect gestures for NVMA and give voice feedback to users.</string>
-    <string name="permission_talkback_label">Control NVMA</string>
+    <string name="permission_labeling_desc">This app can access, modify, and delete custom labels spoken by Lightning.</string>
+    <string name="permission_labeling_label">Manage Lightning custom labels</string>
+    <string name="permission_talkback_desc">This app can detect gestures for Lightning and give voice feedback to users.</string>
+    <string name="permission_talkback_label">Control Lightning</string>
     <string name="pref_keyboard_shortcut_title">Keyboard shortcuts</string>
     <string name="pref_keyboard_shortcut_summary">List and change what each key combination does, including fixed system shortcuts that cannot be reassigned</string>
     <string name="pref_keycombo_shortcut_context_function_updown_summary">Change the setting for the currently selected Quick menu option.</string>
@@ -248,12 +248,12 @@
     <string name="summary_pref_context_menu_setting">Select functions and settings to be shown when you swipe left or right with 3 fingers.</string>
     <string name="summary_pref_hw_double_tap">Read the key name aloud when pressed. Double press to use the key.</string>
     <string name="summary_pref_intonation">"Set voice feedback to use a different pitch when you're entering text with the keyboard."</string>
-    <string name="summary_pref_pad_category_summary">Practice NVMA gestures on the test pad.</string>
+    <string name="summary_pref_pad_category_summary">Practice Lightning gestures on the test pad.</string>
     <string name="summary_pref_phonetic_letters">When reading letters aloud, use the corresponding word from the phonetic alphabet instead of the letter name.</string>
     <string name="summary_pref_proximity">Mute voice feedback when the proximity sensor is covered.</string>
     <string name="summary_pref_shake_to_read_threshold">Shake your phone to hear screen text read aloud continuously.</string>
     <string name="summary_pref_speak_screenoff">Read notifications aloud while the screen is off.</string>
-    <string name="summary_pref_use_audio_focus">Reduce the volume of other audio while NVMA reads aloud.</string>
+    <string name="summary_pref_use_audio_focus">Reduce the volume of other audio while Lightning reads aloud.</string>
     <string name="summary_pref_wrap_around">When you reach the last item, continue from the first item</string>
     <string name="title_pref_scroll_page_at_list_end">Turn page when content ends</string>
     <string name="summary_pref_scroll_page_at_list_end">When the content cannot scroll any further, scroll the page or tab that contains it</string>
@@ -397,9 +397,8 @@
     <string name="talkback_noti_summary">Tap to go to accessibility settings.</string>
     <string name="talkback_off">%s off</string>
     <string name="talkback_on">%s on</string>
-    <string name="talkback_preferences_title">NVMA settings</string>
+    <string name="talkback_preferences_title">Lightning settings</string>
     <string name="talkback_service_description">Give voice feedback. For example, hear what you can interact with on each screen. Tap items to select them and hear what they are. Double tap an item to perform the related action. Scroll with 2 fingers.</string>
-    <string name="talkback_title">Non Visual Mobile Access</string>
     <string name="template_alert_dialog_template">Alert %s</string>
     <string name="template_button">%1$s button</string>
     <string name="template_capital_letter">Capital %s</string>
@@ -518,8 +517,8 @@
     <string name="value_volume_75_percent">75% of media volume</string>
     <string name="value_volume_n_percent">%s of media volume</string>
     <string name="vibration_context_string">Vibration feedback</string>
-    <string name="warning_notification_text">NVMA turned on. Voice feedback now provided.</string>
-    <string name="wraning_notification_text_for_dream">NVMA turned on. To turn off, quickly press and release Power key and Volume up key together.</string>
+    <string name="warning_notification_text">Lightning turned on. Voice feedback now provided.</string>
+    <string name="wraning_notification_text_for_dream">Lightning turned on. To turn off, quickly press and release Power key and Volume up key together.</string>
     <string name="custom_action_activate">Activate</string>
     <string name="one_finger_gestures_title">1 finger</string>
     <string name="two_finger_gestures_title">2 fingers</string>
@@ -572,8 +571,8 @@
     <string name="pref_general_app_language_title">App language</string>
     <string name="pref_general_app_language_system">System default</string>
     <string name="title_pref_night_mode">Theme</string>
-<string name="title_pref_dim_bright_on_start">Bright screen when NVMA starts</string>
-<string name="summary_pref_dim_bright_on_start">Dark screen is turned off each time NVMA starts, including after a phone restart. You can still turn it on from the menu.</string>
+<string name="title_pref_dim_bright_on_start">Bright screen when Lightning starts</string>
+<string name="summary_pref_dim_bright_on_start">Dark screen is turned off each time Lightning starts, including after a phone restart. You can still turn it on from the menu.</string>
     <string name="pref_general_accessibility_settings_title">Accessibility settings</string>
     <string name="pref_general_accessibility_settings_summary">Open the system accessibility settings</string>
     <string name="pref_general_app_info_title">App info</string>
@@ -912,7 +911,7 @@
     <string name="assistant_only_simple">The description model is not installed. In this version I can only do simple tasks: call a contact, set an alarm, open an app, or tell the time and battery level.</string>
     <string name="assistant_send_button">Send</string>
     <string name="assistant_time_is">The time is %1$s.</string>
-    <string name="assistant_title">NVMA Assistant</string>
+    <string name="assistant_title">Lightning Assistant</string>
     <string name="assistant_typing">Assistant is writing…</string>
     <string name="gemini_no_api_key">Gemini API key is not set</string>
     <string name="gemini_no_focus">No focused item</string>
@@ -1191,7 +1190,7 @@
     <string name="braille_first_line">First line</string>
     <string name="braille_hold_title_multi_fmt">Hold dots %1$s</string>
     <string name="braille_hold_title_single_fmt">Hold dot %1$s</string>
-    <string name="braille_ime_label">NVMA Braille Keyboard</string>
+    <string name="braille_ime_label">Lightning Braille Keyboard</string>
     <string name="braille_keyboard_closed">Keyboard closed</string>
     <string name="braille_keyboard_ready">Braille keyboard ready</string>
     <string name="braille_lang_ar_g1">Arabic Grade 1</string>
@@ -1429,8 +1428,8 @@
     <string name="restore_confirm_title">Restore backup?</string>
     <string name="restore_confirm_message">Current settings, sound themes, labels and dictionaries will be overwritten.</string>
     <string name="shortcut_clear_edit_text">Clear text field</string>
-    <string name="telegram_group_turkiye">NVMA users - official Turkiye group</string>
-    <string name="telegram_group_global">NVMA - official global group</string>
+    <string name="telegram_group_turkiye">Lightning users - official Turkiye group</string>
+    <string name="telegram_group_global">Lightning - official global group</string>
     <string name="pref_play_store_title">View on Google Play</string>
     <string name="pref_play_store_summary">Open this app\'s page on Google Play to check for updates, rate it or share it with others</string>
     <string name="braille_emoji_act_search">Emoji search on/off</string>
@@ -1510,7 +1509,7 @@
     <string name="eklenti_guncelleme_surum">Update: %1$s → %2$s</string>
     <string name="eklenti_paket_dilleri">Languages: %1$s</string>
     <string name="eklenti_ceviri_bozuk">%1$s translation file could not be read and will be ignored.</string>
-    <string name="eklenti_degil">This is not an NVMA plugin.</string>
+    <string name="eklenti_degil">This is not a Lightning plugin.</string>
     <string name="eklenti_klasorden_paketle">Pack from folder</string>
     <string name="eklenti_klasorden_paketle_ozet">Turns a folder with manifest.json and main.lua into a .dgp package</string>
     <string name="eklenti_paketlendi">%1$s packed.</string>

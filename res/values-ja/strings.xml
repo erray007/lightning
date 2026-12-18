@@ -3,7 +3,7 @@
     <string name="search_menu_title">検索</string>
     <string name="status_bar_notification_info_overflow">999+</string>
     <string name="accessibility_pad_subtitle">画面の任意の場所をタップして操作します。</string>
-    <string name="accessibility_pad_title">NVMAテストパッド</string>
+    <string name="accessibility_pad_title">Lightningテストパッド</string>
     <string name="axis_character">移動の精度を文字単位に設定しました。</string>
     <string name="axis_document">ドキュメント単位で移動</string>
     <string name="axis_heading">見出し単位で移動</string>
@@ -83,7 +83,7 @@
     <string name="label_dialog_title_edit">ラベルを編集</string>
     <string name="label_dialog_title_remove">ラベルを削除</string>
     <string name="label_edit_dialog_text">カスタマイズアイテムのラベルを作成または編集します。</string>
-    <string name="label_manager_no_packages_message">ここにカスタムラベルが表示されます。NVMAがONのときに、アイコン、ボタン、またはタブをタップしてから、画面の任意の場所を3本の指でダブルタップして長押しすると、カスタムラベルが作成されます。</string>
+    <string name="label_manager_no_packages_message">ここにカスタムラベルが表示されます。LightningがONのときに、アイコン、ボタン、またはタブをタップしてから、画面の任意の場所を3本の指でダブルタップして長押しすると、カスタムラベルが作成されます。</string>
     <string name="label_manager_package_title">%1$sのラベルを管理</string>
     <string name="label_manager_summary_title">カスタムラベルを管理</string>
     <string name="label_manager_timestamp_text">最終更新%s</string>
@@ -170,10 +170,10 @@
     <string name="pad_two_finger_triple_tap">2本の指でトリプルタップ</string>
     <string name="pad_two_finger_triple_tap_summary">日時、電波強度、Bluetooth、バッテリー残量など、ステータスバーの情報が読み上げられます。</string>
     <string name="pad_two_finger_triple_tap_summary_china">日時、電波強度、Bluetooth、バッテリー残量など、ステータスバーの情報が読み上げられます。</string>
-    <string name="permission_labeling_desc">このアプリは、NVMAで使用されているカスタムラベルに対して、アクセス、変更、および削除ができます。</string>
-    <string name="permission_labeling_label">NVMAカスタムラベルを管理</string>
-    <string name="permission_talkback_desc">このアプリは、NVMAのジェスチャーを検出し、ユーザーに音声フィードバックを提供することができます。</string>
-    <string name="permission_talkback_label">NVMAをｺﾝﾄﾛｰﾙ</string>
+    <string name="permission_labeling_desc">このアプリは、Lightningで使用されているカスタムラベルに対して、アクセス、変更、および削除ができます。</string>
+    <string name="permission_labeling_label">Lightningカスタムラベルを管理</string>
+    <string name="permission_talkback_desc">このアプリは、Lightningのジェスチャーを検出し、ユーザーに音声フィードバックを提供することができます。</string>
+    <string name="permission_talkback_label">Lightningをｺﾝﾄﾛｰﾙ</string>
     <string name="pref_keyboard_shortcut_title">キーボードショートカット</string>
     <string name="pref_keyboard_shortcut_summary">再割り当てできない固定のシステムショートカットを含め、各キーの組み合わせの動作を一覧表示して変更します</string>
     <string name="pref_keycombo_shortcut_context_function_updown_summary">現在選択しているクイックメニューオプションの設定を変更します。</string>
@@ -250,12 +250,12 @@
     <string name="summary_pref_context_menu_setting">3本の指で左右にスワイプしたときに表示する機能と設定を選択します。</string>
     <string name="summary_pref_hw_double_tap">キーを押したときに、キーの名前を読み上げます。キーを2回押すと、キーの機能を使用できます。</string>
     <string name="summary_pref_intonation">キーボードでテキストを入力するときに、異なる音声フィードバックのトーンを使用するように設定します。</string>
-    <string name="summary_pref_pad_category_summary">テストパッドでNVMAジェスチャーの練習をします。</string>
+    <string name="summary_pref_pad_category_summary">テストパッドでLightningジェスチャーの練習をします。</string>
     <string name="summary_pref_phonetic_letters">文字を読み上げるときに、文字の名前でなく、音標文字から対応する単語を使用します。</string>
     <string name="summary_pref_proximity">近接センサーを覆うと音声フィードバックを消音します。</string>
     <string name="summary_pref_shake_to_read_threshold">端末を振ると、画面のテキストを続けて読み上げます。</string>
     <string name="summary_pref_speak_screenoff">画面OFF時に通知を読み上げます。</string>
-    <string name="summary_pref_use_audio_focus">NVMAで読み上げを行っている間は、他のオーディオの音量を下げます。</string>
+    <string name="summary_pref_use_audio_focus">Lightningで読み上げを行っている間は、他のオーディオの音量を下げます。</string>
     <string name="summary_pref_wrap_around">最後のアイテムに到達すると、最初のアイテムから続きます</string>
     <string name="title_pref_scroll_page_at_list_end">コンテンツの終わりでページを送る</string>
     <string name="summary_pref_scroll_page_at_list_end">コンテンツをこれ以上スクロールできないとき、それを含むページまたはタブをスクロールします</string>
@@ -399,9 +399,8 @@
     <string name="talkback_noti_summary">タップしてユーザー補助設定に移動します。</string>
     <string name="talkback_off">%s OFF</string>
     <string name="talkback_on">%s ON</string>
-    <string name="talkback_preferences_title">NVMA設定</string>
+    <string name="talkback_preferences_title">Lightning設定</string>
     <string name="talkback_service_description">音声フィードバックを行います。たとえば、各画面で入力操作できる内容を音声で確認することができます。アイテムをタップして選択すると、音声による内容の確認ができます。アイテムをダブルタップすると、関連する操作を実行することができます。2本の指でスクロールできます。</string>
-    <string name="talkback_title">Non Visual Mobile Access</string>
     <string name="template_alert_dialog_template">アラート%s</string>
     <string name="template_button">%1$sボタン</string>
     <string name="template_capital_letter">大文字の%s</string>
@@ -520,8 +519,8 @@
     <string name="value_volume_75_percent">メディア音量の75%</string>
     <string name="value_volume_n_percent">メディア音量の%s</string>
     <string name="vibration_context_string">バイブフィードバック</string>
-    <string name="warning_notification_text">NVMAがONになりました。音声フィードバックをご利用いただけます。</string>
-    <string name="wraning_notification_text_for_dream">NVMAがONになりました。OFFにするには、電源キーと音量アップキーを素早く同時に押してください。</string>
+    <string name="warning_notification_text">LightningがONになりました。音声フィードバックをご利用いただけます。</string>
+    <string name="wraning_notification_text_for_dream">LightningがONになりました。OFFにするには、電源キーと音量アップキーを素早く同時に押してください。</string>
     <string name="custom_action_activate">有効にする</string>
     <string name="one_finger_gestures_title">指1本</string>
     <string name="two_finger_gestures_title">2本の指</string>
@@ -593,8 +592,8 @@
     <string name="context_menu_setting_store">context_menu_setting_store</string>
     <string name="cursor_color_string">@string/title_pref_cursor_color</string>
     <string name="custom_action_context_string">カスタム操作</string>
-    <string name="dialog_message_suspend_talkback">よろしいですか？ デバイスからのフィードバックが行われなくなり、タッチガイドが無効になります。TalkBack は通知から、ロック画面に戻ることで、または音量キーのショートカットで再開できます。</string>
-    <string name="dialog_title_suspend_talkback">TalkBack を一時停止しますか？</string>
+    <string name="dialog_message_suspend_talkback">よろしいですか？ デバイスからのフィードバックが行われなくなり、タッチガイドが無効になります。Lightning は通知から、ロック画面に戻ることで、または音量キーのショートカットで再開できます。</string>
+    <string name="dialog_title_suspend_talkback">Lightning を一時停止しますか？</string>
     <string name="dim_screen_timer">%1$d:%2$s</string>
     <string name="focus_on_speech_context_string">@string/title_pref_use_audio_focus</string>
     <string name="global_context_menu_title">グローバル コンテキスト メニュー</string>
@@ -621,7 +620,7 @@
     <string name="keycombo_menu_global_home">ホーム画面</string>
     <string name="keycombo_menu_global_notifications">通知</string>
     <string name="keycombo_menu_global_recent">最近使ったアプリ</string>
-    <string name="keycombo_menu_global_suspend">TalkBack を一時停止</string>
+    <string name="keycombo_menu_global_suspend">Lightning を一時停止</string>
     <string name="keycombo_menu_granularity_decrease">前のナビゲーション設定</string>
     <string name="keycombo_menu_granularity_increase">次のナビゲーション設定</string>
     <string name="keycombo_menu_navigate_first">最初の項目へ移動</string>
@@ -668,7 +667,7 @@
     <string name="keycombo_shortcut_speak_statusbar_info">keycombo_shortcut_speak_statusbar_info</string>
     <string name="keycombo_unassigned">未割り当て</string>
     <string name="keys_feedback_context_string">@string/title_pref_hw_double_tap</string>
-    <string name="label_talkback_context_menu">TalkBack グローバル コンテキスト メニュー</string>
+    <string name="label_talkback_context_menu">Lightning グローバル コンテキスト メニュー</string>
     <string name="local_context_menu_title">ローカル コンテキスト メニュー</string>
     <string name="logging_help_chaging_granularity_page">4953</string>
     <string name="logging_help_editing_text_page">4954</string>
@@ -716,13 +715,13 @@
     <string name="logging_settings_quick_menu_event_speech_rate">4924</string>
     <string name="logging_settings_quick_menu_event_vibration_feedback">4931</string>
     <string name="logging_settings_quick_menu_page">4922</string>
-    <string name="message_resume_keyguard">TalkBack は通知シェードから、またはロック画面に戻ることで再開できます。</string>
-    <string name="message_resume_manual">TalkBack は通知シェードから再開できます。</string>
-    <string name="message_resume_screen_on">TalkBack は通知シェードから、または画面をオンにすることで再開できます。</string>
+    <string name="message_resume_keyguard">Lightning は通知シェードから、またはロック画面に戻ることで再開できます。</string>
+    <string name="message_resume_manual">Lightning は通知シェードから再開できます。</string>
+    <string name="message_resume_screen_on">Lightning は通知シェードから、または画面をオンにすることで再開できます。</string>
     <string name="notification_message_talkback_gestures_changed">タップしてユーザー補助ジェスチャの変更を確認します</string>
     <string name="notification_message_talkback_suspended">タップして再開</string>
-    <string name="notification_title_talkback_gestures_changed">TalkBack ジェスチャが変更されました</string>
-    <string name="notification_title_talkback_suspended">TalkBack は一時停止中です</string>
+    <string name="notification_title_talkback_gestures_changed">Lightning ジェスチャが変更されました</string>
+    <string name="notification_title_talkback_suspended">Lightning は一時停止中です</string>
     <string name="override_keycombo">キーは既に使用されています</string>
     <string name="override_keycombo_message_two_params">"このキーの組み合わせは \'%1$s\' の操作に使用されています。消去して、このショートカットを \'%2$s\' に割り当てますか？"</string>
     <string name="pad_finger_triple_tap_summary">Google でズーム</string>
@@ -759,9 +758,9 @@
     <string name="resume_screen_on">SCREEN_ON</string>
     <string name="screen_brightness_restored">画面の明るさを元に戻しました</string>
     <string name="screen_dimmed">画面を暗くしました</string>
-    <string name="screen_dimming_exit_instruction_line1">TalkBack ユーザー補助サービスが画面を暗くしました。</string>
+    <string name="screen_dimming_exit_instruction_line1">Lightning ユーザー補助サービスが画面を暗くしました。</string>
     <string name="screen_dimming_exit_instruction_line2">音量大キーと音量小キーを同時にすばやく 3 回押すと元に戻せます。</string>
-    <string name="screen_dimming_exit_instruction_line3">画面を暗くする機能は TalkBack の設定から制御できます。</string>
+    <string name="screen_dimming_exit_instruction_line3">画面を暗くする機能は Lightning の設定から制御できます。</string>
     <string name="seek_control_context_string">シークコントロール</string>
     <string name="shortcut_first_in_screen">画面上の最初の項目にフォーカス</string>
     <string name="shortcut_last_in_screen">画面上の最後の項目にフォーカス</string>
@@ -786,19 +785,19 @@
     <string name="shortcut_talkback_breakout">グローバル コンテキスト メニューを開く</string>
     <string name="show_suspend_warning_label">この警告を常に表示する</string>
     <string name="summary_pref_web_scripts">ウェブコンテンツのユーザー補助データをダウンロードします。</string>
-    <string name="talkback_built_in_gesture_change_details">"このバージョンの TalkBack には、既定のユーザー補助ジェスチャの変更が含まれています。
+    <string name="talkback_built_in_gesture_change_details">"このバージョンの Lightning には、既定のユーザー補助ジェスチャの変更が含まれています。
 
 上にスワイプしてから下にスワイプするジェスチャで画面上の最初の項目に移動でき、下にスワイプしてから上にスワイプするジェスチャで最後の項目に移動します。
 
 読み上げの詳細度は、項目にフォーカスしてからローカル コンテキスト メニューで詳細度を選択することで変更できるようになりました。
 
-これらのジェスチャで実行される操作は TalkBack の設定で変更できます。"</string>
-    <string name="talkback_gesture_change_details">"このバージョンの TalkBack には、既定のユーザー補助ジェスチャの変更が含まれています。これらのジェスチャに関連付けられた操作は TalkBack の設定でカスタマイズできます。タッチガイドが有効な場合、次のジェスチャを使用して特定の操作を実行できます。
+これらのジェスチャで実行される操作は Lightning の設定で変更できます。"</string>
+    <string name="talkback_gesture_change_details">"このバージョンの Lightning には、既定のユーザー補助ジェスチャの変更が含まれています。これらのジェスチャに関連付けられた操作は Lightning の設定でカスタマイズできます。タッチガイドが有効な場合、次のジェスチャを使用して特定の操作を実行できます。
 
 %1$s"</string>
     <string name="talkback_preferences_subtitle">バージョン %1$s</string>
-    <string name="talkback_resumed">TalkBack を再開しました</string>
-    <string name="talkback_suspended">TalkBack を一時停止しました</string>
+    <string name="talkback_resumed">Lightning を再開しました</string>
+    <string name="talkback_suspended">Lightning を一時停止しました</string>
     <string name="tap_sensitivity_high">高</string>
     <string name="tap_sensitivity_low">低</string>
     <string name="tap_sensitivity_lowest">最低</string>
@@ -882,8 +881,8 @@
     <string name="pref_general_app_language_title">アプリの言語</string>
     <string name="pref_general_app_language_system">システムのデフォルト</string>
     <string name="title_pref_night_mode">テーマ</string>
-    <string name="title_pref_dim_bright_on_start">NVMA の起動時に画面を明るくする</string>
-    <string name="summary_pref_dim_bright_on_start">NVMA が起動するたびに（スマートフォンの再起動後も含む）「画面の情報を保護」はオフになります。メニューからいつでもオンにできます。</string>
+    <string name="title_pref_dim_bright_on_start">Lightning の起動時に画面を明るくする</string>
+    <string name="summary_pref_dim_bright_on_start">Lightning が起動するたびに（スマートフォンの再起動後も含む）「画面の情報を保護」はオフになります。メニューからいつでもオンにできます。</string>
     <string name="pref_general_accessibility_settings_title">ユーザー補助の設定</string>
     <string name="pref_general_accessibility_settings_summary">システムのユーザー補助設定を開く</string>
     <string name="pref_general_app_info_title">アプリ情報</string>
@@ -1592,7 +1591,7 @@
     <string name="braille_hold_title_multi_fmt">ドット%1$sをホールド</string>
     <string name="braille_hold_title_single_fmt">ドット%1$sをホールド</string>
     <string name="braille_hs_title_fmt">ホールド%1$d、スワイプ%2$d %3$s</string>
-    <string name="braille_ime_label">NVMA 点字キーボード</string>
+    <string name="braille_ime_label">Lightning 点字キーボード</string>
     <string name="braille_keyboard_closed">キーボードを閉じました</string>
     <string name="braille_keyboard_ready">点字キーボードの準備ができました</string>
     <string name="braille_lang_ar_g1">アラビア語1級</string>
@@ -1768,8 +1767,8 @@
     <string name="title_pref_braille_vibrate">振動フィードバック</string>
     <string name="title_pref_braille_welcome">ウェルカムメッセージ</string>
     <string name="undo_failed">Couldn\'t undo</string>
-    <string name="telegram_group_turkiye">NVMA ユーザー - 公式トルキエ グループ</string>
-    <string name="telegram_group_global">NVMA - 公式グローバル グループ</string>
+    <string name="telegram_group_turkiye">Lightning ユーザー - 公式トルキエ グループ</string>
+    <string name="telegram_group_global">Lightning - 公式グローバル グループ</string>
     <string name="pref_play_store_title">Google Playで見る</string>
     <string name="pref_play_store_summary">Google Play でこのアプリのページを開いて、アップデートを確認したり、評価したり、他の人と共有したりしてください</string>
     <string name="title_pref_fast_swipe">高速スワイプ</string>
@@ -1843,7 +1842,7 @@
     <string name="assistant_only_simple">記載モデルは装着されておりません。このバージョンでは、連絡先に電話する、アラームを設定する、アプリを開く、時刻とバッテリー残量を知らせるなどの単純なタスクしか実行できません。</string>
     <string name="assistant_send_button">送信</string>
     <string name="assistant_time_is">時刻は%1$sです。</string>
-    <string name="assistant_title">NVMAアシスタント</string>
+    <string name="assistant_title">Lightningアシスタント</string>
     <string name="assistant_typing">アシスタントが書いています…</string>
     <string name="audio_stream_accessibility">アクセシビリティ</string>
     <string name="audio_stream_music">メディア</string>
@@ -2349,7 +2348,7 @@
     <string name="eklenti_izin_microphone">マイク</string>
     <string name="eklenti_izin_desteklenmiyor">未対応の権限: %1$s</string>
     <string name="eklenti_izin_sor">%1$s が次の操作を求めています: %2$s。許可しますか？</string>
-    <string name="eklenti_izin_ayarlar">権限がブロックされています。NVMA のアプリ設定を開きますか？</string>
+    <string name="eklenti_izin_ayarlar">権限がブロックされています。Lightning のアプリ設定を開きますか？</string>
     <string name="eklenti_magaza_izin_sor">このプラグインは次のことができるようになります: %1$s。インストールしますか？</string>
     <string name="eklenti_ceviri_bozuk">翻訳ファイル %1$s を読み込めなかったため、無視されます。</string>
     <string name="eklenti_guvenlik_uyarisi">このプラグインは、画面を読んだり、インターネットにアクセスしたり、あなたに代わってタッチしたりすることができます。信頼できるソースからのみインストールしてください。</string>
@@ -2357,7 +2356,7 @@
     <string name="eklenti_kuruldu">%1$s installed</string>
     <string name="eklenti_kurulamadi">Could not install the plugin: %1$s</string>
     <string name="eklenti_paket_gecersiz">This is not a valid plugin package. Problem: %1$s</string>
-    <string name="eklenti_degil">これはNVMAのプラグインではありません。</string>
+    <string name="eklenti_degil">これはLightningのプラグインではありません。</string>
     <string name="eklenti_surum_yeni">This plugin needs a newer version of the app (version code %1$d or later).</string>
     <string name="eklenti_betik_calistir">スクリプトを実行する</string>
     <string name="eklenti_etkinlestir">有効にする</string>
@@ -2444,9 +2443,9 @@
     <string name="store_auto_update_off">プラグインの自動更新をオフにする</string>
     <string name="store_updates_channel">プラグインのアップデート</string>
     <string name="store_auto_update_failed">プラグインの更新に失敗しました</string>
-    <string name="store_disclaimer_intro">プラグインは NVMA 内で完全な権限で実行されます。インストールするプラグインは次のことを実行できます。</string>
-    <string name="store_disclaimer_risk_4">NVMA の読み取り内容を変更したり、沈黙させたりすることができます。プラグインに欠陥があると、スクリーン リーダーが予期せぬ動作をしたり、速度が低下したり、使用できなくなったりする可能性があります。</string>
-    <string name="store_disclaimer_liability">プラグインをインストールすると、それが引き起こす可能性のある問題に対する責任はあなたとプラグインの作成者にあることに同意したことになります。これには、データの損失、個人情報の漏洩、経済的損失、および携帯電話やスクリーン リーダーが正常に動作しないことが含まれます。 NVMA 開発者はこれらの問題に対して責任を負いません。</string>
+    <string name="store_disclaimer_intro">プラグインは Lightning 内で完全な権限で実行されます。インストールするプラグインは次のことを実行できます。</string>
+    <string name="store_disclaimer_risk_4">Lightning の読み取り内容を変更したり、沈黙させたりすることができます。プラグインに欠陥があると、スクリーン リーダーが予期せぬ動作をしたり、速度が低下したり、使用できなくなったりする可能性があります。</string>
+    <string name="store_disclaimer_liability">プラグインをインストールすると、それが引き起こす可能性のある問題に対する責任はあなたとプラグインの作成者にあることに同意したことになります。これには、データの損失、個人情報の漏洩、経済的損失、および携帯電話やスクリーン リーダーが正常に動作しないことが含まれます。 Lightning 開発者はこれらの問題に対して責任を負いません。</string>
     <string name="store_disclaimer_advice">知っていて信頼できる作成者からのプラグインのみをインストールしてください。インストールする前に、プラグインの説明を読み、「ソースを表示」アクションを使用してコードを検査できます。</string>
     <string name="store_disclaimer_dont_show">このメッセージを今後表示しないでください</string>
     <string name="store_row">%1$s、%2$s、%3$s、%4$s</string>
@@ -2464,7 +2463,7 @@
     <string name="store_skipped">%2$s のバージョン %1$s はスキップされます</string>
     <string name="store_enabled">%1$s 有効</string>
     <string name="store_disabled">%1$s が無効になっています</string>
-    <string name="store_requires_version">NVMA %1$d以降が必要です</string>
+    <string name="store_requires_version">Lightning %1$d以降が必要です</string>
     <string name="store_detail_author">作者: %1$s</string>
     <string name="store_detail_owner">GitHub 所有者: %1$s</string>
     <string name="store_detail_installed">インストールされているバージョン: %1$s</string>
@@ -2472,12 +2471,12 @@
     <string name="store_detail_changelog">新機能: %1$s</string>
     <string name="store_detail_size">サイズ: %1$s</string>
     <string name="store_downloads">ダウンロード数: %1$s</string>
-    <string name="store_detail_min_version">NVMA の最小バージョン: %1$d</string>
+    <string name="store_detail_min_version">Lightning の最小バージョン: %1$d</string>
     <string name="store_detail_languages">言語: %1$s</string>
     <string name="store_auto_update_warning">アップデートは何も尋ねることなくインストールされます。作者のアカウントが乗っ取られると、有害なバージョンが無断でインストールされる可能性もあります。</string>
     <string name="store_updated_to">%1$s がバージョン %2$s に更新されました</string>
     <string name="store_updates_failed_list">失敗: %s</string>
-    <string name="store_disclaimer_no_review">NVMA は、アドオンのコードをレビューまたは検査しません。作成者は初めて公開するときに承認されますが、それはアドオンが安全であることを意味するものではありません。</string>
+    <string name="store_disclaimer_no_review">Lightning は、アドオンのコードをレビューまたは検査しません。作成者は初めて公開するときに承認されますが、それはアドオンが安全であることを意味するものではありません。</string>
     <string name="custom_action_gone">このアクションは利用できなくなりました</string>
     <string name="plugin_notification_reader_off">スクリーンリーダーがオフになっています</string>
     <string name="plugin_notification_channel_quiet">%s (静か)</string>
@@ -2647,8 +2646,8 @@
     <string name="title_pref_braille_display_typing">点字ディスプレイからの入力</string>
     <string name="summary_pref_braille_display_typing">ディスプレイで入力したテキストをテキスト欄に送る方法</string>
     <string name="braille_display_typing_auto">自動</string>
-    <string name="braille_display_typing_keyboard">NVMA 点字キーボード</string>
-    <string name="bd_typing_enable_keyboard">キーボード設定で NVMA 点字キーボードを有効にしてください</string>
+    <string name="braille_display_typing_keyboard">Lightning 点字キーボード</string>
+    <string name="bd_typing_enable_keyboard">キーボード設定で Lightning 点字キーボードを有効にしてください</string>
     <string name="assistant_yes_keywords">はい|確認|オーケー</string>
     <string name="assistant_no_keywords">いいえ|キャンセル</string>
     <string name="assistant_time_phrases">何時|時刻</string>
@@ -2757,4 +2756,9 @@
 </plurals>
 <string name="simple_edit_already_open">シンプルなテキスト編集はすでに開いています</string>
 <string name="simple_edit_copy_failed">テキストをコピーできませんでした</string>
+<string name="title_pref_ses_uyanik">音声出力を起動したままにする</string>
+<string name="ses_uyanik_kisa">読み上げ後しばらく</string>
+<string name="summary_pref_ses_uyanik">一部のスマートフォンは音声出力をスリープさせるため、スワイプのたびに読み上げの開始が遅れます。読み上げ後しばらく：タッチから読み上げ終了の3秒後まで起動したままにします。常に：スクリーンリーダーの使用中は常に。画面オフ時、通話中、アプリの録音中は動作しないため、音声アシスタントは引き続きあなたの声を聞き取れます。</string>
+<string name="title_pref_tim_durum_hilesi">高速タッチ状態（試験運用）</string>
+<string name="summary_pref_tim_durum_hilesi">他の一部のスクリーンリーダーと同様に、システムを待たずにタッチ状態をすぐに更新します。Android の非公開インターフェースを使用します。タッチや操作に問題が出る場合はオフにしてください。高度なジェスチャー検出が必要です。</string>
 </resources>
