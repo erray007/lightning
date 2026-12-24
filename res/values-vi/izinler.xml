@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="izinler_baslik">Thiết lập quyền</string>
+<string name="izinler_ozet">Xem các quyền mà ứng dụng dùng, mục đích của từng quyền và cấp quyền</string>
+<string name="izin_verildi">đã cấp</string>
+<string name="izin_verilmedi">chưa cấp</string>
+<string name="izin_bildirim_erisimi">Quyền truy cập thông báo</string>
+<string name="izin_bildirim_erisimi_amac">Để đọc số thông báo đang chờ khi màn hình bật, và để tua nội dung đang phát bằng “Tua nội dung” trong menu nhanh.</string>
+<string name="izin_mikrofon">Micrô</string>
+<string name="izin_mikrofon_amac">Để nhập bằng giọng nói và trò chuyện với trợ lý.</string>
+<string name="izin_telefon">Điện thoại</string>
+<string name="izin_telefon_amac">Để trả lời và kết thúc cuộc gọi bằng cử chỉ, hoạt động đúng trong cuộc gọi, và đọc loại mạng di động (4G, 5G) trong thông tin thanh trạng thái.</string>
+<string name="izin_bildirim_gosterme">Hiển thị thông báo</string>
+<string name="izin_bildirim_gosterme_amac">Để hiển thị thông báo giúp tiếp tục trình đọc màn hình sau khi tạm dừng.</string>
+<string name="izin_rahatsiz_etmeyin">Quyền truy cập chế độ Không làm phiền</string>
+<string name="izin_rahatsiz_etmeyin_amac">Để thay đổi chế độ chuông (im lặng, rung) từ menu nhanh.</string>
+<string name="izin_kesin_alarm">Chuông báo và lời nhắc</string>
+<string name="izin_kesin_alarm_amac">Để đồng hồ nói báo giờ đúng thời điểm (Lên lịch chính xác).</string>
+<string name="izin_sistem_ayarlari">Sửa đổi chế độ cài đặt hệ thống</string>
+<string name="izin_sistem_ayarlari_amac">Để giảm cả độ sáng màn hình khi bật màn che màn hình. Màn che vẫn hoạt động nếu không có quyền này.</string>
+<string name="izin_pil">Loại trừ khỏi tính năng tối ưu hoá pin</string>
+<string name="izin_pil_amac">Để điện thoại không đóng trình đọc màn hình trong nền. Nên bật.</string>
+<string name="izin_guvenli_ayarlar">Cài đặt bảo mật (chỉ từ máy tính)</string>
+<string name="izin_guvenli_ayarlar_amac">Để thay đổi trực tiếp một số chế độ cài đặt hỗ trợ tiếp cận của hệ thống. Chỉ có thể cấp quyền này từ máy tính bằng một lệnh adb; nhấn đúp để sao chép lệnh. Ứng dụng vẫn hoạt động nếu không có quyền này.</string>
+<string name="izin_guvenli_ayarlar_kopyalandi">Đã sao chép lệnh adb vào khay nhớ tạm</string>
+<string name="izin_uygulama_bilgisinden">Quyền này từng bị từ chối. Bạn có thể cấp quyền trong mục Quyền của màn hình thông tin ứng dụng.</string>
+<string name="izin_bildirim_erisimi_kisitli">Nếu nút chuyển có màu xám và không bật được: hãy mở Thông tin ứng dụng, nhấn vào menu ở góc trên bên phải và chọn “Cho phép chế độ cài đặt bị hạn chế”, sau đó thử lại.</string>
+</resources>

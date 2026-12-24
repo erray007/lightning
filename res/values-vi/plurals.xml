@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<plurals name="template_containers">
+<item quantity="other">%1$s hiển thị %2$d mục.</item>
+</plurals>
+<plurals name="bildirim_sayisi">
+<item quantity="other">%d thông báo</item>
+</plurals>
+<plurals name="timer_unit_hours">
+<item quantity="other">%d giờ</item>
+</plurals>
+<plurals name="timer_unit_minutes">
+<item quantity="other">%d phút</item>
+</plurals>
+<plurals name="timer_unit_seconds">
+<item quantity="other">%d giây</item>
+</plurals>
+<plurals name="template_list_item_count">
+<item quantity="other">%1$d mục, %2$d mục bị bỏ qua</item>
+</plurals>
+<plurals name="template_list_row_count">
+<item quantity="other">%1$d hàng</item>
+</plurals>
+<plurals name="template_list_column_count">
+<item quantity="other">%1$d cột</item>
+</plurals>
+<plurals name="template_list_total_count">
+<item quantity="other">%1$d mục</item>
+</plurals>
+<plurals name="store_results">
+<item quantity="other">%1$d trình bổ trợ</item>
+</plurals>
+<plurals name="store_updating">
+<item quantity="other">Đang cập nhật %1$d trình bổ trợ</item>
+</plurals>
+<plurals name="store_updates_available">
+<item quantity="other">Có bản cập nhật cho %d trình bổ trợ</item>
+</plurals>
+<plurals name="store_updates_installed">
+<item quantity="other">Đã cập nhật %d trình bổ trợ</item>
+</plurals>
+</resources>

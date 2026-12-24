@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="bd_cmd_open_talkback_menu">Mở menu của trình đọc màn hình</string>
+<string name="bd_cmd_toggle_voice_feedback">Bật hoặc tắt lời nói của trình đọc màn hình</string>
+<string name="bd_cmd_talkback_settings">Mở phần cài đặt của trình đọc màn hình</string>
+<string name="bd_commands_bindings_category_talkback_features_title">Các tính năng của trình đọc màn hình</string>
+<string name="bd_commands_bindings_category_talkback_features_summary">Menu và phần cài đặt của trình đọc màn hình</string>
+<string name="bd_ime_unavailable_activity_name">Không dùng được bàn phím chữ nổi của trình đọc màn hình</string>
+<string name="bd_ime_disabled_dialog_title">Bật bàn phím chữ nổi của trình đọc màn hình</string>
+<string name="bd_ime_not_default_dialog_message">Để tiếp tục nhập, hãy đặt bàn phím chữ nổi của trình đọc màn hình làm phương thức nhập</string>
+<string name="bd_preferences_banner_talkback_off_subtitle">Để dùng màn hình chữ nổi, trước tiên hãy bật trình đọc màn hình</string>
+<string name="bd_preferences_banner_talkback_off_button">Chuyển đến trình đọc màn hình</string>
+<string name="bd_command_change_dialog_message">Các lệnh sau của màn hình chữ nổi đã được cập nhật trong phiên bản này của trình đọc màn hình:\n\n• Mục trước: Nhấn chấm 1, 7\n\n• Mục tiếp theo: Nhấn chấm 4, 8\n\n• Chế độ điều khiển chức năng đọc trước: Nhấn chấm 2, 3, 7, 8\n\n• Chế độ điều khiển chức năng đọc tiếp theo: Nhấn chấm 5, 6, 7, 8</string>
+<string name="bd_turn_off_bd_confirm_dialog_message">Bạn có thể bật lại bất cứ lúc nào trong phần cài đặt của trình đọc màn hình</string>
+<string name="bd_notify_navigation_commands_unavailable_dialog_message">Các lệnh di chuyển, cài đặt chữ nổi và một số tính năng của trình đọc màn hình không dùng được trong khi nhập hoặc chỉnh sửa.\n\nĐể dùng các lệnh này, trước tiên hãy đóng bàn phím.</string>
+<string name="bd_usb_connect_dialog_message">Pin của %s đang sạc cho màn hình chữ nổi.\n\nNếu bạn cần chuyển sang Bluetooth, hãy ngắt kết nối USB hoặc bộ chia USB rồi chuyển đến phần cài đặt của trình đọc màn hình > Công cụ > Màn hình chữ nổi.</string>
+<string name="popup_message_history_consent_dialog_msg">Thao tác này sẽ lưu một số thông báo, chẳng hạn như thông báo ứng dụng và chuông báo, trong trình đọc màn hình. Bạn có thể thay đổi chế độ cài đặt này bất cứ lúc nào.</string>
+</resources>

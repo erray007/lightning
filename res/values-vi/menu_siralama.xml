@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="menu_action_move_up">Di chuyển lên</string>
+<string name="menu_action_move_down">Di chuyển xuống</string>
+<string name="menu_item_moved_up">Đã di chuyển %1$s lên, vị trí %2$d trên %3$d</string>
+<string name="menu_item_moved_down">Đã di chuyển %1$s xuống, vị trí %2$d trên %3$d</string>
+<string name="menu_item_position">%1$s, vị trí %2$d trên %3$d</string>
+<string name="menu_action_toggle">Hiện hoặc ẩn</string>
+<string name="menu_item_shown">Đã hiện %1$s</string>
+<string name="menu_item_hidden">Đã ẩn %1$s</string>
+<string name="title_pref_rotor_items">Tất cả các mục</string>
+<string name="summary_pref_rotor_items">Chọn và sắp xếp các mục mà rô-to lần lượt đi qua. Danh sách gồm mọi mục của các chế độ điều khiển chức năng đọc và menu nhanh. Khi bật “Nhóm thao tác di chuyển của rô-to”, danh sách này là nhóm Tất cả các mục; khi tắt, rô-to luôn dùng danh sách này.</string>
+<string name="summary_reorder_reading_controls">Bật hoặc tắt các mục, và dùng \"Di chuyển lên\" / \"Di chuyển xuống\" trên một hàng để đổi thứ tự.</string>
+<string name="summary_reorder_rotor">Bật hoặc tắt các mục, và dùng \"Di chuyển lên\" / \"Di chuyển xuống\" trên một hàng để đổi thứ tự. Mọi mục được thêm vào các chế độ điều khiển chức năng đọc hoặc menu nhanh sẽ tự xuất hiện ở đây.</string>
+<string name="shortcut_rotor_next">Mục rô-to tiếp theo</string>
+<string name="shortcut_rotor_previous">Mục rô-to trước</string>
+</resources>

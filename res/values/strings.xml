@@ -1383,12 +1383,11 @@ You can change the actions performed by these gestures in Lightning Settings."</
     <string name="pref_night_mode_default" translatable="false">system</string>
     <string name="pref_general_accessibility_settings_key" translatable="false">pref_general_accessibility_settings</string>
     <string name="pref_general_app_info_key" translatable="false">pref_general_app_info</string>
-    <string name="pref_battery_optimization_key" translatable="false">pref_battery_optimization</string>
     <string name="pref_autostart_key" translatable="false">pref_autostart</string>
     <string name="pref_general_telegram_key" translatable="false">pref_general_telegram</string>
     <string name="pref_play_store_key" translatable="false">pref_play_store</string>
     <string name="telegram_group_turkiye_url" translatable="false">https://t.me/+Dys5XzeWHSA4YTg0</string>
-    <string name="telegram_group_global_url" translatable="false">https://t.me/+ChqxOB3xFhczMD</string>
+    <string name="telegram_group_global_url" translatable="false">https://t.me/+FQDcrzB8hh5jYTc1</string>
     <string name="pref_general_changelog_key" translatable="false">pref_general_changelog</string>
     <string name="pref_policy_key" translatable="false">pref_policy</string>
     <string name="privacy_policy_url" translatable="false">https://doc-hosting.flycricket.io/duy-gor-ekran-okuyucu-privacy-policy/83eb65ed-7bcd-4e94-90b6-70c36ec48ef8/privacy</string>
@@ -1402,8 +1401,6 @@ You can change the actions performed by these gestures in Lightning Settings."</
     <string name="pref_general_accessibility_settings_summary">Open the system accessibility settings</string>
     <string name="pref_general_app_info_title">App info</string>
     <string name="pref_general_app_info_summary">Open the screen reader\'s details page in system settings</string>
-    <string name="title_pref_battery_optimization">Ignore battery optimizations</string>
-    <string name="summary_pref_battery_optimization">Ask Android to exclude the screen reader from battery-saving restrictions so it is not killed in the background</string>
     <string name="title_pref_autostart">Open auto-start settings</string>
     <string name="summary_pref_autostart">On Xiaomi, Huawei, Oppo and similar phones you may need to enable auto-start so the screen reader can come back on its own after a swipe-away</string>
     <string name="pref_general_telegram_title">Join our groups</string>
@@ -1413,7 +1410,6 @@ You can change the actions performed by these gestures in Lightning Settings."</
     <string name="pref_play_store_title">View on Google Play</string>
     <string name="pref_play_store_summary">Open this app\'s page on Google Play to check for updates, rate it or share it with others</string>
     <string name="title_pref_show_privacy_policy">Privacy policy</string>
-    <string name="battery_optimization_already_ignored">Already exempt from battery optimizations</string>
     <string name="autostart_not_available">Auto-start settings screen could not be opened on this phone. Check your phone\'s manufacturer guide.</string>
     <string name="toast_theme_change_failed">Could not change theme</string>
     <string name="title_pref_basic_gestures">Edit basic gestures</string>
@@ -2322,6 +2318,10 @@ You can change the actions performed by these gestures in Lightning Settings."</
     <string name="title_keyboard_switch">Switch keyboard</string>
     <string name="typing_mode_lift_any">Lift to type any key</string>
     <string name="value_type_confirmation_direct_touch">Type a key the moment you touch it</string>
+    <string translatable="false" name="pref_pin_pad_typing_key">pref_pin_pad_typing</string>
+    <string translatable="false" name="pref_pin_pad_typing_default">0</string>
+    <string name="title_pref_pin_pad_typing">PIN pad typing</string>
+    <string name="value_pin_pad_typing_same_as_keyboard">Same as the keyboard</string>
     <string name="pref_quick_menu_ringer_mode_key" translatable="false">pref_quick_menu_ringer_mode_key</string>
     <string name="pref_quick_menu_media_volume_key" translatable="false">pref_quick_menu_media_volume_key</string>
     <string name="pref_quick_menu_sound_feedback_volume_key" translatable="false">pref_quick_menu_sound_feedback_volume_key</string>
@@ -2919,6 +2919,9 @@ You can change the actions performed by these gestures in Lightning Settings."</
     <string translatable="false" name="pref_announce_app_name_key">pref_announce_app_name</string>
     <string name="title_pref_announce_app_name">Announce app name</string>
     <string name="summary_pref_announce_app_name">Speak the name of an app when you switch to it. Screens inside the same app still say their titles</string>
+    <string translatable="false" name="pref_announce_start_stop_key">pref_announce_start_stop</string>
+    <string name="title_pref_announce_start_stop">Start and stop announcements</string>
+    <string name="summary_pref_announce_start_stop">Say “Lightning on” when the screen reader starts and “Lightning off” when it stops</string>
     <string translatable="false" name="pref_progress_mode_key">pref_progress_mode</string>
     <string translatable="false" name="pref_progress_mode_default">0</string>
     <string name="title_pref_progress_mode">Progress bar announcements</string>
@@ -3362,6 +3365,7 @@ You can change the actions performed by these gestures in Lightning Settings."</
 <string name="kategori_1f_title">One finger</string>
 <string name="kategori_1f_ac_title">One-finger angle and back-and-forth</string>
 <string name="kategori_2f_title">Two fingers</string>
+<string name="kategori_2f_kaydirma_title">Two-finger swipes</string>
 <string name="kategori_2f_ig_title">Two-finger back-and-forth</string>
 <string name="kategori_2f_rotor_title">Two-finger rotor</string>
 <string name="kategori_3f_title">Three fingers</string>
@@ -3630,4 +3634,82 @@ You can change the actions performed by these gestures in Lightning Settings."</
 <string name="pref_tim_durum_hilesi_key" translatable="false">pref_tim_durum_hilesi</string>
 <string name="title_pref_tim_durum_hilesi">Fast touch state (experimental)</string>
 <string name="summary_pref_tim_durum_hilesi">Updates the touch state at once instead of waiting for the system, as some other screen readers do. Uses a hidden Android interface; turn it off if touches or gestures misbehave. Needs advanced gesture detection.</string>
+<string name="title_pref_oge_hareketleri">Gestures on items</string>
+<string name="oge_hareketleri_aciklama">A rule makes gestures run other commands while the focused item matches its condition. If several rules match, the one higher in the list wins.</string>
+<string name="oge_kural_ekle">Add rule</string>
+<string name="oge_kurallar_kategori">Rules</string>
+<string name="oge_kural_varsayilan_ad">Rule %1$d</string>
+<string name="oge_kural_adi">Rule name</string>
+<string name="oge_kural_sinir">You can have up to %1$d rules. Delete a rule to add another.</string>
+<string name="oge_hareket_yok">No gestures</string>
+<string name="oge_kural_hicbir_yerde">%1$s, applies nowhere</string>
+<string name="oge_kosul_baslik">Applies when</string>
+<string name="oge_kosul_bos">Applies nowhere: no tests yet</string>
+<string name="oge_yeniden_adlandir">Rename</string>
+<string name="oge_yukari_tasi">Move up</string>
+<string name="oge_asagi_tasi">Move down</string>
+<string name="oge_sira">Position %1$d of %2$d</string>
+<string name="oge_kural_sil">Delete rule</string>
+<string name="oge_kural_sil_onay">Delete the rule %1$s?</string>
+<string name="oge_kural_silindi">Rule deleted</string>
+<string name="oge_hareketler_kategori">Gestures</string>
+<string name="oge_hareket_ekle">Add gesture</string>
+<string name="oge_hareket_yap">Perform gesture</string>
+<string name="oge_hareket_yap_baslik">Make the gesture now</string>
+<string name="oge_hareket_yap_mesaj">Make the gesture you want to add. Waiting for up to %1$d seconds. To cancel, find Cancel by touch and double-tap it.</string>
+<string name="oge_hareket_atanamaz">This gesture cannot be assigned.</string>
+<string name="oge_hareket_zaman_doldu">No gesture was made in time.</string>
+<string name="oge_komut_sec">Choose command</string>
+<string name="oge_kaldir">Remove</string>
+<string name="oge_hareket_kaldirildi">Gesture removed</string>
+<string name="oge_hareket_kategori_kapali">Off: its gesture category is switched off</string>
+<string name="oge_hareket_algilama_gerekli">Needs improved gesture detection</string>
+<string name="oge_atanmamis">Unassigned: the gesture does nothing on this item</string>
+<string name="oge_testler_kategori">Tests</string>
+<string name="oge_kosul_aciklama">The rule applies while these tests are met. AND joins a test to the one before it, OR starts a new group, and AND comes first.</string>
+<string name="oge_test_ekle">Add test</string>
+<string name="oge_test_odaktaki">Focused item</string>
+<string name="oge_test_odak_icinde">Focus is inside an item</string>
+<string name="oge_test_uygulama">App in front</string>
+<string name="oge_test_klavye">Keyboard shown</string>
+<string name="oge_test_kilit">Screen locked</string>
+<string name="oge_alan_hepsi">any text field</string>
+<string name="oge_alan_metin">text</string>
+<string name="oge_alan_aciklama">description</string>
+<string name="oge_alan_ipucu">hint</string>
+<string name="oge_alan_durum">state</string>
+<string name="oge_alan_ara_ipucu">tooltip</string>
+<string name="oge_alan_kimlik">resource id</string>
+<string name="oge_madde_icerir">%1$s, %2$s contains %3$s</string>
+<string name="oge_madde_eslesir">%1$s, %2$s matches %3$s (regular expression)</string>
+<string name="oge_madde_uygulama">%1$s is %2$s</string>
+<string name="oge_madde_degil">not %1$s</string>
+<string name="oge_madde_ve">AND %1$s</string>
+<string name="oge_madde_veya">OR %1$s</string>
+<string name="oge_madde_tur">Kind: %1$s</string>
+<string name="oge_madde_deger">Value: %1$s</string>
+<string name="oge_madde_alan">Match in: %1$s</string>
+<string name="oge_madde_ifade">Regular expression: %1$s</string>
+<string name="oge_madde_degil_secenek">Not (reverse the test): %1$s</string>
+<string name="oge_madde_baglac">Join with the previous test: %1$s</string>
+<string name="oge_ve">AND</string>
+<string name="oge_veya">OR</string>
+<string name="oge_test_sil">Delete test</string>
+<string name="oge_test_silindi">Test deleted</string>
+<string name="oge_test_turu">Kind of test</string>
+<string name="oge_alan_baslik">Match in</string>
+<string name="oge_deger_baslik">Value</string>
+<string name="oge_deger_ipucu_metin">Text to look for</string>
+<string name="oge_deger_ipucu_paket">Package name, for example com.whatsapp</string>
+<string name="oge_deger_bos">Enter a value</string>
+<string name="oge_ifade_gecersiz">This regular expression cannot be used: it is invalid, too slow to match or longer than %1$d characters.</string>
+<string name="oge_uygulama_sec">Choose app</string>
+<string translatable="false" name="shortcut_value_item_gestures">ITEM_GESTURES_FOR_ITEM</string>
+<string name="shortcut_item_gestures">Gestures for this item</string>
+<string name="oge_kural_kendi_ogemiz">Not available on the reader\'s own items</string>
+<string name="oge_kural_ekran_kilitli">Unlock the screen first</string>
+<string name="oge_kural_olusturulamadi">Cannot make a rule: this item has no text or ID</string>
+<string name="oge_kural_tum_liste">This item has no name or ID. The rule covers every item in this list.</string>
+<string name="oge_kural_tum_uygulama">This item has no name or ID. The rule covers every item in this app.</string>
+<string name="oge_hareket_satiri" translatable="false">%1$s: %2$s</string>
 </resources>

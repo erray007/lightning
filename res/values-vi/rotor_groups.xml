@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="title_pref_rotor_grouping">Nhóm thao tác di chuyển của rô-to</string>
+<string name="summary_pref_rotor_grouping">Vuốt sang trái hoặc phải bằng ba ngón tay để chuyển giữa các nhóm rô-to đang bật. Vuốt lên hoặc xuống bằng ba ngón tay và rô-to sẽ di chuyển qua các mục của nhóm đã chọn</string>
+<string name="rotor_group_quick_menu">Các mục của menu nhanh</string>
+<string name="rotor_group_reading_controls">Thao tác điều khiển chức năng đọc</string>
+<string name="rotor_group_all">Tất cả các mục</string>
+<string name="whats_new_channel">Tính năng mới</string>
+<string name="title_pref_rotor_groups">Nhóm rô-to</string>
+<string name="summary_pref_rotor_groups">Tạo nhóm của riêng bạn và chọn các mục trong nhóm, bật hoặc tắt nhóm và đổi thứ tự</string>
+<string name="summary_reorder_rotor_groups">Vuốt sang trái hoặc phải bằng ba ngón tay để di chuyển giữa các nhóm đang bật ở đây, theo thứ tự này. Dùng \"Di chuyển lên\" / \"Di chuyển xuống\" trên một hàng để đổi thứ tự và \"Chỉnh sửa các mục\" để chọn nội dung của nhóm. Nhấn và giữ một hàng để có cùng các lựa chọn.</string>
+<string name="summary_reorder_rotor_group_items">Đánh dấu các mục thuộc nhóm này, và dùng \"Di chuyển lên\" / \"Di chuyển xuống\" trên một hàng để đổi thứ tự. Đánh dấu một mục ở đây không làm thay đổi các menu hoặc nhóm khác.</string>
+<string name="rotor_group_create">Tạo nhóm mới</string>
+<string name="rotor_group_name_hint">Tên nhóm</string>
+<string name="rotor_group_default_name">Nhóm %1$d</string>
+<string name="rotor_group_edit_items">Chỉnh sửa các mục</string>
+<string name="rotor_group_rename">Đổi tên nhóm</string>
+<string name="rotor_group_delete">Xoá nhóm</string>
+<string name="rotor_group_delete_confirm">Xoá nhóm “%1$s”? Các mục của nhóm vẫn còn trong các menu và nhóm khác.</string>
+<string name="rotor_group_deleted">Đã xoá %1$s</string>
+<string name="rotor_group_last_enabled">Phải có ít nhất một nhóm được bật</string>
+</resources>

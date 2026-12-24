@@ -430,14 +430,11 @@
     <string name="pref_general_accessibility_settings_summary">Open the system accessibility settings</string>
     <string name="pref_general_app_info_title">App info</string>
     <string name="pref_general_app_info_summary">Open the screen reader\'s details page in system settings</string>
-    <string name="title_pref_battery_optimization">Ignore battery optimizations</string>
-    <string name="summary_pref_battery_optimization">Ask Android to exclude the screen reader from battery-saving restrictions so it is not killed in the background</string>
     <string name="title_pref_autostart">Open auto-start settings</string>
     <string name="summary_pref_autostart">On Xiaomi, Huawei, Oppo and similar phones you may need to enable auto-start so the screen reader can come back on its own after a swipe-away</string>
     <string name="pref_general_telegram_title">Join our groups</string>
     <string name="pref_general_telegram_summary">Pick one of our Telegram groups to share feedback and get help</string>
     <string name="title_pref_show_privacy_policy">Privacy policy</string>
-    <string name="battery_optimization_already_ignored">Already exempt from battery optimizations</string>
     <string name="autostart_not_available">Auto-start settings screen could not be opened on this phone. Check your phone\'s manufacturer guide.</string>
     <string name="toast_theme_change_failed">Could not change theme</string>
     <string name="title_pref_focus_settings">Focus settings</string>
