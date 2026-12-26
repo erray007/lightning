@@ -661,15 +661,15 @@
     <string name="hint_radial_menu">Touch the screen and explore in a circle to find an item, then lift to select.</string>
     <string name="hint_script_injection">Explore by touch is not available in web content. Turn on %1$s in Accessibility settings to explore web content.</string>
     <string name="hint_summary_jog_dial">Touch the screen and explore in a circle to navigate on-screen content, then lift to focus.</string>
-    <string name="instrumentation_test_content_description">content_description</string>
-    <string name="instrumentation_test_text">text</string>
-    <string name="instrumentation_test_user_contene_description_v2">contentDescription</string>
-    <string name="instrumentation_test_user_custom_off">custom_off</string>
-    <string name="instrumentation_test_user_custom_on">custom_on</string>
-    <string name="instrumentation_test_user_name">username</string>
-    <string name="instrumentation_test_user_password">password</string>
-    <string name="instrumentation_test_user_remember_me">remember_me</string>
-    <string name="instrumentation_test_user_sign_in">sign_in</string>
+    <string name="instrumentation_test_content_description" translatable="false">content_description</string>
+    <string name="instrumentation_test_text" translatable="false">text</string>
+    <string name="instrumentation_test_user_contene_description_v2" translatable="false">contentDescription</string>
+    <string name="instrumentation_test_user_custom_off" translatable="false">custom_off</string>
+    <string name="instrumentation_test_user_custom_on" translatable="false">custom_on</string>
+    <string name="instrumentation_test_user_name" translatable="false">username</string>
+    <string name="instrumentation_test_user_password" translatable="false">password</string>
+    <string name="instrumentation_test_user_remember_me" translatable="false">remember_me</string>
+    <string name="instrumentation_test_user_sign_in" translatable="false">sign_in</string>
     <string name="keycombo_assign_dialog_clear">Clear shortcut button</string>
     <string name="keycombo_assign_dialog_instruction">Press key combination to set new shortcut. It must contain at least ALT or Control key.</string>
     <string name="keycombo_assign_dialog_message">Keyboard shortcut is</string>
@@ -694,38 +694,38 @@
     <string name="keycombo_menu_other_read_from_top">Read from top</string>
     <string name="keycombo_menu_other_toggle_search">Search the screen for an item</string>
     <string name="keycombo_menu_perform_click">Perform click</string>
-    <string name="keycombo_shortcut_change_voice_feedback">keycombo_shortcut_change_voice_feedback</string>
-    <string name="keycombo_shortcut_context_function_down">keycombo_shortcut_context_function_down</string>
-    <string name="keycombo_shortcut_context_function_up">keycombo_shortcut_context_function_up</string>
-    <string name="keycombo_shortcut_context_granularity_next">keycombo_shortcut_context_granularity_next</string>
-    <string name="keycombo_shortcut_context_granularity_previous">keycombo_shortcut_context_granularity_previous</string>
-    <string name="keycombo_shortcut_context_settings_next">keycombo_shortcut_context_settings_next</string>
-    <string name="keycombo_shortcut_context_settings_previous">keycombo_shortcut_context_settings_previous</string>
-    <string name="keycombo_shortcut_global_back">keycombo_shortcut_global_back</string>
-    <string name="keycombo_shortcut_global_home">keycombo_shortcut_global_home</string>
-    <string name="keycombo_shortcut_global_notifications">keycombo_shortcut_global_notifications</string>
-    <string name="keycombo_shortcut_global_recents">keycombo_shortcut_global_recents</string>
-    <string name="keycombo_shortcut_global_suspend">keycombo_shortcut_global_suspend</string>
-    <string name="keycombo_shortcut_granularity_decrease">keycombo_shortcut_granularity_decrease</string>
-    <string name="keycombo_shortcut_granularity_increase">keycombo_shortcut_granularity_increase</string>
-    <string name="keycombo_shortcut_navigate_first">keycombo_shortcut_navigate_first</string>
-    <string name="keycombo_shortcut_navigate_last">keycombo_shortcut_navigate_last</string>
-    <string name="keycombo_shortcut_navigate_next">keycombo_shortcut_navigate_next</string>
-    <string name="keycombo_shortcut_navigate_previous">keycombo_shortcut_navigate_previous</string>
-    <string name="keycombo_shortcut_other_global_context_menu">keycombo_shortcut_other_global_context_menu</string>
-    <string name="keycombo_shortcut_other_local_context_menu">keycombo_shortcut_other_local_context_menu</string>
-    <string name="keycombo_shortcut_other_read_from_next_item">keycombo_shortcut_other_read_from_next_item</string>
-    <string name="keycombo_shortcut_other_read_from_top">keycombo_shortcut_other_read_from_top</string>
-    <string name="keycombo_shortcut_other_toggle_search">keycombo_shortcut_other_toggle_search</string>
-    <string name="keycombo_shortcut_page_navigate_next">keycombo_shortcut_page_navigate_next</string>
-    <string name="keycombo_shortcut_page_navigate_previous">keycombo_shortcut_page_navigate_previous</string>
-    <string name="keycombo_shortcut_pause_resume_music">keycombo_shortcut_pause_resume_music</string>
-    <string name="keycombo_shortcut_pause_resume_speech">keycombo_shortcut_pause_resume_speech</string>
-    <string name="keycombo_shortcut_perform_click">keycombo_shortcut_perform_click</string>
-    <string name="keycombo_shortcut_perform_long_click">keycombo_shortcut_perform_long_click</string>
-    <string name="keycombo_shortcut_scroll_page_down">keycombo_shortcut_scroll_page_down</string>
-    <string name="keycombo_shortcut_scroll_page_up">keycombo_shortcut_scroll_page_up</string>
-    <string name="keycombo_shortcut_speak_statusbar_info">keycombo_shortcut_speak_statusbar_info</string>
+    <string name="keycombo_shortcut_change_voice_feedback" translatable="false">keycombo_shortcut_change_voice_feedback</string>
+    <string name="keycombo_shortcut_context_function_down" translatable="false">keycombo_shortcut_context_function_down</string>
+    <string name="keycombo_shortcut_context_function_up" translatable="false">keycombo_shortcut_context_function_up</string>
+    <string name="keycombo_shortcut_context_granularity_next" translatable="false">keycombo_shortcut_context_granularity_next</string>
+    <string name="keycombo_shortcut_context_granularity_previous" translatable="false">keycombo_shortcut_context_granularity_previous</string>
+    <string name="keycombo_shortcut_context_settings_next" translatable="false">keycombo_shortcut_context_settings_next</string>
+    <string name="keycombo_shortcut_context_settings_previous" translatable="false">keycombo_shortcut_context_settings_previous</string>
+    <string name="keycombo_shortcut_global_back" translatable="false">keycombo_shortcut_global_back</string>
+    <string name="keycombo_shortcut_global_home" translatable="false">keycombo_shortcut_global_home</string>
+    <string name="keycombo_shortcut_global_notifications" translatable="false">keycombo_shortcut_global_notifications</string>
+    <string name="keycombo_shortcut_global_recents" translatable="false">keycombo_shortcut_global_recents</string>
+    <string name="keycombo_shortcut_global_suspend" translatable="false">keycombo_shortcut_global_suspend</string>
+    <string name="keycombo_shortcut_granularity_decrease" translatable="false">keycombo_shortcut_granularity_decrease</string>
+    <string name="keycombo_shortcut_granularity_increase" translatable="false">keycombo_shortcut_granularity_increase</string>
+    <string name="keycombo_shortcut_navigate_first" translatable="false">keycombo_shortcut_navigate_first</string>
+    <string name="keycombo_shortcut_navigate_last" translatable="false">keycombo_shortcut_navigate_last</string>
+    <string name="keycombo_shortcut_navigate_next" translatable="false">keycombo_shortcut_navigate_next</string>
+    <string name="keycombo_shortcut_navigate_previous" translatable="false">keycombo_shortcut_navigate_previous</string>
+    <string name="keycombo_shortcut_other_global_context_menu" translatable="false">keycombo_shortcut_other_global_context_menu</string>
+    <string name="keycombo_shortcut_other_local_context_menu" translatable="false">keycombo_shortcut_other_local_context_menu</string>
+    <string name="keycombo_shortcut_other_read_from_next_item" translatable="false">keycombo_shortcut_other_read_from_next_item</string>
+    <string name="keycombo_shortcut_other_read_from_top" translatable="false">keycombo_shortcut_other_read_from_top</string>
+    <string name="keycombo_shortcut_other_toggle_search" translatable="false">keycombo_shortcut_other_toggle_search</string>
+    <string name="keycombo_shortcut_page_navigate_next" translatable="false">keycombo_shortcut_page_navigate_next</string>
+    <string name="keycombo_shortcut_page_navigate_previous" translatable="false">keycombo_shortcut_page_navigate_previous</string>
+    <string name="keycombo_shortcut_pause_resume_music" translatable="false">keycombo_shortcut_pause_resume_music</string>
+    <string name="keycombo_shortcut_pause_resume_speech" translatable="false">keycombo_shortcut_pause_resume_speech</string>
+    <string name="keycombo_shortcut_perform_click" translatable="false">keycombo_shortcut_perform_click</string>
+    <string name="keycombo_shortcut_perform_long_click" translatable="false">keycombo_shortcut_perform_long_click</string>
+    <string name="keycombo_shortcut_scroll_page_down" translatable="false">keycombo_shortcut_scroll_page_down</string>
+    <string name="keycombo_shortcut_scroll_page_up" translatable="false">keycombo_shortcut_scroll_page_up</string>
+    <string name="keycombo_shortcut_speak_statusbar_info" translatable="false">keycombo_shortcut_speak_statusbar_info</string>
     <string name="keycombo_unassigned">Unassigned</string>
     <string name="keys_feedback_context_string">@string/title_pref_hw_double_tap</string>
     <string name="label_talkback_context_menu">Lightning global context menu</string>
@@ -805,7 +805,7 @@
     <string name="pitch_context_string">@string/title_pref_intonation</string>
     <string name="pref_ses_paneli_goster_key" translatable="false">pref_ses_paneli_goster</string>
     <string name="pref_a11y_hints_key" translatable="false">pref_a11y_hints</string>
-    <string name="pref_anykey_mode">pref_anykey_mode</string>
+    <string name="pref_anykey_mode" translatable="false">pref_anykey_mode</string>
     <string name="pref_auto_scroll_key" translatable="false">pref_auto_scroll</string>
     <string name="pref_caller_id_key" translatable="false">pref_caller_id</string>
     <string name="pref_wrap_around_key" translatable="false">pref_wrap_around</string>
@@ -856,7 +856,7 @@
     <string name="pref_developer_settings_key" translatable="false">pref_developer_settings</string>
     <string name="pref_dim_when_talkback_enabled_key" translatable="false">pref_dim_when_talkback_enabled_key</string>
 <string name="pref_dim_bright_on_start_key" translatable="false">pref_dim_bright_on_start</string>
-    <string name="pref_end_call_button">pref_end_call_button</string>
+    <string name="pref_end_call_button" translatable="false">pref_end_call_button</string>
     <string name="pref_end_call_button_default" translatable="false">2</string>
     <string name="pref_explore_by_touch_key" translatable="false">pref_explore_by_touch</string>
     <string name="pref_explore_by_touch_reflect_key" translatable="false">pref_explore_by_touch_reflect</string>
@@ -883,7 +883,7 @@
     <string name="pref_keycombo_shortcut_scroll_page_down_title">@string/pref_keycombo_shortcut_page_navigate_next_title</string>
     <string name="pref_keycombo_shortcut_scroll_page_up_summary">@string/pref_keycombo_shortcut_page_navigate_previous_summary</string>
     <string name="pref_keycombo_shortcut_scroll_page_up_title">@string/pref_keycombo_shortcut_page_navigate_previous_title</string>
-    <string name="pref_large_cursor">pref_large_cursor</string>
+    <string name="pref_large_cursor" translatable="false">pref_large_cursor</string>
     <string name="pref_log_level_default" translatable="false">6</string>
     <string name="pref_log_level_key" translatable="false">pref_log_level</string>
     <string name="pref_manage_labels_key" translatable="false">pref_manage_labels</string>
@@ -1162,7 +1162,7 @@
     <string name="pref_shortcut_up_default" translatable="false">@string/value_direction_up</string>
     <string name="pref_shortcut_up_key" translatable="false">pref_shortcut_up</string>
     <string name="pref_show_context_menu_as_list_key" translatable="false">pref_show_context_menu_as_list_pref_key</string>
-    <string name="pref_show_suspension_confirmation_dialog">pref_show_suspension_confirmation_dialog</string>
+    <string name="pref_show_suspension_confirmation_dialog" translatable="false">pref_show_suspension_confirmation_dialog</string>
     <string name="pref_single_tap_key" translatable="false">pref_single_tap</string>
     <string name="pref_soundback_key" translatable="false">pref_soundback</string>
     <!-- OLD string-typed key: read only once, by SoundFeedbackVolume.migrate. -->
@@ -1188,9 +1188,9 @@
     <string name="pref_useful_information_key" translatable="false">pref_useful_information</string>
     <string name="pref_vibration_key" translatable="false">pref_vibration</string>
     <string name="pref_web_scripts_key" translatable="false">pref_web_scripts</string>
-    <string name="resume_screen_keyguard">KEYGUARD</string>
-    <string name="resume_screen_manual">MANUAL</string>
-    <string name="resume_screen_on">SCREEN_ON</string>
+    <string name="resume_screen_keyguard" translatable="false">KEYGUARD</string>
+    <string name="resume_screen_manual" translatable="false">MANUAL</string>
+    <string name="resume_screen_on" translatable="false">SCREEN_ON</string>
     <string name="screen_brightness_restored">Screen brightness restored</string>
     <string name="screen_dimmed">Screen dimmed</string>
     <string name="screen_dimming_exit_instruction_line1">Lightning accessibility service has dimmed the screen.</string>
@@ -1305,10 +1305,10 @@ You can change the actions performed by these gestures in Lightning Settings."</
     <string name="tap_sensitivity_low">Low</string>
     <string name="tap_sensitivity_lowest">Lowest</string>
     <string name="tap_sensitivity_medium">Medium</string>
-    <string name="tap_sensitivity_value_high">HIGH</string>
-    <string name="tap_sensitivity_value_low">LOW</string>
-    <string name="tap_sensitivity_value_lowest">LOWEST</string>
-    <string name="tap_sensitivity_value_medium">MEDIUM</string>
+    <string name="tap_sensitivity_value_high" translatable="false">HIGH</string>
+    <string name="tap_sensitivity_value_low" translatable="false">LOW</string>
+    <string name="tap_sensitivity_value_lowest" translatable="false">LOWEST</string>
+    <string name="tap_sensitivity_value_medium" translatable="false">MEDIUM</string>
     <string name="template_hint_custom_actions">Custom actions:</string>
     <string name="title_custom_action">Custom actions</string>
     <string name="title_granularity">Navigation settings</string>
@@ -2754,6 +2754,11 @@ You can change the actions performed by these gestures in Lightning Settings."</
     <string name="braille_welcome_message">Braille keyboard ready. To calibrate dot positions, press and hold with six fingers for one second.</string>
     <string name="notification_type_beginning_of_field">Insertion point at start</string>
     <string name="notification_type_end_of_field">Insertion point at end</string>
+<string name="pref_speak_insertion_point_key" translatable="false">pref_speak_insertion_point</string>
+<string name="title_pref_speak_insertion_point">Say cursor position in text fields</string>
+<string name="summary_pref_speak_insertion_point">Says whether the cursor is at the start, at the end or before which word, when you focus or double-tap the field you are editing.</string>
+<string name="insertion_point_before">Insertion point before %1$s</string>
+<string name="insertion_point_at_character">Insertion point at character %1$d of %2$d</string>
     <string name="pref_braille_touchboard_type_key" translatable="false">pref_braille_touchboard_type</string>
     <string name="summary_pref_braille_action_gestures_edit">Assign commands to braille chords used while action mode is on</string>
     <string name="summary_pref_braille_auto_caps">Capitalize the first letter of sentences automatically</string>
@@ -2840,6 +2845,7 @@ You can change the actions performed by these gestures in Lightning Settings."</
     <string name="backup_failed">Backup failed</string>
     <string name="restore_success">Backup restored. Turn the screen reader off and on.</string>
     <string name="restore_failed">Restore failed</string>
+    <string name="restore_foreign_backup">This backup was made by another screen reader and can\'t be restored here. Your settings were not changed.</string>
     <string name="restore_confirm_title">Restore backup?</string>
     <string name="restore_confirm_message">Current settings, sound themes, labels and dictionaries will be overwritten.</string>
 

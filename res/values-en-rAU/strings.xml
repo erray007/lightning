@@ -800,6 +800,10 @@
     <string name="braille_welcome_message">Braille keyboard ready. To calibrate dot positions, press and hold with six fingers for one second.</string>
     <string name="notification_type_beginning_of_field">Insertion point at start</string>
     <string name="notification_type_end_of_field">Insertion point at end</string>
+<string name="title_pref_speak_insertion_point">Say cursor position in text fields</string>
+<string name="summary_pref_speak_insertion_point">Says whether the cursor is at the start, at the end or before which word, when you focus or double-tap the field you are editing.</string>
+<string name="insertion_point_before">Insertion point before %1$s</string>
+<string name="insertion_point_at_character">Insertion point at character %1$d of %2$d</string>
     <string name="summary_pref_braille_action_gestures_edit">Assign commands to braille chords used while action mode is on</string>
     <string name="summary_pref_braille_auto_caps">Capitalize the first letter of sentences automatically</string>
     <string name="summary_pref_braille_close_on_send">After the send or search action succeeds, hide the braille keyboard</string>
@@ -884,6 +888,7 @@
     <string name="backup_failed">Backup failed</string>
     <string name="restore_success">Backup restored. Turn the screen reader off and on.</string>
     <string name="restore_failed">Restore failed</string>
+    <string name="restore_foreign_backup">This backup was made by another screen reader and can\'t be restored here. Your settings were not changed.</string>
     <string name="restore_confirm_title">Restore backup?</string>
     <string name="restore_confirm_message">Current settings, sound themes, labels and dictionaries will be overwritten.</string>
     <string name="shortcut_clear_edit_text">Clear text field</string>
