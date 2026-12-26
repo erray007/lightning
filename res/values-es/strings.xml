@@ -1062,7 +1062,7 @@
     <string name="app_picker_empty">No se encontraron aplicaciones abribles</string>
     <string name="app_launch_not_installed">Esa aplicación ya no está instalada</string>
     <string name="app_launch_failed">No se pudo abrir %1$s</string>
-    <string name="accessibility_pad_subtitle">presiona cualquier parte de la pantalla.</string>
+    <string name="accessibility_pad_subtitle">Presiona cualquier parte de la pantalla.</string>
     <string name="accessibility_pad_title">Panel de prueba Lightning</string>
     <string name="app_name">Executor</string>
     <string name="axis_character">Nivel establecido en Navegar por letra.</string>
@@ -1293,7 +1293,7 @@
     <string name="pad_gesture_swipe_down_and_right">Gesto de deslizar hacia abajo y hacia la derecha</string>
     <string name="pad_gesture_swipe_down_and_up">Deslizar rápidamente hacia abajo y hacia arriba con un dedo</string>
     <string name="pad_gesture_swipe_down_and_up_summary">El dispositivo destacará el último elemento en la pantalla actual o moverá el cursor de texto a la parte inferior de la pantalla actual.</string>
-    <string name="pad_gesture_swipe_down_summary">cambiar ajustes contextuales, como Volumen de respuesta sonora o Pantalla oscura.</string>
+    <string name="pad_gesture_swipe_down_summary">Cambiar ajustes contextuales, como Volumen de respuesta sonora o Pantalla oscura.</string>
     <string name="pad_gesture_swipe_left">Deslizar hacia la izquierda con un dedo</string>
     <string name="pad_gesture_swipe_left_and_down">Gesto de deslizar hacia la izquierda y hacia abajo</string>
     <string name="pad_gesture_swipe_left_and_right">Deslizar rápidamente hacia la izquierda y hacia la derecha con un dedo</string>
