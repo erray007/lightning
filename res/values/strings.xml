@@ -1451,6 +1451,7 @@ You can change the actions performed by these gestures in Lightning Settings."</
     <string name="speech_volumestring">Speech volume</string>
     <string name="pref_quick_menu_tts_engine_key" translatable="false">pref_quick_menu_tts_engine</string>
     <string name="pref_quick_menu_tts_language_key" translatable="false">pref_quick_menu_tts_language</string>
+<string name="pref_quick_menu_language_lock_key" translatable="false">pref_quick_menu_language_lock</string>
     <string name="pref_quick_menu_tts_voice_key" translatable="false">pref_quick_menu_tts_voice</string>
     <string name="pref_quick_menu_speech_pitch_key" translatable="false">pref_quick_menu_speech_pitch</string>
     <string name="konusma_kanalistring">Speech audio channel</string>
@@ -2151,16 +2152,13 @@ You can change the actions performed by these gestures in Lightning Settings."</
     <string name="image_qna_voice_input_empty">Didn\'t catch that</string>
     <string name="positive_button_gemini_result_dialog">@string/close_string</string>
     <string translatable="false" name="pref_gemini_api_key_key">pref_gemini_api_key</string>
-    <string translatable="false" name="pref_gemini_custom_model_default">gemini-2.5-flash</string>
+    <string translatable="false" name="pref_gemini_custom_model_default">gemini-3.5-flash-lite</string>
     <string translatable="false" name="pref_gemini_custom_model_key">pref_gemini_custom_model</string>
     <string translatable="false" name="pref_gemini_language_auto_value">auto</string>
     <string translatable="false" name="pref_gemini_language_default">auto</string>
     <string translatable="false" name="pref_gemini_language_key">pref_gemini_language</string>
-    <string translatable="false" name="pref_gemini_model_balanced">gemini-2.5-flash</string>
-    <string translatable="false" name="pref_gemini_model_fast">gemini-2.5-flash-lite</string>
     <string translatable="false" name="pref_gemini_model_preset_default">balanced</string>
     <string translatable="false" name="pref_gemini_model_preset_key">pref_gemini_model_preset</string>
-    <string translatable="false" name="pref_gemini_model_quality">gemini-2.5-pro</string>
     <string name="shortcut_describe_focused">Describe focused item with Gemini</string>
     <string name="shortcut_describe_screen">Describe screen with Gemini</string>
     <string name="title_action_copy">Copy</string>
@@ -2187,6 +2185,9 @@ You can change the actions performed by these gestures in Lightning Settings."</
     <string name="pref_gemini_api_key_title">API Key</string>
     <string name="pref_gemini_custom_model_summary">Used only when \"Custom\" is selected above</string>
     <string name="pref_gemini_custom_model_title">Custom model ID</string>
+<string name="gemini_model_list_failed">Could not get the model list: %1$s</string>
+<string name="pref_gemini_pick_model_summary">Shows the Gemini models your API key can use now. The one you pick becomes the custom model</string>
+<string name="pref_gemini_pick_model_title">Choose the custom model from a list</string>
     <string name="pref_gemini_get_api_key_summary">Open Google AI Studio to create a free API key</string>
     <string name="pref_gemini_get_api_key_title">Get an API key</string>
     <string name="pref_gemini_language_title">Response Language</string>
@@ -2755,6 +2756,12 @@ You can change the actions performed by these gestures in Lightning Settings."</
     <string name="notification_type_beginning_of_field">Insertion point at start</string>
     <string name="notification_type_end_of_field">Insertion point at end</string>
 <string name="pref_speak_insertion_point_key" translatable="false">pref_speak_insertion_point</string>
+<string name="pref_speech_rate_step_key" translatable="false">pref_speech_rate_step</string>
+<string name="pref_speech_rate_step_default" translatable="false">0</string>
+<string name="title_pref_speech_rate_step">Speech rate step</string>
+<string name="speech_rate_step_even">Even: about a tenth of the current rate</string>
+<string name="title_pref_single_tap">Single-tap activation</string>
+<string name="summary_pref_single_tap">One tap on the item that already has focus opens it. In a text field it opens the keyboard. Double tap still works</string>
 <string name="title_pref_speak_insertion_point">Say cursor position in text fields</string>
 <string name="summary_pref_speak_insertion_point">Says whether the cursor is at the start, at the end or before which word, when you focus or double-tap the field you are editing.</string>
 <string name="insertion_point_before">Insertion point before %1$s</string>
@@ -2959,7 +2966,26 @@ You can change the actions performed by these gestures in Lightning Settings."</
     <string name="node_desc_order_state_name_type">State, name, type</string>
     <string translatable="false" name="pref_auto_language_switch_key">pref_auto_language_switch</string>
     <string name="title_pref_auto_language_switch">Automatic language switching</string>
-    <string name="summary_pref_auto_language_switch">When an app marks part of a text as another language, read that part in its own language. When off, the speech language never changes by itself</string>
+    <string name="summary_pref_auto_language_switch">Reads text in each language you add here with the voice you chose for it. When an app marks part of a text as another language, read that part in its own language. When off, the speech language never changes by itself</string>
+<string name="language_voices_title">Languages and voices</string>
+<string name="language_voices_summary">A voice of its own for each language</string>
+<string name="language_voices_add">Add language</string>
+<string name="language_voices_loading">Looking for the languages of the speech engines</string>
+<string name="language_voices_none">The speech engines have no other language</string>
+<string name="language_voices_turned_on">Automatic language switching turned on</string>
+<string name="language_voices_main">Read by the main voice</string>
+<string name="language_voices_apps">Apps without switching</string>
+<string name="language_voices_apps_summary">In the apps you turn on here, the main voice reads everything</string>
+<string name="language_voice_use">Use this language</string>
+<string name="language_voice_missing">%1$s, not installed</string>
+<string name="language_voice_loading">Loading the voices</string>
+<string name="language_voice_try">Try it</string>
+<string name="language_voice_failed">%1$s did not read the sample</string>
+<string name="language_voice_remove">Remove language</string>
+<string name="language_voice_remove_ask">Its voice, speech rate and pitch are deleted too</string>
+<string name="language_lock">Language lock</string>
+<string name="language_lock_none">There is no other language to choose. Add one in the speech settings</string>
+<string name="licenses_title">Open source licences</string>
     <string translatable="false" name="shortcut_value_language_menu">LANGUAGE_MENU</string>
     <string name="shortcut_language_menu">Change spoken language</string>
     <string translatable="false" name="shortcut_value_pass_through">PASS_THROUGH</string>
@@ -3139,6 +3165,15 @@ You can change the actions performed by these gestures in Lightning Settings."</
     <string name="eklenti_menusu_betik_yok">The %1$s plugin has no scripts to run</string>
     <string name="eklenti_yanit_vermiyor">The %1$s plugin is not responding and was stopped</string>
     <string name="eklenti_durduruldu">%1$s stopped</string>
+<string name="running_plugins">Running plugins</string>
+<string name="running_plugins_none">No plugin is working right now</string>
+<string name="running_plugin_mic">using the microphone</string>
+<string name="running_plugin_mic_time">using the microphone for %1$s</string>
+<string name="running_plugin_sound">playing sound</string>
+<string name="running_plugin_script">a script is running</string>
+<string name="running_plugin_background">working in the background</string>
+<string name="running_plugins_stop_all">Stop all</string>
+<string name="running_plugins_stopped">All plugins stopped</string>
     <string name="eklenti_zaman_asimi">The %1$s plugin took too long and was stopped</string>
     <string name="eklenti_hata">Error in the %1$s plugin: %2$s</string>
     <string name="title_pref_eklentiler">Plugins</string>
@@ -3518,6 +3553,34 @@ You can change the actions performed by these gestures in Lightning Settings."</
 <string name="braille_display_typing_auto">Automatic</string>
 <string name="braille_display_typing_keyboard">Lightning braille keyboard</string>
 <string name="bd_typing_enable_keyboard">Turn on Lightning braille keyboard in keyboard settings</string>
+<string name="braille_cmd_long_press">Long press</string>
+<string name="braille_cmd_volume_up">Speech volume up</string>
+<string name="braille_cmd_volume_down">Speech volume down</string>
+<string name="braille_cmd_normal_navigation">Normal navigation</string>
+<string name="braille_cmd_help">Command help</string>
+<string name="braille_cmd_none">No function</string>
+<string name="braille_cmd_help_format">%1$s, %2$s</string>
+<string name="braille_cmd_on">Braille command navigation</string>
+<string name="braille_cmd_single">Braille command, enter one chord</string>
+<string name="braille_cmd_single_over">No command. Normal navigation</string>
+<string name="braille_cmd_unavailable">Braille commands are not available here</string>
+<string name="braille_cmd_help_on">Command help. Tap a command to hear what it does. Dots 1 3 ends the help</string>
+<string name="braille_cmd_help_off">Command help off</string>
+<string name="braille_cmd_single_help_off">Command help off. Normal navigation</string>
+<string name="braille_cmd_failed">Braille commands failed. Normal navigation</string>
+<string name="braille_cmd_calib_cancelled">Calibration cancelled</string>
+<string name="braille_cmd_no_touch_screen">Not available without a touch screen</string>
+<string name="braille_commands_title">Braille commands</string>
+<string name="braille_commands_summary">For braille command navigation</string>
+<string name="braille_commands_restore">Restore default commands</string>
+<string name="braille_commands_restore_confirm">Return every braille command to its default? Your own assignments will be lost.</string>
+<string name="braille_commands_restored">Default commands restored</string>
+<string name="navigation_mode_title">Navigation mode</string>
+<string name="shortcut_navigation_mode">Change navigation mode</string>
+<string name="shortcut_single_braille_command">Single braille command</string>
+<string name="shortcut_value_navigation_mode" translatable="false">NAVIGATION_MODE</string>
+<string name="shortcut_value_single_braille_command" translatable="false">SINGLE_BRAILLE_COMMAND</string>
+<string name="pref_quick_menu_navigation_mode_key" translatable="false">pref_quick_menu_navigation_mode</string>
 <string name="battery_power_connected">Charging, battery level %1$d percent.</string>
 <string name="battery_power_disconnected">Charging stopped, battery level %1$d percent.</string>
 <string name="assistant_yes_keywords">yes|confirm|ok</string>

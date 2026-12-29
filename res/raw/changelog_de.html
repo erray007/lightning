@@ -4,13 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>Neu in Version 3.1</title>
+<title>Neu in Version 3.2</title>
 <style>
 body { font-family: sans-serif; line-height: 1.5; margin: 16px; }
 @media (prefers-color-scheme: dark) { body { background: #121212; color: #e8e8e8; } }
 </style>
 </head>
 <body>
+<h1>Neu in Version 3.2</h1>
+<ul>
+<li>Sprechgeschwindigkeit: Jeder Schritt ändert das Tempo jetzt etwa gleich stark, um rund ein Zehntel. Vorher waren manche Schritte nicht zu hören und andere sprunghaft. Ihre aktuelle Geschwindigkeit ändert sich nicht.</li>
+<li>Neue Spracheinstellung “Schrittweite der Sprechgeschwindigkeit”: Wählen Sie, um wie viel jeder Schritt das Tempo ändert, 1, 2, 5 oder 10 Prozent, oder lassen Sie es bei “Gleichmäßig: etwa ein Zehntel der aktuellen Geschwindigkeit”.</li>
+<li>Neue Berührungseinstellung “Aktivieren durch einmaliges Tippen”, standardmäßig aus: Einmal auf das fokussierte Element tippen öffnet es, in einem Textfeld öffnet es die Tastatur.</li>
+<li>Behoben: Auf manchen Tastaturen wurden Buchstaben doppelt geschrieben.</li>
+<li>Behoben: Nach dem Gedrückthalten eines Buchstabens für seine Varianten reagierte der Screenreader mitunter nicht mehr auf Berührungen, vor allem auf der Samsung-Tastatur.</li>
+<li>Behoben: Auf manchen Handys, etwa von Motorola, funktionierten Zurück, Startseite und Letzte Apps nicht, wenn eine einzelne Berührung eingestellt war; außerdem konnte ein Doppeltippen direkt nach einem Direktklick verloren gehen.</li>
+<li>Behoben: Beim Start einer WhatsApp-Sprachaufnahme konnte der Fokus verloren gehen, statt auf die Senden-Schaltfläche zu springen.</li>
+<li>Behoben: Die eigene Stimme für Benachrichtigungen, die sprechende Uhr und das Stream-Vorlesen blieben stumm, wenn der Kanal „Bedienungshilfen“ gewählt war.</li>
+<li>Behoben: In Chats mit Nachrichten, die länger als der Bildschirm sind, zum Beispiel in Telegram, sprang der Fokus beim Wischen zu den Schaltflächen, statt die Liste zur nächsten oder vorherigen Nachricht zu scrollen.</li>
+<li>Die Bildbeschreibung mit Gemini funktioniert wieder: Google hatte die alten Modelle eingestellt. Der Screenreader findet jetzt selbst das neueste passende Modell und wechselt zum nächsten, wenn ein Modell eingestellt wird oder sein Kontingent erschöpft ist. In den Einstellungen können Sie auch ein Modell aus einer Liste wählen.</li>
+<li>Neu bei Plugins: „Aktive Plugins“ zeigt, welche Plugins gerade arbeiten, zum Beispiel das Mikrofon verwenden, und Sie können sie dort stoppen. Wird der Screenreader beendet oder angehalten, stoppen auch die Plugins, eine Aufnahme läuft also nicht mehr weiter. Nur Plugins, die mit dem Screenreader starten müssen, werden wieder geladen.</li>
+<li>Neu in den Spracheinstellungen: „Sprachen und Stimmen“. Fügen Sie eine Sprache hinzu und geben Sie ihr eine eigene Sprach-Engine, Stimme, Geschwindigkeit und Tonhöhe; Text in dieser Sprache wird dann mit dieser Stimme gelesen, auch wenn die App die Sprache nicht angibt. Die Sprache wird auf Ihrem Telefon erkannt, es wird nichts gesendet. Sie können Apps auswählen, in denen die Stimme nie wechselt, und die „Sprachsperre“ ins Schnellmenü aufnehmen, um eine Zeit lang alles in einer Sprache zu lesen.</li>
+<li>Neu: Braille-Befehlsnavigation. Braille-Akkorde, irgendwo auf dem Bildschirm getippt, steuern das Telefon, ohne dass eine Tastatur geöffnet wird; die Punkte 1 2 5 führen zum Beispiel zum Startbildschirm. Weisen Sie zuerst „Navigationsmodus wechseln“ oder „Einzelner Braille-Befehl“ einer Geste zu, oder schalten Sie „Navigationsmodus“ für den Rotor ein. Die Punkte 1 3 öffnen die Befehlshilfe, die Punkte 1 2 3 4 5 beenden den Modus.</li>
+<li>Behoben: Auf der Braille-Tastatur konnten sich die Punkte einer vom System abgebrochenen Berührung in den nächsten Buchstaben mischen.</li>
+<li>Behoben: Wurde der Screenreader bei geöffneter Braille-Tastatur angehalten und fortgesetzt, gingen auf der Tastatur Punkte verloren.</li>
+</ul>
 <h1>Neu in Version 3.1</h1>
 <ul>
 <li>Neue Spracheinstellung “Cursorposition in Textfeldern ansagen”, standardmäßig aus: Wenn Sie zu dem Feld zurückkehren, in das Sie schreiben, oder es doppeltippen, hören Sie, ob der Cursor am Anfang, am Ende oder vor welchem Wort steht.</li>

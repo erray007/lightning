@@ -338,6 +338,8 @@
         <!-- Lock screen (2026-10-22) - same order as values. -->
         <item>@string/shortcut_lock_screen</item>
         <item>@string/shortcut_braille_keyboard</item>
+<item>@string/shortcut_navigation_mode</item>
+<item>@string/shortcut_single_braille_command</item>
         <item>@string/shortcut_language_menu</item>
         <item>@string/shortcut_pass_through</item>
 <item>@string/shortcut_detailed_focus</item>
@@ -437,6 +439,8 @@
         <item>@string/shortcut_value_tts_default_engine</item>
         <item>@string/shortcut_value_lock_screen</item>
         <item>@string/shortcut_value_braille_keyboard</item>
+<item>@string/shortcut_value_navigation_mode</item>
+<item>@string/shortcut_value_single_braille_command</item>
         <item>@string/shortcut_value_language_menu</item>
         <item>@string/shortcut_value_pass_through</item>
 <item>@string/shortcut_value_detailed_focus</item>
@@ -797,6 +801,8 @@
         <item>@string/title_pref_translate_live</item>
         <item>@string/act_swap_translation_languages</item>
         <item>@string/braille_act_close_keyboard</item>
+<item>@string/shortcut_navigation_mode</item>
+<item>@string/shortcut_single_braille_command</item>
 <!-- Back (2026-11-25): default of two-finger up then down here too. Same order as values. -->
 <item>@string/shortcut_back</item>
     </string-array>
@@ -834,6 +840,8 @@
         <item>@string/shortcut_value_translate_live</item>
         <item>@string/shortcut_value_translate_swap</item>
         <item>@string/shortcut_value_metin_klavyeyi_kapat</item>
+<item>@string/shortcut_value_navigation_mode</item>
+<item>@string/shortcut_value_single_braille_command</item>
 <item>@string/shortcut_value_back</item>
     </string-array>
 
@@ -1220,6 +1228,14 @@
 <item>@string/phonetic_mode_letter</item>
 <item>@string/phonetic_mode_phonetic</item>
 <item>@string/phonetic_mode_both</item>
+</string-array>
+<!-- Percent points; 0 = SpeechRateScale.EVEN_STEP. The entries are built in SpeechSection. -->
+<string-array name="pref_speech_rate_step_values" translatable="false">
+<item>0</item>
+<item>1</item>
+<item>2</item>
+<item>5</item>
+<item>10</item>
 </string-array>
 <string-array name="pref_phonetic_mode_values" translatable="false">
 <item>off</item>

@@ -748,6 +748,9 @@
     <string name="pref_gemini_api_key_title">API Key</string>
     <string name="pref_gemini_custom_model_summary">Used only when \"Custom\" is selected above</string>
     <string name="pref_gemini_custom_model_title">Custom model ID</string>
+<string name="gemini_model_list_failed">Could not get the model list: %1$s</string>
+<string name="pref_gemini_pick_model_summary">Shows the Gemini models your API key can use now. The one you pick becomes the custom model</string>
+<string name="pref_gemini_pick_model_title">Choose the custom model from a list</string>
     <string name="pref_gemini_get_api_key_summary">Open Google AI Studio to create a free API key</string>
     <string name="pref_gemini_get_api_key_title">Get an API key</string>
     <string name="pref_gemini_language_title">Response Language</string>
@@ -1133,6 +1136,10 @@
     <string name="braille_welcome_message">Braille keyboard ready. To calibrate dot positions, press and hold with six fingers for one second.</string>
     <string name="notification_type_beginning_of_field">Insertion point at start</string>
     <string name="notification_type_end_of_field">Insertion point at end</string>
+<string name="title_pref_speech_rate_step">Speech rate step</string>
+<string name="speech_rate_step_even">Even: about a tenth of the current rate</string>
+<string name="title_pref_single_tap">Single-tap activation</string>
+<string name="summary_pref_single_tap">One tap on the item that already has focus opens it. In a text field it opens the keyboard. Double tap still works</string>
 <string name="title_pref_speak_insertion_point">Say cursor position in text fields</string>
 <string name="summary_pref_speak_insertion_point">Says whether the cursor is at the start, at the end or before which word, when you focus or double-tap the field you are editing.</string>
 <string name="insertion_point_before">Insertion point before %1$s</string>

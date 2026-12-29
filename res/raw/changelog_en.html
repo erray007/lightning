@@ -4,13 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>What's new in version 3.1</title>
+<title>What's new in version 3.2</title>
 <style>
 body { font-family: sans-serif; line-height: 1.5; margin: 16px; }
 @media (prefers-color-scheme: dark) { body { background: #121212; color: #e8e8e8; } }
 </style>
 </head>
 <body>
+<h1>What's new in version 3.2</h1>
+<ul>
+<li>Speech rate: every step now changes the speed by about the same amount, about a tenth. Before, some steps were not heard and others jumped. Your current rate does not change.</li>
+<li>New speech setting “Speech rate step”: choose how much each step changes the speech rate, 1, 2, 5 or 10 percent, or leave it at “Even: about a tenth of the current rate”.</li>
+<li>New touch setting “Single-tap activation”, off by default: one tap on the focused item opens it, and in a text field one tap opens the keyboard.</li>
+<li>Fixed: on some keyboards letters were typed twice.</li>
+<li>Fixed: holding a letter for its other forms could leave the screen reader not responding to touch, most often on the Samsung keyboard.</li>
+<li>Fixed: on some phones, such as Motorola, Back, Home and Recents did not work when set to a single touch; and a double tap right after a direct click could be lost.</li>
+<li>Fixed: when a WhatsApp voice recording started, the focus could be lost instead of moving to the send button.</li>
+<li>Fixed: the separate notification voice, the talking clock and stream reading were silent when the Accessibility channel was chosen for them.</li>
+<li>Fixed: in chats with messages longer than the screen, for example in Telegram, a swipe moved the focus to the buttons instead of scrolling the list to the next or previous message.</li>
+<li>Image description with Gemini works again: Google retired the old models. The screen reader now finds the newest suitable model by itself and moves to the next one if a model is retired or out of quota. You can also choose a model from a list in the settings.</li>
+<li>New in Plugins: “Running plugins” shows which plugins are working right now, for example using the microphone, and lets you stop them. When the screen reader stops or is paused, plugins stop too, so a recording is no longer left running. Only plugins that have to start with the screen reader are loaded again.</li>
+<li>New in the speech settings: “Languages and voices”. Add a language and give it its own speech engine, voice, speech rate and pitch; text in that language is then read with that voice, even when the app does not say which language it is. The language is found on your phone, nothing is sent anywhere. You can choose apps where the voice never changes, and add “Language lock” to the quick menu to read everything in one language for a while.</li>
+<li>New: braille command navigation. Tap braille chords anywhere on the screen to control the phone, without opening a keyboard; dots 1 2 5, for example, go to the home screen. First assign “Change navigation mode” or “Single braille command” to a gesture, or turn on “Navigation mode” in the rotor. Dots 1 3 give command help, dots 1 2 3 4 5 end the mode.</li>
+<li>Fixed: on the braille keyboard, a touch cut off by the system could mix its dots into the next letter.</li>
+<li>Fixed: suspending and resuming the screen reader with the braille keyboard open made the keyboard miss dots.</li>
+</ul>
 <h1>What's new in version 3.1</h1>
 <ul>
 <li>New speech setting “Say cursor position in text fields”, off by default: when you return to the field you are writing in or double-tap it, you hear whether the cursor is at the start, at the end or before which word.</li>
